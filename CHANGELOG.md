@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.1.0] - 2026-11-29
+
 ### Added
 
 - **`world-geo` and `world-geo-detail` give every country the point to put its label at, `labelLon` and `labelLat`, and a short Japanese name, `nameShortJa`, where the name is long** (MODULES-1156). A globe that prints names no longer has to guess the point from the outline: `labelLon` and `labelLat` are Natural Earth's own `LABEL_X` and `LABEL_Y`, in degrees, rounded to 0.01, the same in both files. `nameShortJa` is the everyday short name where `nameJa` is long, as the flat maps have: kuni's (アメリカ, パレスチナ, ミャンマー, コンゴ民主共和国, コンゴ共和国, 香港, マカオ), else Natural Earth's `NAME_JA` where that is shorter (バチカン, セントビンセント・グレナディーン), else one name written for this package (北キプロス for 北キプロス・トルコ共和国). A country whose name is short has no `nameShortJa`, and `nameJa` and `name` are as they were. Natural Earth's セントクリストファー・ネイビス is a spelling of kuni's name, not a shorter name, so St. Kitts and Nevis has none. `world-geo` grows by 5.6 kB minified (166.1 to 171.7 kB; 44.2 to 46.1 kB gzipped) and `world-geo-detail` by 8.8 kB (1,376.4 to 1,385.2 kB; 406.4 to 409.1 kB gzipped); no other entry changes. Tests: `src/world-geo.test.ts`, `src/world-geo-detail.test.ts`.
