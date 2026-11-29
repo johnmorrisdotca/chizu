@@ -21,3 +21,21 @@ What the README's [Maps](../README.md#maps) section leaves to this page.
 **The United States Minor Outlying Islands, each in a box.** `countries/um` keeps only the pieces within 9 degrees of the largest (Palmyra, Kingman and Jarvis), because Midway, Johnston, Wake, Baker, Howland and Navassa lie across the Pacific and in the Caribbean, which one projection cannot hold. `divisions/um-islands` (`loadDivisions("um-islands")`) draws all nine places of ISO 3166-2:UM, each a region of its own (`67` Johnston Atoll, `71` Midway, `76` Navassa, `79` Wake, `81` Baker, `84` Howland, `86` Jarvis, `89` Kingman Reef, `95` Palmyra Atoll) fitted to a box of its own in a 3 by 3 grid, so no two are at one scale. It stands beside the countries' regions like the dated maps: it is not one of the 33 countries, and has no file in degrees and no features.
 
 **The world in 1990.** `@johnmorrisdotca/chizu/world-1990` is the world of 1 January 1990 on the world's own canvas (Miller, centred on 155°E, 1:110m): 154 countries. The Soviet Union (`SUHH`), Yugoslavia (`YUCS`) and Czechoslovakia (`CSHH`) are the union of today's countries along the borders they share (15, 7 and 2), so their outlines are Natural Earth's own and no new line is drawn; their codes are the four-letter ISO 3166-3 codes that kuni and hata know them by. East Germany (`DDDE`) and West Germany (`DE`), and South Yemen (`YDYE`) and North Yemen (`YE`), are unions of today's regions (Natural Earth's 1:10m admin-1: Germany's states in the east and in the west, Yemen's governorates in the south and in the north), since the line that no longer exists is found in them. Berlin is one region and is drawn whole with the east; West Berlin is not drawn apart. The governorates' lines of today are not those of 1990 to the last district, so the border between the Yemens is approximate, and the outlines of the four are Natural Earth's 1:10m rather than 1:110m. Every other country is as it is today, so the map is not the whole of 1990: Eritrea was then part of Ethiopia, East Timor was Indonesian and Hong Kong and Macau were colonies, and none of them is changed. A former country is not in `CHIZU_COUNTRIES`, and `loadCountry` has no map for one. A map of your own period is a `ChizuMap` like this one.
+
+## A country's regions, one at a time
+
+Every country is its own file, so a page that draws one country never loads another. `loadCountry` is a country alone and `loadDivisions` is its regions.
+
+```ts
+import { loadCountry, loadDivisions, COUNTRY_CODES, DIVISIONS_CODES } from "@johnmorrisdotca/chizu/load";
+
+const france = (await loadDivisions("fr"))!;
+console.log(france.name, france.regions.length, france.regions[0]!.name);
+const ireland = (await loadCountry("ie"))!;
+console.log(ireland.id, ireland.kind, COUNTRY_CODES.length, DIVISIONS_CODES.length);
+```
+
+```text
+France 96 Ain
+country-ie country 253 36
+```

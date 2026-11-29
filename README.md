@@ -431,25 +431,7 @@ true
 
 ### Seas, lakes and rivers
 
-`loadFeatures` fetches a map's named features; `findFeatures` finds one by English, Japanese or kana; `drawChizu` draws the water and lights it; and `featureMap` makes the layer a map, so a quiz asks "which sea is this?".
-
-```ts
-import WORLD from "@johnmorrisdotca/chizu/world";
-import { drawChizu } from "@johnmorrisdotca/chizu/draw";
-import { loadFeatures } from "@johnmorrisdotca/chizu/load";
-import { featureMap, findFeatures, findQuestion, seededRandom } from "@johnmorrisdotca/chizu";
-
-const layer = (await loadFeatures("world"))!;
-const [caspian] = findFeatures(layer.features, "かすぴ");
-console.log(caspian!.code, caspian!.name, caspian!.kind, caspian!.reading);
-const svg = drawChizu(WORLD, { features: ["water"], featureLayer: layer, tones: { [caspian!.code]: "selected" } });
-console.log(svg.includes('data-tone="selected"'), findQuestion(featureMap(WORLD, layer, ["water"]), caspian!.code, seededRandom(2))!.choices.length);
-```
-
-```text
-Q5484 Caspian Sea sea かすぴかい
-true 4
-```
+`loadFeatures` fetches a map's named features; `findFeatures` finds one by English, Japanese or kana; `drawChizu` draws the water and lights it; and `featureMap` makes the layer a map, so a quiz asks "which sea is this?". The example is in [docs/features.md](./docs/features.md#seas-lakes-and-rivers-in-code).
 
 ### Every country's name, in two languages
 
@@ -505,21 +487,7 @@ mount.destroy();                                      // when the page lets it g
 
 ### A country's regions, one at a time
 
-Every country is its own file, so a page that draws one country never loads another. `loadCountry` is a country alone and `loadDivisions` is its regions.
-
-```ts
-import { loadCountry, loadDivisions, COUNTRY_CODES, DIVISIONS_CODES } from "@johnmorrisdotca/chizu/load";
-
-const france = (await loadDivisions("fr"))!;
-console.log(france.name, france.regions.length, france.regions[0]!.name);
-const ireland = (await loadCountry("ie"))!;
-console.log(ireland.id, ireland.kind, COUNTRY_CODES.length, DIVISIONS_CODES.length);
-```
-
-```text
-France 96 Ain
-country-ie country 253 36
-```
+Every country is its own file, so a page that draws one country never loads another. `loadCountry` is a country alone and `loadDivisions` is its regions; the example is in [docs/maps.md](./docs/maps.md#a-countrys-regions-one-at-a-time).
 
 ## Maps
 
@@ -578,7 +546,7 @@ A group of places is a list of codes, and `groupMap`, `groupBox` and `groupTones
 
 `projectPoint(WORLD, 139.69, 35.69)` is Tokyo on the world's canvas, `[457.5, 212.5]`, and `unprojectPoint` goes back. A map keeps how its canvas was made (`projection`). How each canvas was projected, and why `projectPoint` answers `null` on a country's regions: [docs/map-data.md](./docs/map-data.md).
 
-`@johnmorrisdotca/chizu/world-geo` is the same world before any projection: a GeoJSON `FeatureCollection` of 177 features (Natural Earth 5.1.2, 1:110m) in WGS84 `[longitude, latitude]` degrees, for d3-geo's `geoOrthographic` or any spherical view: the 173 countries of `WORLD` and four it leaves out (`AQ`, `TF`, `CYN`, `SOL`). It is its own entry (172 kB minified, 46 kB gzipped), so a flat map never loads it. Zoomed in, `world-geo-detail` (1:50m) and `divisions-geo/<code>` are the same in degrees: [docs/maps.md](./docs/maps.md).
+`@johnmorrisdotca/chizu/world-geo` is the same world before any projection: a GeoJSON `FeatureCollection` of 177 features (Natural Earth 5.1.2, 1:110m) in WGS84 `[longitude, latitude]` degrees, for d3-geo's `geoOrthographic` or any spherical view: the 173 countries of `WORLD` and four it leaves out (`AQ`, `TF`, `CYN`, `SOL`). It is its own entry (172 kB minified, 46 kB gzipped), so a flat map never loads it. Zoomed in, `world-geo-detail` (1:50m) and `divisions-geo/<code>` are the same in degrees: [docs/maps.md](./docs/maps.md). Every country of `world-geo` and `world-geo-detail` also has `labelLon` and `labelLat`, the point in degrees where its label goes, and `nameShortJa`, the short Japanese name where `nameJa` is long.
 
 ```ts
 import WORLD_GEO from "@johnmorrisdotca/chizu/world-geo";

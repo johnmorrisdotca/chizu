@@ -132,3 +132,25 @@ A seat's kind is `seat`: Seat of government and 行政の中心地. On a map of 
 one country, written `kind.<kind>.<COUNTRY>` and read from the country in a seat's code (`seat-JP-47`): `featureKindOf(feature, language)`
 gives it, and `featureKindName(kind, language)` is the country-free word. The screen-reader label of a seat on the map
 and the demo's feature card and list use `featureKindOf`.
+
+## Seas, lakes and rivers in code
+
+`loadFeatures` fetches a map's named features; `findFeatures` finds one by English, Japanese or kana; `drawChizu` draws the water and lights it; and `featureMap` makes the layer a map, so a quiz asks "which sea is this?".
+
+```ts
+import WORLD from "@johnmorrisdotca/chizu/world";
+import { drawChizu } from "@johnmorrisdotca/chizu/draw";
+import { loadFeatures } from "@johnmorrisdotca/chizu/load";
+import { featureMap, findFeatures, findQuestion, seededRandom } from "@johnmorrisdotca/chizu";
+
+const layer = (await loadFeatures("world"))!;
+const [caspian] = findFeatures(layer.features, "かすぴ");
+console.log(caspian!.code, caspian!.name, caspian!.kind, caspian!.reading);
+const svg = drawChizu(WORLD, { features: ["water"], featureLayer: layer, tones: { [caspian!.code]: "selected" } });
+console.log(svg.includes('data-tone="selected"'), findQuestion(featureMap(WORLD, layer, ["water"]), caspian!.code, seededRandom(2))!.choices.length);
+```
+
+```text
+Q5484 Caspian Sea sea かすぴかい
+true 4
+```

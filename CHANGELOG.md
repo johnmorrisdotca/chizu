@@ -6,6 +6,12 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.1.1] - 2026-11-29
+
+### Changed
+
+- **The README names `labelLon`, `labelLat` and `nameShortJa`, and two of its examples moved to `docs/`.** The README was at 63,979 of its 64,000 characters, so the regions example moved to `docs/maps.md` and the seas, lakes and rivers example to `docs/features.md`, each linked from where it was. No code, data or size changes.
+
 ## [2.1.0] - 2026-11-29
 
 ### Added
