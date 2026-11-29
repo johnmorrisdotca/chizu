@@ -7,7 +7,7 @@ description: Select the correct country, subdivision and feature resources witho
 
 ## Select a resource
 
-`/countries/jp` is Japan’s outline as one region. `/divisions/jp` is its prefectures. Their codes, canvas sizes, projection and insets serve different jobs. The world has coarse outlines; the loader can fetch finer world geometry for interactive zooming. Names and groups are available independently from `/names`.
+`/countries/jp` is Japan’s outline as one region. `/divisions/jp` is its prefectures. Their codes, canvas sizes, projection and insets serve different jobs. The world has coarse outlines; the loader can fetch finer world geometry for interactive zooming. Names and groups are available independently from `/names`. Each country of `/world-geo` and `/world-geo-detail` has `labelLon` and `labelLat`, the point in degrees to put its label at, and `nameShortJa`, a shorter Japanese name where `nameJa` is long.
 
 ```ts
 import { loadCountry, loadDivisions, loadFeatures, COUNTRY_CODES, DIVISIONS_CODES } from "@johnmorrisdotca/chizu/load";

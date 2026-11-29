@@ -54,12 +54,12 @@
       "gzip": 181992
     },
     "./world-geo": {
-      "minified": 166060,
-      "gzip": 44244
+      "minified": 171656,
+      "gzip": 46059
     },
     "./world-geo-detail": {
-      "minified": 1376405,
-      "gzip": 406393
+      "minified": 1385203,
+      "gzip": 409129
     },
     "./divisions-geo": {
       "minified": 4455627,

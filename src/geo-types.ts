@@ -1,7 +1,8 @@
 /**
  * The properties of one feature of a map in longitude and latitude: a region's `code` (the same as in the flat map of
  * the same country) and its ISO 3166-2 code, `iso`, where it has one, its names in English and Japanese; a country of
- * the world also has `iso3` and its larger part of the world, `group` and `groupJa`.
+ * the world also has `iso3` and its larger part of the world, `group` and `groupJa`, and the point to put its label at,
+ * `labelLon` and `labelLat` in degrees, and `nameShortJa`, the everyday short name in Japanese, where it has one.
  *
  * @example
  * ```ts
@@ -17,9 +18,12 @@ export interface ChizuGeoProperties {
   iso?: string;
   name: string;
   nameJa?: string;
+  nameShortJa?: string;
   iso3?: string;
   group?: string;
   groupJa?: string;
+  labelLon?: number;
+  labelLat?: number;
 }
 
 /**

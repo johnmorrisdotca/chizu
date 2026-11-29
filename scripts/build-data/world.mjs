@@ -7,6 +7,7 @@ import {
   CONTINENT_OVERRIDES,
   DISPLAY_NAMES,
   EXCLUDED,
+  GEO_SHORT_NAMES_JA,
   ISO_JOIN,
   JOINED_OUTLINES,
   KUNI,
@@ -17,6 +18,7 @@ import {
   SHORT_ENGLISH_NOT_FOR_MAPS,
   SHORT_NAME_READINGS,
   SHORT_NAMES_NOT_EVERYDAY,
+  SHORT_NAMES_NOT_FROM_NATURAL_EARTH,
   TYPE_FIXES,
 } from "../data-config.mjs";
 import { union } from "./dissolve.mjs";
@@ -255,17 +257,26 @@ export function buildWorldDetail(collection, world) {
   };
 }
 
-/** The properties a country carries in the longitude-and-latitude world: its code, names in English and Japanese, three-letter code and group. */
+/**
+ * The properties a country carries in the longitude-and-latitude world: its code, names in English and Japanese, three-letter
+ * code and group, the point Natural Earth puts its label at, and `nameShortJa` where there is a shorter everyday name.
+ */
 function geoProperties(p) {
   const names = kuniCountry(p.__code) ? namesOf(p, p.__code) : { name: p.NAME, nameJa: p.NAME_JA };
   const identity = identityOf(p, p.__code);
+  const labelPoint = fixed(2);
+  const shorter = p.NAME_JA?.length < names.nameJa.length && !SHORT_NAMES_NOT_FROM_NATURAL_EARTH.has(p.__code);
+  const nameShortJa = names.nameShortJa ?? GEO_SHORT_NAMES_JA[p.__code] ?? (shorter ? p.NAME_JA : undefined);
   return {
     code: p.__code,
     name: names.name,
     nameJa: names.nameJa,
+    ...(nameShortJa ? { nameShortJa } : {}),
     iso3: identity.iso3,
     group: identity.group,
     groupJa: identity.groupJa,
+    labelLon: labelPoint(p.LABEL_X),
+    labelLat: labelPoint(p.LABEL_Y),
   };
 }
 

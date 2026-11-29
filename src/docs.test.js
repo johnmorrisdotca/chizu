@@ -301,6 +301,11 @@ describe("the README's promises", () => {
     expect(readme).toContain("{ codes: [ 'BR', 'FR' ], missing: [ 'Narnia' ] }");
   });
 
+  it("credits the globe's label points and short Japanese names in NOTICE.md", () => {
+    for (const word of ["LABEL_X", "LABEL_Y", "NAME_JA", "labelLon", "labelLat", "nameShortJa", "北キプロス"])
+      expect(notice, word).toContain(word);
+  });
+
   it("says where the data comes from as NOTICE.md and the build script do, with the hashes the script checks", () => {
     expect(CHIZU_SOURCE.version).toBe("5.1.2");
     expect(notice).toContain(`Natural Earth ${CHIZU_SOURCE.version}`);

@@ -578,7 +578,7 @@ A group of places is a list of codes, and `groupMap`, `groupBox` and `groupTones
 
 `projectPoint(WORLD, 139.69, 35.69)` is Tokyo on the world's canvas, `[457.5, 212.5]`, and `unprojectPoint` goes back. A map keeps how its canvas was made (`projection`). How each canvas was projected, and why `projectPoint` answers `null` on a country's regions: [docs/map-data.md](./docs/map-data.md).
 
-`@johnmorrisdotca/chizu/world-geo` is the same world before any projection: a GeoJSON `FeatureCollection` of 177 features (Natural Earth 5.1.2, 1:110m) in WGS84 `[longitude, latitude]` degrees, for d3-geo's `geoOrthographic` or any spherical view: the 173 countries of `WORLD` and four it leaves out (`AQ`, `TF`, `CYN`, `SOL`). It is its own entry (166 kB minified, 44 kB gzipped), so a flat map never loads it. Zoomed in, `world-geo-detail` (1:50m) and `divisions-geo/<code>` are the same in degrees: [docs/maps.md](./docs/maps.md).
+`@johnmorrisdotca/chizu/world-geo` is the same world before any projection: a GeoJSON `FeatureCollection` of 177 features (Natural Earth 5.1.2, 1:110m) in WGS84 `[longitude, latitude]` degrees, for d3-geo's `geoOrthographic` or any spherical view: the 173 countries of `WORLD` and four it leaves out (`AQ`, `TF`, `CYN`, `SOL`). It is its own entry (172 kB minified, 46 kB gzipped), so a flat map never loads it. Zoomed in, `world-geo-detail` (1:50m) and `divisions-geo/<code>` are the same in degrees: [docs/maps.md](./docs/maps.md).
 
 ```ts
 import WORLD_GEO from "@johnmorrisdotca/chizu/world-geo";

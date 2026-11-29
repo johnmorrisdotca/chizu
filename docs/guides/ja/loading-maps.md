@@ -7,7 +7,7 @@ description: 国・行政区画・地物のデータを選び、対応するキ�
 
 ## データを選ぶ
 
-`/countries/jp`は、日本全体を1つの地域として描く輪郭です。`/divisions/jp`は都道府県です。コード、キャンバスの大きさ、投影、別枠は、用途に合わせて異なります。世界地図の輪郭は粗めですが、拡大表示には細かい世界地図を読み込めます。国名とグループは`/names`だけで使えます。
+`/countries/jp`は、日本全体を1つの地域として描く輪郭です。`/divisions/jp`は都道府県です。コード、キャンバスの大きさ、投影、別枠は、用途に合わせて異なります。世界地図の輪郭は粗めですが、拡大表示には細かい世界地図を読み込めます。国名とグループは`/names`だけで使えます。`/world-geo`と`/world-geo-detail`の各国には、名前を置く位置を表す`labelLon`と`labelLat`（経度・緯度）があります。`nameJa`が長い国には、短い日本語名`nameShortJa`もあります。
 
 ```ts
 import { loadCountry, loadDivisions, loadFeatures, COUNTRY_CODES, DIVISIONS_CODES } from "@johnmorrisdotca/chizu/load";

@@ -44,6 +44,19 @@ export const CONTINENT_NAMES = {
 export const SHORT_NAMES_NOT_EVERYDAY = new Set(["GB"]);
 
 /*
+ * The short Japanese name of a place in the longitude-and-latitude world that neither kuni nor Natural Earth shortens:
+ * written for this package. 北キプロス is what Japanese pages call Northern Cyprus, for 北キプロス・トルコ共和国.
+ */
+export const GEO_SHORT_NAMES_JA = { CYN: "北キプロス" };
+
+/*
+ * Where a country has no everyday short name in kuni, the longitude-and-latitude world uses Natural Earth's `NAME_JA`
+ * when that is shorter than kuni's name. Not for these: Natural Earth's is a different spelling, not a shorter name
+ * (セントクリストファー・ネイビス for kuni's セントクリストファー・ネーヴィス).
+ */
+export const SHORT_NAMES_NOT_FROM_NATURAL_EARTH = new Set(["KN"]);
+
+/*
  * THE NAME A MAP PRINTS. A country is printed with kuni's short English name where kuni has one (Bosnia, Hong Kong,
  * Myanmar, Palestine), but for these two, whose short forms are abbreviations rather than names a map prints.
  */

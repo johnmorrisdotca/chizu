@@ -41,4 +41,30 @@ describe("the world as longitude and latitude, finer", () => {
         }
     }
   });
+
+  it("has the same label point as the coarse world for every country it shares, and a point in degrees for the rest", () => {
+    const coarse = new Map(worldGeo.features.map((feature) => [feature.properties.code, feature.properties]));
+    for (const { properties } of worldGeoDetail.features) {
+      expect(properties.labelLon, properties.code).toBeGreaterThanOrEqual(-180);
+      expect(properties.labelLon, properties.code).toBeLessThanOrEqual(180);
+      expect(properties.labelLat, properties.code).toBeGreaterThanOrEqual(-90);
+      expect(properties.labelLat, properties.code).toBeLessThanOrEqual(90);
+      const shared = coarse.get(properties.code);
+      if (shared)
+        expect([properties.labelLon, properties.labelLat], properties.code).toEqual([shared.labelLon, shared.labelLat]);
+    }
+  });
+
+  it("has the short Japanese name of the smaller countries it adds, and none that equals nameJa", () => {
+    const names = Object.fromEntries(
+      worldGeoDetail.features.map(({ properties }) => [properties.code, [properties.nameJa, properties.nameShortJa]]),
+    );
+    expect(names.HK).toEqual(["中華人民共和国香港特別行政区", "香港"]);
+    expect(names.MO).toEqual(["中華人民共和国マカオ特別行政区", "マカオ"]);
+    expect(names.VA).toEqual(["バチカン市国", "バチカン"]);
+    expect(names.VC).toEqual(["セントビンセント及びグレナディーン諸島", "セントビンセント・グレナディーン"]);
+    expect(names.KN?.[1]).toBeUndefined();
+    for (const { properties } of worldGeoDetail.features)
+      expect(properties.nameShortJa, properties.code).not.toBe(properties.nameJa);
+  });
 });
