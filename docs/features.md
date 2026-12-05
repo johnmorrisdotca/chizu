@@ -37,7 +37,7 @@ rivers file draws; the centre-lines it runs through lakes; islands and island gr
 land; the continents, which are the world's own groups; stretches of coast and historical regions (Brittany,
 Karelia), which are not physical features; and spot heights with no name. The build reads Natural Earth's main lake
 and river files. Natural Earth also publishes regional supplements for Australia, Europe and North America. The
-supplements cover higher-detail features and include intermittent waterways, lake centre-lines and canals.
+supplements add more lakes and rivers than the main files.
 [Lakes and reservoirs](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/),
 [rivers and lake centre-lines](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/).
 
