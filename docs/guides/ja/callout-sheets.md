@@ -14,7 +14,7 @@ const spots=layoutCallouts(WORLD,{codes:["JP","CA","GB"],numbering:"given",polis
 console.log(spots.map(spot=>[spot.code,spot.number]),calloutFaults(spots.map(spot=>({x:spot.circle[0],y:spot.circle[1],hx:spot.start[0],hy:spot.start[1]})),spots[0]?.radius??0));
 ```
 
-`numbering:"given"`はコードの指定順です。表示範囲の外にある場所の番号は欠番になることがあります。`west-to-east`は、表示されている場所を引き出し線の始点の描画位置順に番号付けします。解答用紙を再利用するときは、地図、表示範囲、コードの順序、配置の設定をそろえてください。
+`numbering:"given"`はコードの指定順です。表示範囲の外にある場所の番号は欠番になることがあります。`west-to-east`は、表示されている場所に、引き出し線の始点が描かれた位置の順（西から東）で番号を付けます。解答用紙を再利用するときは、地図、表示範囲、コードの順序、配置の設定をそろえてください。
 
 ## プレビューと完成用の出力
 
