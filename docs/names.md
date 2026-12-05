@@ -22,8 +22,6 @@ Where two regions of one map would share a name, or a region is not the ISO subd
 
 The 23 merged provinces and cities of Vietnam's map of 2025 (`divisions/vn-2025`) have no ISO code yet, so kuni does not name them: each is written here with kuni's names for the old province whose name it kept, which a test holds to kuni's (`src/vietnam.test.js`).
 
-Four councils on `divisions/gb-2025` have Japanese renderings of the names used in the UK government orders. [The Northamptonshire (Structural Changes) Order 2020](https://www.legislation.gov.uk/uksi/2020/156/body/2020-02-14). [The Cumbria (Structural Changes) Order 2022](https://www.legislation.gov.uk/uksi/2022/331/pdfs/uksi_20220331_en.pdf#page=4).
-
 | Region | English | Japanese |
 | --- | --- | --- |
 | RU:X01~ | Unnamed piece of the Yamal coast | Natural Earth's (drawn, but left out of quizzes and lists: `unnamed`) |
@@ -40,10 +38,6 @@ Four councils on `divisions/gb-2025` have Japanese renderings of the names used 
 | IE:TA | North Tipperary | ノース・ティペラリー |
 | IE:TA_2 | South Tipperary | サウス・ティペラリー |
 | PH:SUN | Surigao del Norte | 北スリガオ州 |
-| GB-2025:E06000063 | Cumberland | カンバーランド |
-| GB-2025:E06000064 | Westmorland and Furness | ウェストモーランド・アンド・ファーネス |
-| GB-2025:NNH | North Northamptonshire | ノース・ノーサンプトンシャー |
-| GB-2025:WNH | West Northamptonshire | ウェスト・ノーサンプトンシャー |
 | VN-2025:07 | Tuyên Quang | トゥエンクアン省 |
 | VN-2025:02 | Lào Cai | ラオカイ省 |
 | VN-2025:69 | Thái Nguyên | タイグエン省 |

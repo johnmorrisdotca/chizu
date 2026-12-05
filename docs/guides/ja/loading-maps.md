@@ -29,7 +29,7 @@ const uk=await loadDivisions("gb-2025");
 console.log(DIVISIONS_CODES.includes("GB-2025"),uk?.id,uk?.regions.some((region)=>region.name==="Cumberland"));
 ```
 
-経度・緯度のデータは`/divisions-geo/gb-2025`、地物は`/features/divisions-gb-2025`です。Chizuのデータでは、カンバーランドとウェストモーランド・アンド・ファーネスの`code`にONSのコード（`E06000063`、`E06000064`）を使い、`iso`を省いています。
+経度・緯度のデータは`/divisions-geo/gb-2025`、地物は`/features/divisions-gb-2025`です。Chizuのデータでは、Cumberland と Westmorland and Furness の`code`にONSのコード（`E06000063`、`E06000064`）を使い、`iso`を省いています。
 
 その境界の出典は`CHIZU_SOURCE`（`@johnmorrisdotca/chizu/names`）です。Natural Earthと英国国家統計局（Office for National Statistics）の両方が入っています。Open Government Licence v3.0が求める表示は、データの提供者が指定した次の2行で、`CHIZU_SOURCE.ons.attribution`に英文のまま入っています。「Source: Office for National Statistics licensed under the Open Government Licence v.3.0」「Contains OS data © Crown copyright and database right 2025」。この英文は訳さずに載せてください。
 

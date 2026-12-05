@@ -27,7 +27,6 @@ what it was made from.
 | `runways`: the open runways of those airports, each from its two measured ends, with its width | OurAirports' `airports.csv` and `runways.csv` (https://github.com/davidmegginson/ourairports-data) at commit `13c732d99cd8a0147f3a42533bff671bcb8000cf`, read 2026-11-18, kept to the airports shipped; the airport is matched by its ICAO code (else IATA) and a point within 15 km of Wikidata's | The Unlicense (public domain) |
 | `harbours`: the 1,081 harbours, their tiers and places | Natural Earth 5.1.2 ports at 1:10m (`ne_10m_ports`), whose size rank (`scalerank`) gives the tier; the country is the Natural Earth 1:50m country that holds the point | Public domain |
 | `harbours`: the Japanese names | Wikidata, asked by `scripts/wikidata-ports.mjs` and kept in `scripts/data-wikidata-ports.json` | CC0 |
-| Japanese labels for Çukurova International Airport, Antwerp, Valparaíso and New York | The Japan External Trade Organization and Japan's Ministry of Land, Infrastructure, Transport and Tourism. [Source for each label](https://github.com/johnmorrisdotca/chizu/blob/main/docs/ports.md#what-there-is). | Individual place names |
 | The readings of the three places kuni does not have, the names that tell two regions of one map apart (Cork City), and the table of which ISO code a region has when Natural Earth's is out of date; the short Japanese name of Northern Cyprus (北キプロス) in `world-geo` | Written for this package, in `scripts/data-config.mjs` | MIT |
 
 ## kuni and Unicode CLDR
@@ -105,9 +104,6 @@ National Statistics' "Counties and Unitary Authorities (December 2025) Boundarie
 clipped to the coast at mean high water), on its Open Geography Portal
 (https://geoportal.statistics.gov.uk/datasets/ac443ef4c1de497a9675a6e72290f9cc). The United Kingdom's default map,
 `divisions/gb`, is still Natural Earth's alone, as it was; `gb-2025` takes its place at the next major release.
-
-Chizu writes Japanese forms for four council names from the [Northamptonshire Order 2020](https://www.legislation.gov.uk/uksi/2020/156/body/2020-02-14)
-and the [Cumbria Order 2022](https://www.legislation.gov.uk/uksi/2022/331/pdfs/uksi_20220331_en.pdf#page=4).
 
 Source: Office for National Statistics licensed under the Open Government Licence v.3.0
 

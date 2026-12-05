@@ -78,16 +78,6 @@ describe("the United Kingdom's map gb-2025", () => {
       ).toBeUndefined();
   });
 
-  it("has Japanese names for all councils in both the flat and geographic maps", async () => {
-    const map = await loadDivisions("gb-2025");
-    const geo = await loadDivisionsGeo("gb-2025");
-    expect(map.regions.every((region) => region.nameJa)).toBe(true);
-    expect(geo.features.every((feature) => feature.properties.nameJa)).toBe(true);
-    expect(map.regions.find((region) => region.code === "E06000064")?.nameJa).toBe(
-      "ウェストモーランド・アンド・ファーネス",
-    );
-  });
-
   it("keeps no region of Natural Earth's in England, Scotland or Wales", async () => {
     const map = await loadDivisions("gb-2025");
     // The ONS's kinds of council (ONS_TYPES), none of Natural Earth's ("administrative county", "unitary district", "london borough (royal)", …).

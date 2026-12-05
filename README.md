@@ -3,7 +3,7 @@
 <h1 align="center">Chizu <sub>地図</sub> — SVG maps for JavaScript</h1>
 
 <p align="center"><strong>The world as SVG maps for JavaScript and TypeScript, in English and Japanese.</strong><br>
-The world and its 253 countries and territories, each on its own, drawn from Natural Earth (public domain), and the regions of 33 countries: US states, Canada's provinces and territories, China's provinces, Germany, Brazil, Mexico, Australia, France, the United Kingdom, Japan's 47 prefectures. Seas, lakes, rivers, mountains and capitals on request, country and region names in English and Japanese, with ISO codes where available, and the engine around them: framing, zoom, insets, quiz distractors and numbered callouts for printed maps. Drawn as SVG text, or dragged and zoomed in any page, as one call. No dependencies.</p>
+The world and its 253 countries and territories, each on its own, drawn from Natural Earth (public domain), and the regions of 33 countries: US states, Canada's provinces and territories, China's provinces, Germany, Brazil, Mexico, Australia, France, the United Kingdom, Japan's 47 prefectures. Seas, lakes, rivers, mountains and capitals on request, country and region names in English and Japanese from kuni 国, with ISO 3166 codes where available, and the engine around them: framing, zoom, insets, quiz distractors and numbered callouts for printed maps. Drawn as SVG text, or dragged and zoomed in any page, as one call. No dependencies.</p>
 
 <p align="center">
   <a href="https://github.com/johnmorrisdotca/chizu/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/johnmorrisdotca/chizu/actions/workflows/ci.yml/badge.svg"></a>
@@ -102,7 +102,7 @@ const [caspian] = findFeatures((await loadFeatures("world"))!.features, "Caspian
 console.log(caspian!.code, caspian!.name, caspian!.kind);   // Q5484 Caspian Sea sea
 ```
 
-- **Airports and harbours**, `ports` marks the 600 busiest airports and 1,081 harbours, each list its own entry. All airports and most harbours have Japanese names. More marks appear as you zoom in. `runways` draws the runways from their measured ends. [docs/ports.md](./docs/ports.md).
+- **Airports and harbours**, `ports` marks the 600 busiest airports and 1,081 harbours, each list its own entry. Most have Japanese names. More marks appear as you zoom in. `runways` draws the runways from their measured ends. [docs/ports.md](./docs/ports.md).
 
 ```ts
 import WORLD from "@johnmorrisdotca/chizu/world";
