@@ -307,6 +307,7 @@ export function calloutSpaces(
  * @param keepOut - The native frame areas reserved against callout placement.
  * @param land - Native land geometry or land obstacles that labels must avoid.
  * @returns The same places, with the grid they were found on.
+ * @throws RangeError when the radius or frame cannot produce a finite grid.
  */
 export function calloutGrid(
   radius: number,
@@ -320,9 +321,11 @@ export function calloutGrid(
   const maxX = box.x + box.width - inset;
   const maxY = box.y + box.height - inset;
   const step = radius * HANDLE_CLEARANCE * SEARCH_STEP;
+  if (!Number.isFinite(step) || step <= 0) throw new RangeError("The callout radius must be positive and finite.");
   /* Evenly spaced from edge to edge, so the outermost ring of places is the frame's own band. */
   const cols = Math.max(1, Math.round((maxX - minX) / step) + 1);
   const rows = Math.max(1, Math.round((maxY - minY) / step) + 1);
+  if (!Number.isSafeInteger(cols * rows)) throw new RangeError("The callout frame must produce a finite grid.");
   const credit: CalloutObstacle = {
     minX: box.x + box.width - keepOut.bottom,
     minY: box.y + box.height - keepOut.right,

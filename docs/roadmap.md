@@ -9,7 +9,7 @@ Not here yet, and each welcome as an [issue](https://github.com/johnmorrisdotca/
 
 Shipped, from the list that was here:
 
-- **The outlines as longitude and latitude**, each an entry of their own, with no projection: `@johnmorrisdotca/chizu/world-geo` in 1.6.0 (the world at 1:110m, `src/world-geo-entry.ts:10`), and in 1.12.0 `@johnmorrisdotca/chizu/world-geo-detail` (the 1:50m world, `src/world-geo-detail-entry.ts:11`) and `@johnmorrisdotca/chizu/divisions-geo` (the regions of the 32 countries, `DIVISIONS_GEO_CODES` at `src/divisions-geo-entry.ts:23`, `loadDivisionsGeo` at line 44).
+- **The outlines as longitude and latitude.** The 1:110m world arrived in 1.6.0, followed by the 1:50m world and subdivision outlines in 1.12.0. The subdivision loader now has 33 countries and two dated maps. [Map reference](maps.md).
 - **Cities on the maps**, in 1.9.0: `drawChizu` takes `cities`, and each city is projected on the canvas it is drawn on (`placeCities`, `src/cities.ts:228`); a map of one country names only its own cities. They are kuni's cities, from `@johnmorrisdotca/chizu/cities` (`loadKuniCities`, `src/cities-entry.ts:43`), not Natural Earth's populated places. A town of your own is pinned by coordinates, since 1.5.0.
 - **A tag**, `<chizu-map>`, beside `mountChizu`, in 1.5.0 (`ChizuMapElement`, `src/element.ts:33`; `defineMap`, `src/element.ts:435`), with `<chizu-locator>` and `<chizu-quiz>`.
 

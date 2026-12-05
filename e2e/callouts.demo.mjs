@@ -23,6 +23,11 @@ const spots = (page) =>
     }),
   );
 
+const legendEntries = (page) =>
+  page
+    .locator(`${at("legend")} li`)
+    .evaluateAll((nodes) => nodes.map((node) => ({ code: node.dataset.code, number: node.value })));
+
 const crossings = (list) => {
   const turn = (p, q, r) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]);
   let count = 0;
@@ -90,6 +95,9 @@ test("zooming places the numbers again for what the window shows, and a country 
   expect(zoomed.length).toBeLessThan(20);
   expect(zoomed.length).toBeGreaterThan(0);
   expect(crossings(zoomed)).toBe(0);
+  await expect
+    .poll(() => legendEntries(page))
+    .toEqual(zoomed.map(({ code, number }) => ({ code, number })).sort((a, b) => a.number - b.number));
   const [x, y, w, h] = (await svg(page).getAttribute("viewBox")).split(" ").map(Number);
   for (const spot of zoomed) {
     expect(spot.cx).toBeGreaterThanOrEqual(x);
@@ -108,8 +116,7 @@ test("numbered west to east, the legend and the numbers follow the map and not t
   expect([...across].sort()).toEqual([...given].sort());
   const list = await spots(page);
   const byNumber = [...list].sort((a, b) => a.number - b.number);
-  const first = byNumber[0].code;
-  await expect(page.locator(`${at("legend")} li`).first()).toHaveAttribute("data-code", first);
+  await expect.poll(() => legendEntries(page)).toEqual(byNumber.map(({ code, number }) => ({ code, number })));
   const xs = byNumber.map((spot) => spot.x1);
   expect(xs).toEqual([...xs].sort((a, b) => a - b));
 });

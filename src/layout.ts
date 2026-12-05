@@ -51,11 +51,11 @@ export type CalloutRequest = {
   codes: readonly string[];
   /** The window the map is drawn in: circles are placed inside it. Default: the whole map. */
   box?: MapBox;
-  /** The circle's radius as a share of the window's width. Default 0.03. */
+  /** The circle's radius as a positive, finite share of the window's width. Default 0.03. */
   radiusRatio?: number;
   /**
-   * Finish with the slow pass that clears every near-miss: no two leaders closer than a circle's radius, no leader
-   * through another number, each leader leaving its region from the coast nearest its number. Worth its seconds on a
+   * Finish with the slow pass that looks for more clearance between leaders and numbers and better positions for
+   * the points where leaders leave their regions. Worth its seconds on a
    * sheet that is printed once; a map redrawn on every tap keeps to the quick walk. Default false.
    */
   polish?: boolean;
@@ -87,8 +87,8 @@ export const CALLOUT_RADIUS_RATIO = 0.03;
 /**
  * Numbered circles in the open space around and between the regions of a map, each with a leader line to its region.
  *
- * A circle sits in the water and not on the land, no two leaders cross, and a leader crosses as little land as it can
- * (see `placeCallouts` for how the three are weighed). The result is geometry only: draw it with `drawChizu`'s
+ * The placement favours open water, fewer crossings and shorter trips over land (see `placeCallouts` for how the three
+ * are weighed). In a crowded window circles can overlap or cover land. Draw the result with `drawChizu`'s
  * `callouts` option or with anything else that draws circles and lines. It is the same arrangement for the same map,
  * window and list, every time, with no randomness in it that is not seeded.
  *

@@ -5,7 +5,13 @@ order: 11
 description: Retain native geometry, resource versions and existing import/anchor contracts.
 ---
 
-## Updating within 1.x
+## Updating from 1.x to 2.x
+
+Starting in 2.0, the flat world, the 1990 map and the affected country maps draw Somaliland with Somalia and northern Cyprus with Cyprus. Somalia and Djibouti have updated neighbours. If you save quiz seeds, check rounds that include these places or their neighbours, since their distractor choices can change. Keep your existing version pinned when an old lesson needs the same choices. [2.0.0 changelog](../../CHANGELOG.md#200---2026-11-26).
+
+In 2.1, `world-geo` and `world-geo-detail` gained `labelLon` and `labelLat`, and `nameShortJa` for places with a shorter Japanese name. Use the label point for a globe and fall back to `nameJa` when `nameShortJa` is absent. [Map reference](../maps.md).
+
+## Fixed import paths
 
 Explicit country/division/feature export entries name existing wildcard paths. The map ids, region codes, source geometry, projection, native display defaults and seed behavior do not change. Existing `api.html` export anchors remain; new reference pages add the parameter, return and checked-example detail.
 

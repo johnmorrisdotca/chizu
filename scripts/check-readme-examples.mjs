@@ -2,7 +2,7 @@
 // under .readme-examples/, which imports the package by its name exactly as a reader would (the package names itself through its
 // `exports`, so this is the built package in this checkout). TypeScript blocks are type-checked together with the compiler's
 // own strictness and then run; JavaScript blocks are run. Flags on the fence: `no-run` type-checks and does not run (the block
-// needs a browser or a server), `no-check` skips the block (an excerpt). A block that fails is named by its line in README.md.
+// needs a browser or a server), `no-check` skips the block (an excerpt). A following `text` block gives the expected output.
 // An `@example` that ends in comment lines (`// 50 4`) says what it prints: those lines are compared with what it printed.
 import { spawnSync } from "node:child_process";
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -21,7 +21,8 @@ rmSync(work, { recursive: true, force: true });
 mkdirSync(work, { recursive: true });
 
 const blocks = [];
-for (const part of parts(readme)) {
+const readmeParts = parts(readme);
+for (const [index, part] of readmeParts.entries()) {
   if (part.type !== "code") continue;
   const [language, ...flags] = part.info.split(/\s+/);
   if (!["ts", "js", "mjs"].includes(language) || flags.includes("no-check")) continue;
@@ -29,7 +30,10 @@ for (const part of parts(readme)) {
   // A block is a module, so that its `await`s and its names are its own, and each file has the same imports as the block says.
   const file = join(work, `line-${part.line}.${typescript ? "ts" : "mjs"}`);
   writeFileSync(file, `${part.body}\nexport {};\n`);
-  blocks.push({ file, line: part.line, typescript, run: !flags.includes("no-run") });
+  let output = readmeParts[index + 1];
+  if (output?.type === "prose" && !output.text.trim()) output = readmeParts[index + 2];
+  const expected = output?.type === "code" && output.info === "text" ? output.body.trimEnd() : null;
+  blocks.push({ file, line: part.line, typescript, run: !flags.includes("no-run"), expected });
 }
 // Every export's examples, from its doc comment: a fenced block in each `@example`.
 for (const entry of apiOf()) {

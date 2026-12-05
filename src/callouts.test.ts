@@ -43,6 +43,13 @@ const crossingLeaders = (spots: ReadonlyArray<{ x: number; y: number; hx: number
  * where the room is.
  */
 describe("where a circle may sit", () => {
+  it("rejects an invalid radius or frame before searching the grid", () => {
+    for (const value of [0, -1, NaN, Infinity]) {
+      expect(() => placeCallouts([entry("a", 50, 50)], value, box)).toThrow(RangeError);
+    }
+    expect(() => placeCallouts([entry("a", 50, 50)], radius, { ...box, width: Infinity })).toThrow(RangeError);
+  });
+
   it("leaves out every place the circle would touch land", () => {
     const land = [blockOfLand(400, 300, 600, 500)];
     const places = calloutSpaces(radius, box, { bottom: 0, right: 0 }, land);
