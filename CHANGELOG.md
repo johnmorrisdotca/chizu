@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.1.2] - 2026-12-06
+
 ### Fixed
 
 - Pasted names keep their punctuation, including middle dots in トリニダード・トバゴ (Trinidad and Tobago) and commas in Bournemouth, Christchurch and Poole. Unknown map and feature identifiers return `null` even when they match inherited object properties.
