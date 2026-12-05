@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Japanese labels for four UK councils in `gb-2025`, Çukurova International Airport and the ports of Antwerp, Valparaíso and New York.
+
 ### Fixed
 
 - Pasted names keep their punctuation, including middle dots in トリニダード・トバゴ (Trinidad and Tobago) and commas in Bournemouth, Christchurch and Poole. Unknown map and feature identifiers return `null` even when they match inherited object properties.

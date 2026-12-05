@@ -23,7 +23,14 @@ console.log(AIRPORTS.length, HARBOURS.length, svg.includes('data-port="hnd"'));
 
 A place is `{ id, kind, code?, name: { en, ja? }, country, lat, lon, tier }`. An airport's `id` is its lower-case IATA code (`hnd`), else its ICAO code; a harbour's is its name as a slug (`yokohama`), with the country added where two share one. `code` is an airport's IATA code, else its ICAO code. `country` is the ISO 3166-1 alpha-2 code of the Natural Earth country that holds the point (`SOL` for Somaliland and `CYN` for Northern Cyprus, as in `world-geo`). An airport also has `passengers` and its `year`.
 
-The Japanese name is Wikidata's Japanese label, and `ja` is absent where Wikidata has none: a Japanese page then prints the English name (`portName(place, "ja")`), and nothing is translated by machine. 599 of the 600 airports and 838 of the 1,081 harbours have one.
+All 600 airports and 841 of the 1,081 harbours have a Japanese name. Most come from Wikidata's Japanese labels. A Japanese page displays the English name when `ja` is absent (`portName(place, "ja")`).
+
+| Place | Japanese label | Source |
+| --- | --- | --- |
+| Çukurova International Airport (COV) | チュクロバ国際空港 | [Japan External Trade Organization, airport infrastructure report](https://www.jetro.go.jp/ext_images/_Reports/01/46eb0761d955b1f3/20250041.pdf#page=7) |
+| Antwerp | アントワープ港 | [Japan External Trade Organization, interview with the Port of Antwerp](https://www.jetro.go.jp/biznews/2013/08/51f86ba4b0c20.html) |
+| Valparaíso | バルパライソ港 | [Japan External Trade Organization, Port of Valparaíso terminal expansion](https://www.jetro.go.jp/biznews/2026/08/7d3c83a87aa66ff5.html) |
+| New York | ニューヨーク港 | [Ministry of Land, Infrastructure, Transport and Tourism](https://www.mlit.go.jp/common/000043204.pdf#page=10) |
 
 ## Tiers
 

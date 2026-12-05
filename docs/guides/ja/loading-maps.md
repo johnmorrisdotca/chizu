@@ -29,7 +29,7 @@ const uk=await loadDivisions("gb-2025");
 console.log(DIVISIONS_CODES.includes("GB-2025"),uk?.id,uk?.regions.some((region)=>region.name==="Cumberland"));
 ```
 
-経度・緯度のデータは`/divisions-geo/gb-2025`、地物は`/features/divisions-gb-2025`です。ISO 3166-2のコードがまだない2つの区画は、ONSのコード（`E06000063`、`E06000064`）を`code`に使い、`iso`はありません。
+経度・緯度のデータは`/divisions-geo/gb-2025`、地物は`/features/divisions-gb-2025`です。Chizuのデータでは、カンバーランドとウェストモーランド・アンド・ファーネスの`code`にONSのコード（`E06000063`、`E06000064`）を使い、`iso`を省いています。
 
 その境界の出典は`CHIZU_SOURCE`（`@johnmorrisdotca/chizu/names`）です。Natural Earthと英国国家統計局（Office for National Statistics）の両方が入っています。Open Government Licence v3.0が求める表示は、データの提供者が指定した次の2行で、`CHIZU_SOURCE.ons.attribution`に英文のまま入っています。「Source: Office for National Statistics licensed under the Open Government Licence v.3.0」「Contains OS data © Crown copyright and database right 2025」。この英文は訳さずに載せてください。
 
@@ -49,6 +49,6 @@ console.log(now.regions.length, before.regions.length);
 // 34 63
 ```
 
-`vn`は次のメジャーバージョンまで63のままで、そこで34に変わります。ISO 3166-2はまだ63のままなので、34のうち合併した23には、ISOが更新されるまで`iso`がありません。ISOコードで結びつけたデータでは、この23は色がつきません。このようなデータは`code`で結びつけてください。合併した省・市は、名前を受け継いだ元の省のコードを`code`として使います（トゥエンクアン省は`07`）。一覧は[ISOコード](../../iso-codes.md)にあります。
+`vn`は次のメジャーバージョンまで63のままで、そこで34に変わります。Chizuのデータでは、合併した23の省・市に`iso`がありません。この23の値を地図と結びつけるときは`code`を使ってください。合併した省・市は、名前を受け継いだ元の省のコードを`code`として使います（トゥエンクアン省は`07`）。一覧は[ISOコード](../../iso-codes.md)にあります。
 
 [地図データ](../../map-data.md)、[ISOコード](../../iso-codes.md)、[国名の扱い](../../names.md)も参照してください。

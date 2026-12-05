@@ -92,7 +92,7 @@ const canada = (await loadDivisions("ca"))!;
 console.log(canada.regions.length, canada.regions.find((region) => region.iso === "CA-ON")!.name);   // 13 Ontario
 ```
 
-- **Seas, lakes, rivers, mountains and capitals**, a layer each map turns on (`features: ["water"]`): oceans, seas, bays and straits, lakes, rivers, deserts, ranges, peaks and capitals, named in English and Japanese and read in kana; searched, framed, chosen and numbered like any place.
+- **Seas, lakes, rivers, mountains and capitals**, in optional layers such as `features: ["water"]`. The features have English names, with Japanese names and kana readings where available. Search, frame, select or number them like other places.
 
 ```ts
 import { loadFeatures } from "@johnmorrisdotca/chizu/load";
@@ -102,7 +102,7 @@ const [caspian] = findFeatures((await loadFeatures("world"))!.features, "Caspian
 console.log(caspian!.code, caspian!.name, caspian!.kind);   // Q5484 Caspian Sea sea
 ```
 
-- **Airports and harbours**, `ports` marks the 600 busiest airports and 1,081 harbours, each list its own entry, named in English and Japanese, more of them as the window closes in; `runways` draws each airport's runways from their measured ends. [docs/ports.md](./docs/ports.md).
+- **Airports and harbours**, `ports` marks the 600 busiest airports and 1,081 harbours, each list its own entry. All airports and most harbours have Japanese names. More marks appear as you zoom in. `runways` draws the runways from their measured ends. [docs/ports.md](./docs/ports.md).
 
 ```ts
 import WORLD from "@johnmorrisdotca/chizu/world";

@@ -15,6 +15,18 @@ export const NOT_TRAFFIC = {
   Q115481355: "King Salman International Airport: the figure is a plan for an airport not yet open",
 };
 
+// Japanese names from the references in docs/ports.md, used where the Wikidata snapshot has no label.
+export const AIRPORT_NAMES_JA = {
+  Q8077814: "チュクロバ国際空港",
+};
+
+/** Natural Earth port ids, which distinguish places with the same name. */
+export const HARBOUR_NAMES_JA = {
+  1730089039: "アントワープ港",
+  1730089555: "バルパライソ港",
+  1730089663: "ニューヨーク港",
+};
+
 /** A harbour's tier from Natural Earth's scalerank (3 the largest, 8 the smallest): up to 4, then 5, then 6 and below. */
 export const HARBOUR_TIER_RANKS = [4, 5];
 

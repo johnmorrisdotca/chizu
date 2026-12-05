@@ -145,6 +145,11 @@ export const NAME_FIXES = {
   "IE:TA": { name: "North Tipperary", nameJa: "ノース・ティペラリー" },
   "IE:TA_2": { name: "South Tipperary", nameJa: "サウス・ティペラリー" },
   "PH:SUN": { name: "Surigao del Norte", nameJa: "北スリガオ州" },
+  // Japanese forms of the names in the 2020 Northamptonshire and 2022 Cumbria Orders (see docs/names.md).
+  "GB-2025:E06000063": { nameJa: "カンバーランド" },
+  "GB-2025:E06000064": { nameJa: "ウェストモーランド・アンド・ファーネス" },
+  "GB-2025:NNH": { nameJa: "ノース・ノーサンプトンシャー" },
+  "GB-2025:WNH": { nameJa: "ウェスト・ノーサンプトンシャー" },
   // Vietnam's merged provinces and cities of 2025, named as the province whose name each kept (vietnam.mjs).
   ...Object.fromEntries(VIETNAM_2025.merged.map(({ code, name, nameJa }) => [`VN-2025:${code}`, { name, nameJa }])),
   // A city since 2025-01-01 (Resolution 175/2024/QH15), made of the whole of Thừa Thiên–Huế province.

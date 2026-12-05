@@ -42,7 +42,8 @@ describe("the airports", () => {
     expect(haneda).toMatchObject({ code: "HND", country: "JP", name: { ja: "東京国際空港" } });
     expect(AIRPORTS.find((one) => one.id === "lhr")?.country).toBe("GB");
     expect(AIRPORTS.find((one) => one.id === "bsl")?.country).toBe("FR");
-    expect(AIRPORTS.filter((one) => one.name.ja === undefined).length).toBeLessThanOrEqual(3);
+    expect(AIRPORTS.every((one) => one.name.ja)).toBe(true);
+    expect(AIRPORTS.find((one) => one.id === "cov")?.name.ja).toBe("チュクロバ国際空港");
     expect(AIRPORTS.every((one) => (one.code ?? "") === (one.code ?? "").toUpperCase())).toBe(true);
   });
   it("are credited in both languages", () => {
@@ -62,6 +63,9 @@ describe("the harbours", () => {
   it("name Yokohama in Japanese, and keep English where Wikidata has no label", () => {
     const yokohama = HARBOURS.find((one) => one.id === "yokohama")!;
     expect(yokohama).toMatchObject({ country: "JP", name: { en: "Yokohama", ja: "横浜港" } });
+    expect(HARBOURS.find((one) => one.id === "antwerpen")?.name.ja).toBe("アントワープ港");
+    expect(HARBOURS.find((one) => one.id === "valparaiso")?.name.ja).toBe("バルパライソ港");
+    expect(HARBOURS.find((one) => one.id === "new-york")?.name.ja).toBe("ニューヨーク港");
     expect(HARBOURS.filter((one) => one.name.ja !== undefined).length).toBeGreaterThan(800);
     expect(HARBOURS.some((one) => one.name.ja === undefined)).toBe(true);
     expect(HARBOURS.every((one) => !/[(（]/.test(one.name.ja ?? ""))).toBe(true);

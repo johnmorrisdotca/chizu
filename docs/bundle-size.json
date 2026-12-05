@@ -22,20 +22,20 @@
       "gzip": 1574828
     },
     "./airports": {
-      "minified": 148750,
-      "gzip": 31249
+      "minified": 148812,
+      "gzip": 31261
     },
     "./harbours": {
-      "minified": 156511,
-      "gzip": 32388
+      "minified": 156661,
+      "gzip": 32412
     },
     "./runways": {
       "minified": 45930,
       "gzip": 18891
     },
     "./load": {
-      "minified": 19681345,
-      "gzip": 7072326
+      "minified": 19681715,
+      "gzip": 7072411
     },
     "./world": {
       "minified": 179685,
@@ -62,16 +62,16 @@
       "gzip": 409129
     },
     "./divisions-geo": {
-      "minified": 4455644,
-      "gzip": 1076385
+      "minified": 4456022,
+      "gzip": 1076433
     },
     "./element": {
-      "minified": 19130649,
-      "gzip": 6895811
+      "minified": 19131019,
+      "gzip": 6895899
     },
     "./element/define": {
-      "minified": 19130664,
-      "gzip": 6896124
+      "minified": 19131034,
+      "gzip": 6896175
     },
     "./countries/ad": {
       "minified": 1370,
@@ -1142,8 +1142,8 @@
       "gzip": 125479
     },
     "./divisions/gb-2025": {
-      "minified": 298771,
-      "gzip": 111411
+      "minified": 299141,
+      "gzip": 111487
     },
     "./divisions/ie": {
       "minified": 117704,

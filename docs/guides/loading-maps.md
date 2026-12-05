@@ -29,7 +29,7 @@ const uk=await loadDivisions("gb-2025");
 console.log(DIVISIONS_CODES.includes("GB-2025"),uk?.id,uk?.regions.some((region)=>region.name==="Cumberland"));
 ```
 
-Its regions in degrees are `/divisions-geo/gb-2025`, its features `/features/divisions-gb-2025`. Its two councils that ISO 3166-2 has not coded have their ONS codes (`E06000063`, `E06000064`) and no `iso`.
+Its regions in degrees are `/divisions-geo/gb-2025`, its features `/features/divisions-gb-2025`. In Chizu's data, Cumberland and Westmorland and Furness use their ONS codes (`E06000063`, `E06000064`) and omit `iso`.
 
 Where those boundaries come from is on `CHIZU_SOURCE` (`@johnmorrisdotca/chizu/names`): it names both Natural Earth and the Office for National Statistics. The Open Government Licence v3.0 requires the attribution statement the provider specifies, and `CHIZU_SOURCE.ons.attribution` quotes it: "Source: Office for National Statistics licensed under the Open Government Licence v.3.0" and "Contains OS data © Crown copyright and database right 2025".
 
@@ -49,6 +49,6 @@ console.log(now.regions.length, before.regions.length);
 // 34 63
 ```
 
-`vn` stays the 63 until the next major version, when it becomes the 34. ISO 3166-2 still lists the 63, so 23 of the 34 (the merged ones) have no `iso` until it is updated, and a figure keyed by ISO code does not colour them: key such figures by `code`. Each merged unit keeps the code of the old province whose name it took (Tuyên Quang is `07`). [ISO codes](../iso-codes.md) lists them.
+`vn` stays the 63 until the next major version, when it becomes the 34. In Chizu's data the 23 merged provinces and cities omit `iso`. Key figures for these places by `code`. Each merged unit keeps the code of the old province whose name it took (Tuyên Quang is `07`). [ISO codes](../iso-codes.md).
 
 See [map data](../map-data.md), [ISO codes](../iso-codes.md) and [the country naming rules](../names.md).
