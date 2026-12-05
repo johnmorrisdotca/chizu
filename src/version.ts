@@ -9,4 +9,4 @@
  * // true
  * ```
  */
-export const VERSION = "2.1.2";
+export const VERSION = "2.1.3";

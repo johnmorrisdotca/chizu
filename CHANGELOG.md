@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.1.3] - 2026-12-06
+
 ### Fixed
 
 - Five harbours gain Japanese labels from Wikidata, including Antwerpen and New York. England Peak and Thudaka Peak use English fallback where Natural Earth supplied Japanese names for other places.
