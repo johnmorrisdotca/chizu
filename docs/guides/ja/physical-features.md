@@ -24,4 +24,6 @@ if(layer){
 
 英語・日本語の名前、読み、コードで検索できます。元のデータに日本語名や読みのない地物もあります。その場合は標準の代替表示を使い、名前を作って補いません。`featureMap`を使うと、同じキャンバスで地物を地域として扱い、表示範囲、クイズ、貼り付けた名前の道具を使えます。
 
+ChizuはNatural Earthの湖沼・河川の基本データを使います。Natural Earthの追加データはオーストラリア・ヨーロッパ・北アメリカを対象としています。Chizuの日本向け地物レイヤーには東京湾と信濃川は含まれていません。[Natural Earthの自然地物データ](https://www.naturalearthdata.com/downloads/10m-physical-vectors/)。
+
 [地物の出典と名前のリファレンス](../../features.md)と[上流データの既知の問題](../../upstream-name-issues.md)は、そのまま残しています。

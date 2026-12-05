@@ -48,3 +48,44 @@ These 32 of the 1,645 regions have no code (the 1,378 of the 33 countries' maps,
 | VN-2025 | `DN` | Da Nang | Da Nang since 2025-07-01, made of Da Nang (VN-DN) and Quảng Nam (VN-27) by Resolution 202/2025/QH15; ISO 3166-2 has no code for it yet |
 | VN-2025 | `HP` | Haiphong | Haiphong since 2025-07-01, made of Haiphong (VN-HP) and Hải Dương (VN-61) by Resolution 202/2025/QH15; ISO 3166-2 has no code for it yet |
 | VN-2025 | `SG` | Ho Chi Minh City | Ho Chi Minh City since 2025-07-01, made of Ho Chi Minh City (VN-SG), Bà Rịa–Vũng Tàu (VN-43) and Bình Dương (VN-57) by Resolution 202/2025/QH15; ISO 3166-2 has no code for it yet |
+
+## Vietnam's domestic province codes
+
+Use this table when joining figures keyed by Vietnam's two-digit administrative codes to `divisions/vn-2025`. For example, domestic `33` is Hưng Yên, which has Chizu `code` `66`. Chizu `code` `33` is Đắk Lắk. Keep the leading zeros in the domestic codes. [Decision 19/2025/QĐ-TTg, Appendix I](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/19ttg.signed.pdf#page=4).
+
+| Domestic code | `divisions/vn-2025` code | Region on the map |
+| --- | --- | --- |
+| `01` | `HN` | Hanoi |
+| `04` | `04` | Cao Bằng |
+| `08` | `07` | Tuyên Quang |
+| `11` | `71` | Điện Biên |
+| `12` | `01` | Lai Châu |
+| `14` | `05` | Sơn La |
+| `15` | `02` | Lào Cai |
+| `19` | `69` | Thái Nguyên |
+| `20` | `09` | Lạng Sơn |
+| `22` | `13` | Quảng Ninh |
+| `24` | `56` | Bắc Ninh |
+| `25` | `68` | Phú Thọ |
+| `31` | `HP` | Haiphong |
+| `33` | `66` | Hưng Yên |
+| `37` | `18` | Ninh Bình |
+| `38` | `21` | Thanh Hóa |
+| `40` | `22` | Nghệ An |
+| `42` | `23` | Hà Tĩnh |
+| `44` | `25` | Quảng Trị |
+| `46` | `26` | Huế |
+| `48` | `DN` | Da Nang |
+| `51` | `29` | Quảng Ngãi |
+| `52` | `30` | Gia Lai |
+| `56` | `34` | Khánh Hòa |
+| `66` | `33` | Đắk Lắk |
+| `68` | `35` | Lâm Đồng |
+| `75` | `39` | Đồng Nai |
+| `79` | `SG` | Ho Chi Minh City |
+| `80` | `37` | Tây Ninh |
+| `82` | `45` | Đồng Tháp |
+| `86` | `49` | Vĩnh Long |
+| `91` | `44` | An Giang |
+| `92` | `CT` | Cần Thơ |
+| `96` | `59` | Cà Mau |

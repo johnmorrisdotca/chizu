@@ -23,7 +23,17 @@ console.log(AIRPORTS.length, HARBOURS.length, svg.includes('data-port="hnd"'));
 
 A place is `{ id, kind, code?, name: { en, ja? }, country, lat, lon, tier }`. An airport's `id` is its lower-case IATA code (`hnd`), else its ICAO code; a harbour's is its name as a slug (`yokohama`), with the country added where two share one. `code` is an airport's IATA code, else its ICAO code. `country` is the ISO 3166-1 alpha-2 code of the Natural Earth country that holds the point (`SOL` for Somaliland and `CYN` for Northern Cyprus, as in `world-geo`). An airport also has `passengers` and its `year`.
 
-The Japanese name is Wikidata's Japanese label, and `ja` is absent where Wikidata has none: a Japanese page then prints the English name (`portName(place, "ja")`), and nothing is translated by machine. 599 of the 600 airports and 838 of the 1,081 harbours have one.
+The Japanese name is Wikidata's Japanese label, and `ja` is absent where the build has no matching label: a Japanese page then prints the English name (`portName(place, "ja")`), and nothing is translated by machine. 599 of the 600 airports and 843 of the 1,081 harbours have one.
+
+The labels below were checked on 2026-12-05. Antwerpen and New York join by port ID because their English names differ from the labels in Wikidata. The other three use the build's fallback to a nearby place of the same name.
+
+| Natural Earth name and ID | Japanese label | Wikidata revision | Port authority |
+| --- | --- | --- | --- |
+| Antwerpen (`1730089039`) | アントワープ港 | [Q662529](https://www.wikidata.org/wiki/Special:PermanentLink/2569492718) | [Port of Antwerp-Bruges, Antwerp port area](https://www.portofantwerpbruges.com/en/our-port) |
+| New York (`1730089663`) | ニューヨーク港 | [Q1995529](https://www.wikidata.org/wiki/Special:PermanentLink/2569620147) | [Port Authority of New York and New Jersey, facilities map](https://corpinfo.panynj.gov/content/dam/port/customer-library-pdfs/211215_JV_PORT_Port%20Facilities%20Map_V3.pdf) |
+| Campeche (`1730088183`) | カンペチェ | [Q61301](https://www.wikidata.org/wiki/Special:PermanentLink/2578269047) | [Administración Portuaria Integral de Campeche, Lerma](https://apicampeche.com.mx/lerma/) |
+| Tacoma (`1730088985`) | タコマ | [Q199797](https://www.wikidata.org/wiki/Special:PermanentLink/2575301077) | [City of Tacoma, Port of Tacoma](https://tacoma.gov/government/departments/community-and-economic-development/economic-development/port-of-tacoma/) |
+| Tampa (`1730089655`) | タンパ | [Q49255](https://www.wikidata.org/wiki/Special:PermanentLink/2576101038) | [Florida Department of Transportation, Port Tampa Bay](https://www.fdot.gov/seaport/default.shtm) |
 
 ## Tiers
 

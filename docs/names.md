@@ -20,7 +20,7 @@ kuni 1.1.0 took over every name, continent and correction chizu 1.1.0 kept here,
 
 Where two regions of one map would share a name, or a region is not the ISO subdivision kuni names, the name is written here (`NAME_FIXES`):
 
-The 23 merged provinces and cities of Vietnam's map of 2025 (`divisions/vn-2025`) have no ISO code yet, so kuni does not name them: each is written here with kuni's names for the old province whose name it kept, which a test holds to kuni's (`src/vietnam.test.js`).
+The 23 merged provinces and cities of Vietnam's map of 2025 (`divisions/vn-2025`) omit `iso` in Chizu's pinned data. Each uses kuni's names for the old province whose name it kept, which a test holds to kuni's (`src/vietnam.test.js`).
 
 | Region | English | Japanese |
 | --- | --- | --- |

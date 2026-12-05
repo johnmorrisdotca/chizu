@@ -57,6 +57,17 @@ describe("the features' data", () => {
     }
   }, 120_000);
 
+  it("falls back to English for the peaks with mismatched Japanese labels", async () => {
+    const antarctica = await layerOf("country-aq");
+    const canada = await layerOf("divisions-ca");
+    const england = antarctica.features.find((feature) => feature.code === "Q5377995");
+    const thudaka = canada.features.find((feature) => feature.code === "Q7798675");
+    expect(england?.name).toBe("England Peak");
+    expect(thudaka?.name).toBe("Thudaka Peak");
+    expect(england?.nameJa).toBeUndefined();
+    expect(thudaka?.nameJa).toBeUndefined();
+  });
+
   it("gives the world the great water, each once though Natural Earth draws the Pacific and the Atlantic in halves", async () => {
     const layer = await layerOf("world");
     const named = (name: string) => layer.features.filter((feature) => feature.name === name);

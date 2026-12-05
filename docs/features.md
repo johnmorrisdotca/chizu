@@ -35,9 +35,11 @@ Left out, with the reason (`FEATURE_FILES` in `scripts/features-config.mjs`): Na
 the three river mouths it draws as sea and names as the river (the Amazon, the Yangtze, the Columbia), which the
 rivers file draws; the centre-lines it runs through lakes; islands and island groups, which the maps already draw as
 land; the continents, which are the world's own groups; stretches of coast and historical regions (Brittany,
-Karelia), which are not physical features; and spot heights with no name. Natural Earth's regional supplements (more
-lakes and rivers in North America and Europe, ranked 10 to 12) are not read: they are for maps zoomed in further than
-these, and most of their names have no Japanese.
+Karelia), which are not physical features; and spot heights with no name. The build reads Natural Earth's main lake
+and river files. Natural Earth also publishes regional supplements for Australia, Europe and North America. The
+supplements cover higher-detail features and include intermittent waterways, lake centre-lines and canals.
+[Lakes and reservoirs](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/),
+[rivers and lake centre-lines](https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/).
 
 ### Which map has which
 
@@ -56,13 +58,13 @@ these, and most of their names have no Japanese.
 | world | 50 | 24 | 47 | 25 | 22 | 173 | 340 of 341 | 339 of 341 | 203 kB (66 kB) |
 | divisions-jp | 10 | 1 | 3 | 1 | 8 | 47 | 70 of 70 | 70 of 70 | 29 kB (10 kB) |
 | country-jp | 10 | 1 | 3 | 1 | 8 | 1 | 24 of 24 | 24 of 24 | 19 kB (8 kB) |
-| divisions-us | 18 | 64 | 100 | 40 | 39 | 49 | 290 of 310 | 279 of 310 | 227 kB (78 kB) |
+| divisions-us | 18 | 64 | 100 | 40 | 39 | 51 | 292 of 312 | 281 of 312 | 227 kB (78 kB) |
 | divisions-gb | 7 | 4 | 5 | 2 | 2 | 150 | 162 of 170 | 161 of 170 | 56 kB (16 kB) |
 | divisions-gb-2025 | 7 | 4 | 5 | 2 | 2 | 149 | 161 of 169 | 160 of 169 | 57 kB (16 kB) |
 | divisions-fr | 7 | 1 | 16 | 6 | 4 | 92 | 122 of 126 | 121 of 126 | 58 kB (19 kB) |
 | divisions-de | 4 | 3 | 8 | 5 | 5 | 15 | 39 of 40 | 39 of 40 | 37 kB (14 kB) |
 | divisions-cn | 9 | 48 | 99 | 36 | 40 | 31 | 217 of 263 | 92 of 263 | 166 kB (58 kB) |
-| divisions-ca | 50 | 70 | 75 | 27 | 29 | 13 | 242 of 264 | 235 of 264 | 261 kB (91 kB) |
+| divisions-ca | 50 | 70 | 75 | 27 | 29 | 13 | 241 of 264 | 235 of 264 | 261 kB (91 kB) |
 | divisions-ru | 36 | 46 | 100 | 40 | 37 | 82 | 318 of 341 | 306 of 341 | 249 kB (85 kB) |
 
 286 maps have a file of features, 6.7 MB in all; the largest is Canada alone's, 280 kB. A test holds the world's to
@@ -79,7 +81,7 @@ the source draws it.
 
 - **English.** A sea's, a landform's and a peak's are Natural Earth's (`name_en`). A lake's and a river's are
   Wikidata's label: Natural Earth writes only their stems ("Erie", "Ishikari").
-- **Japanese.** Natural Earth's own `name_ja` where it has one; else Wikidata's Japanese label, by the feature's
+- **Japanese.** Natural Earth's own `name_ja` where it has one and it matches the place (see [confirmed mismatches](upstream-name-issues.md)); else Wikidata's Japanese label, by the feature's
   Wikidata item; else none (the feature is named in English in both languages), never a guess. Natural Earth's river
   file carries no Wikidata item and no Japanese, so each river is matched to Wikidata by its name (or its name and
   "River") and its place: the item whose coordinates lie within 120 km of the river's line, or within 600 km for a
@@ -96,8 +98,8 @@ the source draws it.
 - **Disputed names** are the sources' own, and the package takes no side: the sea between Japan and Korea is "Sea of
   Japan" (日本海) in Natural Earth and on Wikidata, and Korea calls it the East Sea (東海).
 
-Of every feature the build reads (all maps), 2,135 Japanese names are Natural Earth's, 656 Wikidata's and 1,365 kuni's,
-and 508 have none. The Wikidata answers are kept in `scripts/data-wikidata.json`, so `pnpm data` needs no network for
+Of every feature the build reads, 2,133 Japanese names are Natural Earth's, 656 Wikidata's and 1,397 kuni's.
+The other 509 have no Japanese name. The Wikidata answers are kept in `scripts/data-wikidata.json`, so `pnpm data` needs no network for
 them and makes the same files every time; `pnpm data:wikidata` asks again, in a few large queries.
 
 ## The shape of a feature

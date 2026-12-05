@@ -3,9 +3,9 @@
 //
 //   - Airports: every airport with a passengers-per-year figure (P3872) from FIRST_YEAR on, its highest, with the year;
 //     for the busiest AIRPORT_POOL, the IATA and ICAO codes, the point, the English and Japanese labels.
-//   - Harbours: Natural Earth's ports carry no Japanese name. For each, the Wikidata port whose English label (less "Port
-//     of") is its name and which lies within PORT_MATCH_KM of its point, else a place of that label within PLACE_MATCH_KM
-//     (the one with the most Wikipedia articles); its Japanese label. A harbour with no such item keeps its English name.
+//   - Harbours: Natural Earth's ports carry no Japanese name. Take the Japanese label from the documented Wikidata port
+//     or a port of the same name within PORT_MATCH_KM, else a matching place within PLACE_MATCH_KM. An automatic match
+//     prefers the item with the most Wikipedia articles. Without a match, a harbour keeps its English name.
 //
 // The answers are kept in the repository, so the build needs no network for them and makes the same files every time;
 // run this on purpose, when the names and figures should be brought up to date. It asks the public query service one
@@ -17,7 +17,15 @@ import process from "node:process";
 import { geoDistance } from "d3-geo";
 
 import { lowerProperties, root, source } from "./natural-earth.mjs";
-import { AIRPORT_POOL, FIRST_YEAR, NOT_TRAFFIC, PLACE_MATCH_KM, PORT_MATCH_KM, PORTS_FILES } from "./ports-config.mjs";
+import {
+  AIRPORT_POOL,
+  FIRST_YEAR,
+  HARBOUR_WIKIDATA,
+  NOT_TRAFFIC,
+  PLACE_MATCH_KM,
+  PORT_MATCH_KM,
+  PORTS_FILES,
+} from "./ports-config.mjs";
 import { chunks, qid, sparql } from "./wikidata.mjs";
 
 const EARTH_KM = 6371;
@@ -96,7 +104,10 @@ async function harbours() {
     );
   }
   const portItems = await sparql(`SELECT DISTINCT ?item ?coord ?en ?ja ?links WHERE {
-    ?item wdt:P31/wdt:P279* ${PORT}; wdt:P625 ?coord; rdfs:label ?ja FILTER(lang(?ja) = "ja").
+    { ?item wdt:P31/wdt:P279* ${PORT} } UNION { VALUES ?item { ${Object.values(HARBOUR_WIKIDATA)
+      .map((id) => `wd:${id}`)
+      .join(" ")} } }
+    ?item wdt:P625 ?coord; rdfs:label ?ja FILTER(lang(?ja) = "ja").
     ?item rdfs:label ?en FILTER(lang(?en) = "en"). ?item wikibase:sitelinks ?links. }`);
   const of = (rows) =>
     rows.map((row) => ({
@@ -115,7 +126,11 @@ async function harbours() {
       list
         .filter((item) => item.en === want && kilometres(item.at, port.at) <= km)
         .sort((a, b) => b.links - a.links || (a.q < b.q ? -1 : 1))[0];
-    const item = near(asPorts, PORT_MATCH_KM) ?? near(asPlaces, PLACE_MATCH_KM);
+    const explicitId = HARBOUR_WIKIDATA[port.key];
+    const explicit = explicitId
+      ? asPorts.find((item) => item.q === explicitId && kilometres(item.at, port.at) <= PORT_MATCH_KM)
+      : undefined;
+    const item = explicit ?? near(asPorts, PORT_MATCH_KM) ?? near(asPlaces, PLACE_MATCH_KM);
     if (item) answer[port.key] = { q: item.q, ja: item.ja };
   }
   console.log(`harbours: ${Object.keys(answer).length} of ${ports.length} have a Japanese name`);

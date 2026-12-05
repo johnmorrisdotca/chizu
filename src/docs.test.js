@@ -270,6 +270,16 @@ describe("the README's promises", () => {
     }
   });
 
+  it("documents a domestic province code for every region on the dated Viet Nam map", async () => {
+    const { default: map } = await DIVISIONS_LOADERS["vn-2025"]();
+    const docs = readFileSync("docs/iso-codes.md", "utf8");
+    const rows = [...docs.matchAll(/^\| `([0-9]{2})` \| `([0-9A-Z]{2})` \| ([^|]+) \|$/gm)];
+    expect(new Set(rows.map(([, domestic]) => domestic)).size).toBe(map.regions.length);
+    expect(rows.map(([, , code, label]) => [code, label]).sort()).toEqual(
+      map.regions.map(({ code, name }) => [code, name]).sort(),
+    );
+  });
+
   it("keeps the worked examples true: what the README says the calls give is what they give", () => {
     const question = findQuestion(world, "FR", seededRandom(7));
     expect(readme).toContain(

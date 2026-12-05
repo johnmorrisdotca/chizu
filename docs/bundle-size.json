@@ -26,16 +26,16 @@
       "gzip": 31249
     },
     "./harbours": {
-      "minified": 156511,
-      "gzip": 32388
+      "minified": 156701,
+      "gzip": 32415
     },
     "./runways": {
       "minified": 45930,
       "gzip": 18891
     },
     "./load": {
-      "minified": 19681345,
-      "gzip": 7072327
+      "minified": 19681249,
+      "gzip": 7072307
     },
     "./world": {
       "minified": 179685,
@@ -63,15 +63,15 @@
     },
     "./divisions-geo": {
       "minified": 4455644,
-      "gzip": 1076377
+      "gzip": 1076385
     },
     "./element": {
-      "minified": 19130649,
-      "gzip": 6896046
+      "minified": 19130553,
+      "gzip": 6895787
     },
     "./element/define": {
-      "minified": 19130664,
-      "gzip": 6896025
+      "minified": 19130568,
+      "gzip": 6896101
     },
     "./countries/ad": {
       "minified": 1370,
@@ -1262,8 +1262,8 @@
       "gzip": 9788
     },
     "./features/country-aq": {
-      "minified": 59717,
-      "gzip": 21279
+      "minified": 59677,
+      "gzip": 21268
     },
     "./features/country-ar": {
       "minified": 50172,
@@ -1382,8 +1382,8 @@
       "gzip": 1392
     },
     "./features/country-ca": {
-      "minified": 284212,
-      "gzip": 98398
+      "minified": 284184,
+      "gzip": 98389
     },
     "./features/country-cc": {
       "minified": 605,
@@ -2250,8 +2250,8 @@
       "gzip": 48936
     },
     "./features/divisions-ca": {
-      "minified": 264466,
-      "gzip": 89724
+      "minified": 264438,
+      "gzip": 89716
     },
     "./features/divisions-ch": {
       "minified": 11701,

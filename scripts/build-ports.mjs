@@ -285,9 +285,12 @@ async function main() {
   );
   const portFeatures = (await source("ne_10m_ports.geojson", PORTS_FILES)).features;
   const harbourList = harbours(portFeatures, countryOf);
+  const harbourLabelUpdate = wikidata.harbourLabelsRetrieved
+    ? `, with labels added ${wikidata.harbourLabelsRetrieved}`
+    : "";
   write(
     "harbours.data.ts",
-    `${harbourList.length} harbours: Natural Earth 5.1.2 ports at 1:10m (public domain); Japanese names from Wikidata (CC0), retrieved ${wikidata.retrieved}.`,
+    `${harbourList.length} harbours: Natural Earth 5.1.2 ports at 1:10m (public domain); Japanese names from Wikidata (CC0), retrieved ${wikidata.retrieved}${harbourLabelUpdate}.`,
     harbourList,
   );
   const lost = [...airportList, ...harbourList].filter((one) => one.country === "");

@@ -24,4 +24,6 @@ if(layer){
 
 Feature lookup accepts English/Japanese names, readings and codes. Some upstream features have no Japanese label or reading; retain the native fallback and do not invent names. `featureMap` lets the framing, quiz and pasted-name tools operate on selected features using the same canvas.
 
+Chizu uses Natural Earth's main lake and river files. Natural Earth's supplements cover Australia, Europe and North America. Tokyo Bay and the Shinano River are absent from the layers shipped for Japan. [Natural Earth physical vectors](https://www.naturalearthdata.com/downloads/10m-physical-vectors/).
+
 The complete [physical feature source and naming reference](../features.md) and [known upstream issues](../upstream-name-issues.md) remain preserved.

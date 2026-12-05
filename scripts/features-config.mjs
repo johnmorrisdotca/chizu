@@ -98,6 +98,12 @@ export const SEATS_KUNI_LACKS = {
 /** The groups a caller turns on, in the order they are drawn: seas under the land, the rest on it. */
 export const FEATURE_GROUPS = ["marine", "landforms", "lakes", "rivers", "peaks", "capitals"];
 
+/** Natural Earth labels confirmed to name a different place. Evidence is in docs/upstream-name-issues.md. */
+export const INCORRECT_JAPANESE_FEATURE_NAMES = {
+  1159105391: "ピーク地方", // England Peak, Antarctica
+  1159106327: "穂高岳", // Thudaka Peak, British Columbia
+};
+
 /*
  * HOW FAR DOWN THE RANKS EACH MAP GOES. Natural Earth ranks every feature (`scalerank`, 0 the Pacific, 9 or 10 a
  * small lake), for the scale it is shown at. The world, a thousand units across, takes the top of each list; a

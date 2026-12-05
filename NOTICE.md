@@ -26,7 +26,7 @@ what it was made from.
 | `airports`: the 600 busiest airports, their tiers, codes, points and names | Wikidata (https://www.wikidata.org/), asked by `scripts/wikidata-ports.mjs` and kept in `scripts/data-wikidata-ports.json`: each airport's passengers a year (P3872) of 2015 or later, its IATA and ICAO codes, point, and English and Japanese labels. The country is the Natural Earth 1:50m country that holds the point | CC0 |
 | `runways`: the open runways of those airports, each from its two measured ends, with its width | OurAirports' `airports.csv` and `runways.csv` (https://github.com/davidmegginson/ourairports-data) at commit `13c732d99cd8a0147f3a42533bff671bcb8000cf`, read 2026-11-18, kept to the airports shipped; the airport is matched by its ICAO code (else IATA) and a point within 15 km of Wikidata's | The Unlicense (public domain) |
 | `harbours`: the 1,081 harbours, their tiers and places | Natural Earth 5.1.2 ports at 1:10m (`ne_10m_ports`), whose size rank (`scalerank`) gives the tier; the country is the Natural Earth 1:50m country that holds the point | Public domain |
-| `harbours`: the Japanese names | Wikidata, asked by `scripts/wikidata-ports.mjs` and kept in `scripts/data-wikidata-ports.json` | CC0 |
+| `harbours`: the Japanese names | Wikidata, asked by `scripts/wikidata-ports.mjs` and kept in `scripts/data-wikidata-ports.json`; see [docs/ports.md](docs/ports.md) for the port IDs and place matches used in the label update | CC0 |
 | The readings of the three places kuni does not have, the names that tell two regions of one map apart (Cork City), and the table of which ISO code a region has when Natural Earth's is out of date; the short Japanese name of Northern Cyprus (北キプロス) in `world-geo` | Written for this package, in `scripts/data-config.mjs` | MIT |
 
 ## kuni and Unicode CLDR
@@ -230,8 +230,9 @@ the works it does not protect (English text on WIPO Lex, https://www.wipo.int/wi
 
 > Province merges from Resolution 202/2025/QH15 of the National Assembly of Viet Nam (12 June 2025), vanban.chinhphu.vn. Shapes: Natural Earth (public domain).
 
-ISO 3166-2 still lists Vietnam's 63 old codes, so on the map of 2025 the 23 merged units carry no ISO code until it
-is updated (`docs/iso-codes.md`).
+In Chizu's pinned data the map of 2025 omits `iso` for the 23 merged units. The domestic-code crosswalk in
+[docs/iso-codes.md](docs/iso-codes.md#vietnams-domestic-province-codes) uses Appendix I of Viet Nam's Decision
+19/2025/QĐ-TTg of 30 June 2025, published on the government legal-documents portal.
 
 ## Wikidata
 

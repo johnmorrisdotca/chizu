@@ -6,6 +6,15 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Five harbours gain Japanese labels from Wikidata, including Antwerpen and New York. England Peak and Thudaka Peak use English fallback where Natural Earth supplied Japanese names for other places.
+
+### Documentation
+
+- The physical feature guides describe the coverage of Natural Earth's regional supplements. The ISO reference maps Vietnam's 34 domestic province and city codes to Chizu's map codes.
+- The README and architecture guides name the pinned sources used by the map build.
+
 ## [2.1.2] - 2026-12-06
 
 ### Fixed

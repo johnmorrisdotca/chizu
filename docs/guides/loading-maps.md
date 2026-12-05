@@ -49,6 +49,6 @@ console.log(now.regions.length, before.regions.length);
 // 34 63
 ```
 
-`vn` stays the 63 until the next major version, when it becomes the 34. In Chizu's data the 23 merged provinces and cities omit `iso`. Key figures for these places by `code`. Each merged unit keeps the code of the old province whose name it took (Tuyên Quang is `07`). [ISO codes](../iso-codes.md).
+`vn` stays the 63 until the next major version, when it becomes the 34. In Chizu's data the 23 merged provinces and cities omit `iso`. Use Chizu's `code` when attaching figures to the map. Each merged unit keeps the code of the old province whose name it took (Tuyên Quang is `07`). Vietnam's domestic statistics use a separate code system. [Vietnam's domestic province codes](../iso-codes.md#vietnams-domestic-province-codes).
 
 See [map data](../map-data.md), [ISO codes](../iso-codes.md) and [the country naming rules](../names.md).

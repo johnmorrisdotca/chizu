@@ -35,6 +35,7 @@ import {
   COUNTRY_RANKS,
   FEATURE_FILES,
   FEATURE_GROUPS,
+  INCORRECT_JAPANESE_FEATURE_NAMES,
   MOST,
   SEATS_KUNI_LACKS,
   SMALLEST,
@@ -114,8 +115,10 @@ export async function featureSources(options = {}) {
         group === "rivers" || group === "lakes"
           ? (item?.en ?? titleCase(p.name))
           : titleCase(p.name_en ?? item?.en ?? p.name);
-      const nameJa = group === "rivers" ? (item?.ja ?? null) : (p.name_ja ?? item?.ja ?? null);
-      const fromJa = group !== "rivers" && p.name_ja ? "naturalEarth" : nameJa ? "wikidata" : "none";
+      const naturalNameJa =
+        group === "rivers" || INCORRECT_JAPANESE_FEATURE_NAMES[p.ne_id] === p.name_ja ? null : p.name_ja;
+      const nameJa = naturalNameJa ?? item?.ja ?? null;
+      const fromJa = naturalNameJa ? "naturalEarth" : nameJa ? "wikidata" : "none";
       const held = byCode.get(code);
       const geometry =
         group === "rivers"

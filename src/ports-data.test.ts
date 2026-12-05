@@ -66,6 +66,21 @@ describe("the harbours", () => {
     expect(HARBOURS.some((one) => one.name.ja === undefined)).toBe(true);
     expect(HARBOURS.every((one) => !/[(（]/.test(one.name.ja ?? ""))).toBe(true);
   });
+  it("uses Wikidata's Japanese label for ports whose English names differ", () => {
+    expect(HARBOURS.find((one) => one.id === "antwerpen")).toMatchObject({
+      country: "BE",
+      name: { en: "Antwerpen", ja: "アントワープ港" },
+    });
+    expect(HARBOURS.find((one) => one.id === "new-york")).toMatchObject({
+      country: "US",
+      name: { en: "New York", ja: "ニューヨーク港" },
+    });
+  });
+  it("uses nearby city labels when the harbour has no Japanese label", () => {
+    expect(HARBOURS.find((one) => one.id === "campeche")?.name.ja).toBe("カンペチェ");
+    expect(HARBOURS.find((one) => one.id === "tacoma")?.name.ja).toBe("タコマ");
+    expect(HARBOURS.find((one) => one.id === "tampa")?.name.ja).toBe("タンパ");
+  });
   it("have no code, no passengers, and a credit in both languages", () => {
     expect(HARBOURS.every((one) => one.code === undefined && one.passengers === undefined)).toBe(true);
     expect(HARBOURS_CREDIT.en).toContain("Natural Earth");

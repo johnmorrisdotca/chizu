@@ -22,6 +22,12 @@ export const HARBOUR_TIER_RANKS = [4, 5];
 export const PORT_MATCH_KM = 60;
 export const PLACE_MATCH_KM = 40;
 
+/** Natural Earth port IDs whose Wikidata port has a different English name. Sources are in docs/ports.md. */
+export const HARBOUR_WIKIDATA = {
+  1730089039: "Q662529", // Antwerpen
+  1730089663: "Q1995529", // New York
+};
+
 /** A country's polygon this close to a harbour's point is the harbour's country, where the point lies on its shore. */
 export const SHORE_KM = 100;
 

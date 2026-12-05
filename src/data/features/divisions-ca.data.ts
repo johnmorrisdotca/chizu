@@ -3352,7 +3352,6 @@ const layer: ChizuFeatureLayer = {
       kind: "peak",
       group: "peaks",
       name: "Thudaka Peak",
-      nameJa: "穂高岳",
       rank: 9,
       elevation: 2748,
       path: "",

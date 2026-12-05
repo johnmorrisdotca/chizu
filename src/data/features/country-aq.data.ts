@@ -872,7 +872,6 @@ const layer: ChizuFeatureLayer = {
       kind: "peak",
       group: "peaks",
       name: "England Peak",
-      nameJa: "ピーク地方",
       rank: 6,
       elevation: 2150,
       path: "",
