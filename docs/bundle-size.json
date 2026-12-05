@@ -2,20 +2,20 @@
   "measured": "esbuild 0.28.2, bundled, minified, ES2020, gzip level 9",
   "entries": {
     ".": {
-      "minified": 52984,
-      "gzip": 21183
+      "minified": 53207,
+      "gzip": 21259
     },
     "./draw": {
       "minified": 59706,
       "gzip": 20467
     },
     "./mount": {
-      "minified": 534056,
-      "gzip": 209900
+      "minified": 534066,
+      "gzip": 209916
     },
     "./names": {
-      "minified": 56856,
-      "gzip": 10649
+      "minified": 56988,
+      "gzip": 10762
     },
     "./cities": {
       "minified": 6104353,
@@ -34,8 +34,8 @@
       "gzip": 18891
     },
     "./load": {
-      "minified": 19681294,
-      "gzip": 7072309
+      "minified": 19681345,
+      "gzip": 7072326
     },
     "./world": {
       "minified": 179685,
@@ -50,8 +50,8 @@
       "gzip": 4186
     },
     "./views": {
-      "minified": 459479,
-      "gzip": 181992
+      "minified": 459488,
+      "gzip": 182007
     },
     "./world-geo": {
       "minified": 171656,
@@ -62,16 +62,16 @@
       "gzip": 409129
     },
     "./divisions-geo": {
-      "minified": 4455627,
-      "gzip": 1076373
+      "minified": 4455644,
+      "gzip": 1076385
     },
     "./element": {
-      "minified": 19130381,
-      "gzip": 6895949
+      "minified": 19130440,
+      "gzip": 6895743
     },
     "./element/define": {
-      "minified": 19130396,
-      "gzip": 6895928
+      "minified": 19130455,
+      "gzip": 6896063
     },
     "./countries/ad": {
       "minified": 1370,

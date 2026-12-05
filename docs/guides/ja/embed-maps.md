@@ -27,6 +27,8 @@ map.remove();
 
 埋め込みページの iframe には、自分のコードが要りません。アドレスで、地図 (`region`)、色をつける場所 (`highlight`)、名前の表示 (`labels`)、言語 (`lang`)、テーマ (`theme`) を選びます。枠のキーは、上の属性の名前と同じです。
 
+`region=divisions-um-islands`を指定すると、米領小離島の9か所をそれぞれ別枠に表示できます。要素の`region`属性にも同じ地図IDを指定できます。
+
 ```html
 <!doctype html>
 <html lang="en">

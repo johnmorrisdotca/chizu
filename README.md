@@ -11,7 +11,7 @@ The world and its 253 countries and territories, each on its own, drawn from Nat
   <a href="./LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-2f5d4a"></a>
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-2f5d4a">
   <img alt="TypeScript" src="https://img.shields.io/badge/types-TypeScript-3178c6">
-  <a href="https://johnmorrisdotca.github.io/chizu/docs/api/main/index.html"><img alt="21.2 kB minified and gzipped" src="https://img.shields.io/badge/min%2Bgzip-21.2%20kB-2f5d4a"></a>
+  <a href="https://johnmorrisdotca.github.io/chizu/docs/api/main/index.html"><img alt="21.3 kB minified and gzipped" src="https://img.shields.io/badge/min%2Bgzip-21.3%20kB-2f5d4a"></a>
   <a href="https://www.npmjs.com/package/@johnmorrisdotca/chizu#provenance"><img alt="Published with npm provenance" src="https://img.shields.io/badge/npm-provenance-2f5d4a"></a>
 </p>
 
@@ -540,7 +540,7 @@ A group of places is a list of codes, and `groupMap`, `groupBox` and `groupTones
 
 ## Pasted names
 
-`placesFromText(text, map.regions)` is shown under [Features](#features). Case and surrounding space never matter, a name may be English, Japanese, the short Japanese or the reading, and a line that matches nothing is said back and never guessed at: "Tokyo" does not quietly become Tochigi. `optionalEnding` lets a pasted prefecture leave off its 県 or 府 (`/[県府都道]$/u`). `countriesFromText` does the same over the table of every country.
+`placesFromText(text, map.regions)` is shown under [Features](#features). It matches English, Japanese, short Japanese and kana readings regardless of case or surrounding space, and reports unmatched items. Commas and middle dots can separate names or belong to one, as in トリニダード・トバゴ (Trinidad and Tobago). `optionalEnding` lets a pasted prefecture leave off its 県 or 府 (`/[県府都道]$/u`). `countriesFromText` searches the table of every country the same way.
 
 ## Longitude and latitude
 

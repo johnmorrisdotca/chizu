@@ -27,6 +27,8 @@ map.remove();
 
 An iframe of the embed page needs no code of your own: the address chooses the map (`region`), the lit places (`highlight`), the names (`labels`), the language (`lang`) and the theme (`theme`). The frame's keys are the attribute names above.
 
+Use `region=divisions-um-islands` to show all nine places of the United States Minor Outlying Islands in individual insets. The same map id works in the element's `region` attribute.
+
 ```html
 <!doctype html>
 <html lang="en">

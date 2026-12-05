@@ -30,6 +30,8 @@ export type MatchOptions = {
 
 type Named = Pick<ChizuRegion, "code" | "name" | "nameJa" | "nameShortJa" | "reading">;
 
+const PASTE_SEPARATOR = /([\r\n,、，;；・]+)/u;
+
 /** Everything a region can be called, lowered and trimmed, for matching. */
 function namesOf(region: Named, optionalEnding: RegExp | undefined): string[] {
   const names = [region.name, region.nameJa ?? "", region.nameShortJa ?? "", region.reading ?? "", String(region.code)]
@@ -54,7 +56,8 @@ function namesOf(region: Named, optionalEnding: RegExp | undefined): string[] {
  */
 export function splitPastedPlaces(text: string): string[] {
   return text
-    .split(/[\n,、，;；・]+/u)
+    .split(PASTE_SEPARATOR)
+    .filter((_, index) => index % 2 === 0)
     .map((line) => line.trim())
     .filter(Boolean);
 }
@@ -100,25 +103,38 @@ export type PastedPlaces = {
  */
 export function placesFromText(text: string, regions: readonly Named[], options: MatchOptions = {}): PastedPlaces {
   const byName = new Map<string, string>();
+  let longestName = 1;
   for (const region of regions) {
     for (const name of namesOf(region, options.optionalEnding)) {
       // First wins: two regions sharing a shortened name keep the earlier one rather than silently swapping which a paste means.
       if (!byName.has(name)) byName.set(name, String(region.code));
+      longestName = Math.max(longestName, name.split(PASTE_SEPARATOR).length);
     }
   }
+  const codeFor = (line: string) => {
+    const wanted = line.toLowerCase();
+    return byName.get(wanted) ?? (options.optionalEnding && byName.get(wanted.replace(options.optionalEnding, "")));
+  };
   const codes: string[] = [];
   const missing: string[] = [];
   const seen = new Set<string>();
-  for (const line of splitPastedPlaces(text)) {
-    const wanted = line.toLowerCase();
-    const code =
-      byName.get(wanted) ??
-      (options.optionalEnding ? byName.get(wanted.replace(options.optionalEnding, "")) : undefined) ??
-      null;
+  // Even slots hold text and odd slots hold the original punctuation between them.
+  const parts = text.split(PASTE_SEPARATOR);
+  for (let start = 0; start < parts.length; start += 2) {
+    const part = parts[start]!.trim();
+    if (!part) continue;
+    // Try the longest known name before treating punctuation as a separator.
+    let end = Math.min(start + longestName, parts.length);
+    let code: string | undefined;
+    for (; end > start; end -= 2) {
+      code = codeFor(parts.slice(start, end).join("").trim());
+      if (code) break;
+    }
     if (!code) {
-      missing.push(line);
+      missing.push(part);
       continue;
     }
+    start = end - 1;
     if (seen.has(code)) continue;
     seen.add(code);
     codes.push(code);

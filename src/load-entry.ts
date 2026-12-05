@@ -52,8 +52,8 @@ export const DIVISIONS_CODES: readonly string[] = Object.keys(DIVISIONS_LOADERS)
  * @returns The requested country map, or null when no built-in map exists for its code.
  */
 export async function loadCountry(code: string): Promise<ChizuMap | null> {
-  const load = COUNTRY_LOADERS[code.toLowerCase()];
-  return load ? (await load()).default : null;
+  const key = code.toLowerCase();
+  return Object.hasOwn(COUNTRY_LOADERS, key) ? (await COUNTRY_LOADERS[key]!()).default : null;
 }
 
 /**
@@ -74,8 +74,8 @@ export async function loadCountry(code: string): Promise<ChizuMap | null> {
  * @returns The requested subdivision map, or null when no built-in subdivision map exists for its code.
  */
 export async function loadDivisions(code: string): Promise<ChizuMap | null> {
-  const load = DIVISIONS_LOADERS[code.toLowerCase()];
-  return load ? (await load()).default : null;
+  const key = code.toLowerCase();
+  return Object.hasOwn(DIVISIONS_LOADERS, key) ? (await DIVISIONS_LOADERS[key]!()).default : null;
 }
 
 /**
@@ -135,6 +135,6 @@ export const FEATURE_MAPS: readonly string[] = Object.keys(FEATURE_LOADERS);
  * @returns The matching feature layer, or null when the requested map has no built-in layer.
  */
 export async function loadFeatures(map: string | Pick<ChizuMap, "id">): Promise<ChizuFeatureLayer | null> {
-  const load = FEATURE_LOADERS[typeof map === "string" ? map : map.id];
-  return load ? (await load()).default : null;
+  const id = typeof map === "string" ? map : map.id;
+  return Object.hasOwn(FEATURE_LOADERS, id) ? (await FEATURE_LOADERS[id]!()).default : null;
 }

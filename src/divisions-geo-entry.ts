@@ -43,6 +43,6 @@ export const DIVISIONS_GEO_CODES: readonly string[] = Object.keys(DIVISIONS_GEO_
  * @returns The country's regions, or `null` when it has none.
  */
 export async function loadDivisionsGeo(code: string): Promise<ChizuGeoCollection | null> {
-  const load = DIVISIONS_GEO_LOADERS[code.toLowerCase()];
-  return load ? (await load()).default : null;
+  const key = code.toLowerCase();
+  return Object.hasOwn(DIVISIONS_GEO_LOADERS, key) ? (await DIVISIONS_GEO_LOADERS[key]!()).default : null;
 }

@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Pasted names keep their punctuation, including middle dots in トリニダード・トバゴ (Trinidad and Tobago) and commas in Bournemouth, Christchurch and Poole. Unknown map and feature identifiers return `null` even when they match inherited object properties.
+- The embed builder and elements can load all nine United States Minor Outlying Islands as individual insets using `divisions-um-islands`.
+
 ## [2.1.1] - 2026-11-29
 
 ### Changed
