@@ -19,22 +19,23 @@ what it was made from.
 | `divisions/gb-2025`, `divisions-geo/gb-2025`: the United Kingdom's councils of 2025, beside `divisions/gb` (which is Natural Earth's, as in the row above); its regions of England, Scotland and Wales (207 councils) | The Office for National Statistics' "Counties and Unitary Authorities (December 2025) Boundaries UK BGC", simplified to 0.7 km by `scripts/build-data/geo.mjs` (see [The ONS](#the-ons) below). Northern Ireland's 26 regions in the same files are Natural Earth's, as on `divisions/gb` | Open Government Licence v3.0: "Source: Office for National Statistics licensed under the Open Government Licence v.3.0" and "Contains OS data © Crown copyright and database right 2025" |
 | `features/<map>`: the seas, lakes, rivers, landforms and peaks of each map | Natural Earth 5.1.2's physical vectors at 1:10m: marine areas, lakes, rivers and lake centre-lines, geographic regions and elevation points (`ne_10m_geography_marine_polys`, `ne_10m_lakes`, `ne_10m_rivers_lake_centerlines`, `ne_10m_geography_regions_polys`, `ne_10m_geography_regions_elevation_points`) | Public domain |
 | The features' Japanese names where Natural Earth has none, the English names of lakes and rivers, the readings Wikidata gives (its "name in kana", P1814, and aliases in hiragana), and which Wikidata item each of Natural Earth's rivers is | Wikidata (https://www.wikidata.org/), asked by `scripts/wikidata.mjs` and kept in `scripts/data-wikidata.json` | CC0 |
-| `features/<map>`: the capitals of the countries and the seats of their regions, with their names, readings and places | kuni 国 1.6.0's `/facts` and `/subdivision-facts`, whose figures are Wikidata's | kuni: MIT. Wikidata: CC0 |
+| `features/<map>`: the capitals of the countries and the seats of their regions, with their names, readings and places | kuni 国 1.17.2's `/facts` and `/subdivision-facts`, whose figures are Wikidata's | kuni: MIT. Wikidata: CC0 |
 | The readings of feature names no source reads, and the river names Natural Earth spells otherwise (Rhein for the Rhine) matched to their Wikidata items | Written for this package, in `scripts/features-config.mjs` | MIT |
-| The countries' names in English and Japanese, their everyday short names (アメリカ for アメリカ合衆国), their readings in kana, continents and three-letter codes; the regions' ISO 3166-2 codes; the names of the regions that are exactly one ISO subdivision; Japan's prefectures' names and readings | kuni 国 (`@johnmorrisdotca/kuni` 1.6.0, read at build time), whose names are Unicode CLDR 48.2's and Wikidata's | kuni: MIT. CLDR: Unicode-3.0, below. Wikidata: CC0 |
+| The countries' names in English and Japanese, their everyday short names (アメリカ for アメリカ合衆国), their readings in kana, continents and three-letter codes; the regions' ISO 3166-2 codes; the names of the regions that are exactly one ISO subdivision; Japan's prefectures' names and readings | kuni 国 (`@johnmorrisdotca/kuni` 1.17.2, read at build time), whose names are Unicode CLDR 48.2's and Wikidata's | kuni: MIT. CLDR: Unicode-3.0, below. Wikidata: CC0 |
 | The other regions' names in English and Japanese | Natural Earth's name columns, which are Wikidata's | CC0 |
 | `airports`: the 600 busiest airports, their tiers, codes, points and names | Wikidata (https://www.wikidata.org/), asked by `scripts/wikidata-ports.mjs` and kept in `scripts/data-wikidata-ports.json`: each airport's passengers a year (P3872) of 2015 or later, its IATA and ICAO codes, point, and English and Japanese labels. The country is the Natural Earth 1:50m country that holds the point | CC0 |
 | `runways`: the open runways of those airports, each from its two measured ends, with its width | OurAirports' `airports.csv` and `runways.csv` (https://github.com/davidmegginson/ourairports-data) at commit `13c732d99cd8a0147f3a42533bff671bcb8000cf`, read 2026-11-18, kept to the airports shipped; the airport is matched by its ICAO code (else IATA) and a point within 15 km of Wikidata's | The Unlicense (public domain) |
 | `harbours`: the 1,081 harbours, their tiers and places | Natural Earth 5.1.2 ports at 1:10m (`ne_10m_ports`), whose size rank (`scalerank`) gives the tier; the country is the Natural Earth 1:50m country that holds the point | Public domain |
 | `harbours`: the Japanese names | Wikidata, asked by `scripts/wikidata-ports.mjs` and kept in `scripts/data-wikidata-ports.json` | CC0 |
+| Japanese labels for Çukurova International Airport, Antwerp, Valparaíso and New York | The Japan External Trade Organization and Japan's Ministry of Land, Infrastructure, Transport and Tourism. [Source for each label](https://github.com/johnmorrisdotca/chizu/blob/main/docs/ports.md#what-there-is). | Individual place names |
 | The readings of the three places kuni does not have, the names that tell two regions of one map apart (Cork City), and the table of which ISO code a region has when Natural Earth's is out of date; the short Japanese name of Northern Cyprus (北キプロス) in `world-geo` | Written for this package, in `scripts/data-config.mjs` | MIT |
 
 ## kuni and Unicode CLDR
 
 The names, readings, continents and ISO codes are read from kuni 国
 (https://github.com/johnmorrisdotca/kuni, `@johnmorrisdotca/kuni` on npm, MIT © John Morris) at build time, by
-`scripts/build-data.mjs`, at the version pinned in `package.json` and in `scripts/data-config.mjs`. kuni is a
-development dependency of the build script only: the package carries none of its code and imports nothing of it.
+`scripts/build-data.mjs`, at the version pinned in `package.json` and in `scripts/data-config.mjs`. The city loader
+also uses kuni as an optional peer dependency. The published Chizu package carries no kuni code.
 kuni's names are from the Unicode Common Locale Data Repository (https://cldr.unicode.org/), whose licence
 (https://www.unicode.org/license.txt) asks that this notice appear with all copies of the data or in its
 documentation, and from Wikidata, which is CC0 (see kuni's own NOTICE.md for the files it was made from):
@@ -104,6 +105,9 @@ National Statistics' "Counties and Unitary Authorities (December 2025) Boundarie
 clipped to the coast at mean high water), on its Open Geography Portal
 (https://geoportal.statistics.gov.uk/datasets/ac443ef4c1de497a9675a6e72290f9cc). The United Kingdom's default map,
 `divisions/gb`, is still Natural Earth's alone, as it was; `gb-2025` takes its place at the next major release.
+
+Chizu writes Japanese forms for four council names from the [Northamptonshire Order 2020](https://www.legislation.gov.uk/uksi/2020/156/body/2020-02-14)
+and the [Cumbria Order 2022](https://www.legislation.gov.uk/uksi/2022/331/pdfs/uksi_20220331_en.pdf#page=4).
 
 Source: Office for National Statistics licensed under the Open Government Licence v.3.0
 

@@ -7,7 +7,7 @@ description: Natural Earth's lines show who holds a place today. A point of view
 
 ## What the default is
 
-Every map is Natural Earth's **de facto** lines: a place is in the country that holds it today. That puts Crimea and Sevastopol in Russia, and Etorofu, Kunashiri, Shikotan and the Habomai islets (the Northern Territories, 北方領土) in Russia too. The UN General Assembly (resolution 68/262) and ISO 3166 have Crimea in Ukraine, and Japan's government has the Northern Territories in Japan. Chizu draws the default unless a page asks for a point of view, and never takes a side by itself.
+Chizu starts with the de facto lines in its pinned Natural Earth release and applies the drawing rules in the Disputed areas guide. The default draws Crimea and Sevastopol with Russia, along with Etorofu, Kunashiri, Shikotan and the Habomai islets (the Northern Territories, 北方領土) where the scale shows them. The package offers an explicit view for Ukraine and another for Japan. [Disputed areas](disputed-areas.md).
 
 ## Two points of view
 
@@ -16,7 +16,7 @@ Every map is Natural Earth's **de facto** lines: a place is in the country that 
 | `ukr` | Ukraine's point of view (ウクライナの立場) | Crimea and Sevastopol are Ukraine's, on the world, the finer world, Ukraine's own map and Russia's own map; Russia's regions map loses `UA-40` and `UA-43` |
 | `jpn` | Japan's point of view (日本の立場) | the Northern Territories are Japan's, on the finer world and on Japan's and Russia's own maps; the 1:110m world is unchanged, the islands being too small to draw at that scale |
 
-A view moves pieces of the default outline and changes nothing else: the same codes, names, groups and neighbours, and the same canvas (but Ukraine's and Japan's own maps, which are made larger to hold the pieces that join them). The pieces are found with Natural Earth's own point-of-view files as a ruler (`ne_10m_admin_0_countries_ukr` and `_jpn`), and the outlines moved are the default ones, so a view never draws a coast the default does not. The regions maps of Japan and the rest are unchanged.
+Each view moves pieces of the default outlines, using Natural Earth's `ne_10m_admin_0_countries_ukr` and `ne_10m_admin_0_countries_jpn` files to identify the pieces. Country codes, names and groups stay the same. The maps of Ukraine and Japan use a larger canvas in their respective views. On `divisions-ru`, the Ukraine view also drops neighbour references to the two removed regions.
 
 ## On a mounted map
 

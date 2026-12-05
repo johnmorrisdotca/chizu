@@ -76,12 +76,14 @@ const options = [
       default: "world",
       control: "select",
       choiceLabels: {
+        en: { "divisions-um-islands": "United States Minor Outlying Islands (each island in an inset)" },
         ja: Object.fromEntries(
           choices.region.map((value) => {
             if (value === "world") return [value, "世界"];
-            const [, code, year] = value.toUpperCase().split("-");
+            const [, code, variant] = value.toUpperCase().split("-");
             const country = CHIZU_COUNTRIES.find((one) => one.code === code);
-            const kind = value.startsWith("divisions-") ? `の行政区画${year ? `（${year}年）` : ""}` : "";
+            if (variant === "ISLANDS") return [value, `${country?.nameJa ?? code}（各島を別枠で表示）`];
+            const kind = value.startsWith("divisions-") ? `の行政区画${variant ? `（${variant}年）` : ""}` : "";
             return [value, `${country?.nameJa ?? code}${kind}`];
           }),
         ),

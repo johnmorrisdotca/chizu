@@ -122,7 +122,7 @@ export const WORDS = {
     copied: "Copied",
     calloutsTitle: "Numbered callouts in open water",
     calloutsText:
-      "Each number sits in the sea, no two leader lines cross, and a line crosses as little other land as it can. Drag or zoom the map and they are placed again for what you see.",
+      "The layout looks for open water and tries to avoid crossing leader lines. Drag or zoom to lay out the numbers for the area in view.",
     polish: "Tidy",
     numbering: "Numbers",
     off: "Off",
@@ -287,7 +287,7 @@ export const WORDS = {
     copied: "コピーしました",
     calloutsTitle: "海の上の番号つき目印",
     calloutsText:
-      "番号は海の上に置かれ、引き出し線は交差せず、他の陸地をなるべく横切りません。地図を動かしたり拡大したりすると、見えている範囲に合わせて置きなおします。",
+      "海の空いている場所を探し、引き出し線の交差をできるだけ避けます。地図を動かしたり拡大したりすると、表示範囲に合わせて番号を配置し直します。",
     polish: "仕上げ",
     numbering: "番号",
     off: "なし",

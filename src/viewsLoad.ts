@@ -31,7 +31,8 @@ export const CHIZU_VIEWS: readonly ChizuViewInfo[] = VIEW_TABLE;
  * @returns The view's changes, to give to `withView`; rejects for an id that is not a view.
  */
 export async function loadView(id: ChizuViewId): Promise<ChizuViewData> {
-  const load = VIEW_LOADERS[id];
-  if (!load) throw new Error(`no point of view ${String(id)}: ${CHIZU_VIEWS.map((view) => view.id).join(", ")}`);
-  return (await load()).default;
+  if (!Object.hasOwn(VIEW_LOADERS, id)) {
+    throw new Error(`no point of view ${String(id)}: ${CHIZU_VIEWS.map((view) => view.id).join(", ")}`);
+  }
+  return (await VIEW_LOADERS[id]!()).default;
 }

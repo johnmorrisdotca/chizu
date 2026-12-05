@@ -13,7 +13,7 @@ The `@johnmorrisdotca/chizu/element` entry exports the three classes, `ChizuMapE
 
 | Shared attribute | Values and default |
 | --- | --- |
-| `region` | `world` (default), `country-<ISO>` or `divisions-<ISO>`; country codes come from the load entry |
+| `region` | `world` (default), `country-<code>` or `divisions-<code>`; see `COUNTRY_CODES` and `DIVISIONS_CODES` in the load entry for choices such as `divisions-gb-2025` and `divisions-um-islands` |
 | `lang` | `en` or `ja`; defaults to the nearest language or the page language |
 | `theme` | `light`, `dark`, `auto` (default); each element's own theme also works inside shadow DOM |
 | `size` | `small`, `medium`, `large`; widths 320, 480 and 720 pixels, medium by default |

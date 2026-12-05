@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest";
+import { loadElementMap } from "./element.ts";
 import { insetFor } from "./insets.ts";
 import { DIVISIONS_CODES, loadCountry, loadDivisions } from "./load-entry.ts";
 
@@ -41,6 +42,12 @@ describe("the United States Minor Outlying Islands as nine places in nine boxes"
     expect(map.regions.every((region) => region.bbox[2] > region.bbox[0] && region.bbox[3] > region.bbox[1])).toBe(
       true,
     );
+  });
+
+  it("resolves the same islands map from an embed's region id", async () => {
+    expect(await loadElementMap("divisions-um-islands")).toBe(await loadDivisions("um-islands"));
+    expect(await loadElementMap("DIVISIONS-GB-2025")).toBe(await loadDivisions("gb-2025"));
+    expect(await loadElementMap("divisions-um-islands-unknown")).toBeNull();
   });
 
   it("put each region in a box of its own on the canvas, the boxes apart and the region inside its box", async () => {

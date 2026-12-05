@@ -3,7 +3,7 @@
 <h1 align="center">Chizu <sub>地図</sub> — SVG maps for JavaScript</h1>
 
 <p align="center"><strong>The world as SVG maps for JavaScript and TypeScript, in English and Japanese.</strong><br>
-The world and its 253 countries and territories, each on its own, drawn from Natural Earth (public domain), and the regions of 33 countries: US states, Canada's provinces and territories, China's provinces, Germany, Brazil, Mexico, Australia, France, the United Kingdom, Japan's 47 prefectures. Seas, lakes, rivers, mountains and capitals on request, every country and region named in English and Japanese from kuni 国 and coded by ISO 3166, and the engine around them: framing, zoom, insets, quiz distractors and a callout placer whose leader lines never cross. Drawn as SVG text, or dragged and zoomed in any page, as one call. No dependencies.</p>
+The world and its 253 countries and territories, each on its own, drawn from Natural Earth (public domain), and the regions of 33 countries: US states, Canada's provinces and territories, China's provinces, Germany, Brazil, Mexico, Australia, France, the United Kingdom, Japan's 47 prefectures. Seas, lakes, rivers, mountains and capitals on request, country and region names in English and Japanese, with ISO codes where available, and the engine around them: framing, zoom, insets, quiz distractors and numbered callouts for printed maps. Drawn as SVG text, or dragged and zoomed in any page, as one call. No dependencies.</p>
 
 <p align="center">
   <a href="https://github.com/johnmorrisdotca/chizu/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/johnmorrisdotca/chizu/actions/workflows/ci.yml/badge.svg"></a>
@@ -11,7 +11,7 @@ The world and its 253 countries and territories, each on its own, drawn from Nat
   <a href="./LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-2f5d4a"></a>
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-2f5d4a">
   <img alt="TypeScript" src="https://img.shields.io/badge/types-TypeScript-3178c6">
-  <a href="https://johnmorrisdotca.github.io/chizu/docs/api/main/index.html"><img alt="21.2 kB minified and gzipped" src="https://img.shields.io/badge/min%2Bgzip-21.2%20kB-2f5d4a"></a>
+  <a href="https://johnmorrisdotca.github.io/chizu/docs/api/main/index.html"><img alt="21.3 kB minified and gzipped" src="https://img.shields.io/badge/min%2Bgzip-21.3%20kB-2f5d4a"></a>
   <a href="https://www.npmjs.com/package/@johnmorrisdotca/chizu#provenance"><img alt="Published with npm provenance" src="https://img.shields.io/badge/npm-provenance-2f5d4a"></a>
 </p>
 
@@ -72,7 +72,7 @@ mountChizu(document.getElementById("map")!, { map: WORLD, onSelect: (code) => co
 - **A site that shows the world**: where members live, a figure for every country. `projectPoint` puts a longitude and latitude on the canvas, and the world pans round without stopping.
 - **A site that shows a country's regions**: the states of the United States, Brazil or Germany, the provinces of Canada or China, the prefectures of Japan.
 - **Geography quiz and study sites** that want "which country is this?" with look-alike wrong answers built in (neighbours first, then the same continent, then whatever is nearest), questions that come out the same from the same seed, and names in English and Japanese.
-- **Printable sheets and worksheets**, where a map has to be labelled with numbers in the sea, never on the land, with leader lines that never cross and cross as little land as they can.
+- **Printable sheets and worksheets**, with numbered circles and leader lines placed in the available space around the map.
 - **Anyone who needs country and region outlines and names as plain data**, rebuilt from a public-domain source.
 
 ## Features
@@ -92,7 +92,7 @@ const canada = (await loadDivisions("ca"))!;
 console.log(canada.regions.length, canada.regions.find((region) => region.iso === "CA-ON")!.name);   // 13 Ontario
 ```
 
-- **Seas, lakes, rivers, mountains and capitals**, a layer each map turns on (`features: ["water"]`): oceans, seas, bays and straits, lakes, rivers, deserts, ranges, peaks and capitals, named in English and Japanese and read in kana; searched, framed, chosen and numbered like any place.
+- **Seas, lakes, rivers, mountains and capitals**, in optional layers such as `features: ["water"]`. The features have English names, with Japanese names and kana readings where available. Search, frame, select or number them like other places.
 
 ```ts
 import { loadFeatures } from "@johnmorrisdotca/chizu/load";
@@ -102,7 +102,7 @@ const [caspian] = findFeatures((await loadFeatures("world"))!.features, "Caspian
 console.log(caspian!.code, caspian!.name, caspian!.kind);   // Q5484 Caspian Sea sea
 ```
 
-- **Airports and harbours**, `ports` marks the 600 busiest airports and 1,081 harbours, each list its own entry, named in English and Japanese, more of them as the window closes in; `runways` draws each airport's runways from their measured ends. [docs/ports.md](./docs/ports.md).
+- **Airports and harbours**, `ports` marks the 600 busiest airports and 1,081 harbours, each list its own entry. All airports and most harbours have Japanese names. More marks appear as you zoom in. `runways` draws the runways from their measured ends. [docs/ports.md](./docs/ports.md).
 
 ```ts
 import WORLD from "@johnmorrisdotca/chizu/world";
@@ -138,7 +138,7 @@ const edge = drawChizu(WORLD, { box: { x: 700, y: 0, width: 600, height: 632 } }
 console.log(edge.match(/data-code="RU"/g)!.length);                  // 2: Russia again, past the edge
 ```
 
-- **A callout placer.** Numbered circles in open water, no two leaders crossing, each crossing as little land as it can; the same every time.
+- **A callout placer.** Deterministic placement that favours open water, fewer crossings and shorter trips over land.
 - **Quiz distractors.** The wrong answers for "which one is this?", tempting for a reason, the same for the same seed.
 - **Pasted names to places.** A list somebody typed becomes the regions it names, with what matched nothing said back.
 - **Longitude and latitude to the canvas, and back**, held to d3-geo's own to a hundredth of a unit.
@@ -174,7 +174,7 @@ import { mountChizu } from "@johnmorrisdotca/chizu/mount";
 mountChizu(document.getElementById("map")!, { map: WORLD, onSelect: (code) => console.log(code) });
 ```
 
-- **No dependencies**, no network requests, nothing stored outside the page.
+- **No required runtime dependencies.** Fixed imports work offline once the files are available. The loaders fetch individual files on demand.
 
 ### What's in it
 
@@ -257,7 +257,7 @@ npm install @johnmorrisdotca/chizu
 # or: yarn add @johnmorrisdotca/chizu
 ```
 
-It is ES modules only, with its types included, and needs Node 22 or later when it runs outside a browser. A page with no bundler imports from a CDN (`@1` is the major version): see the first example under [Examples](#examples).
+It is ES modules only, with its types included, and needs Node 22 or later when it runs outside a browser. A page with no bundler imports from a CDN (`@2` selects the current major version): see the first example under [Examples](#examples).
 
 ### 1. The engine alone, on a server
 
@@ -286,7 +286,7 @@ mount.zoomBy(1);
 
 ### 3. A bundler, and a framework
 
-Each country's map is its own file and its own dynamic import (`@johnmorrisdotca/chizu/load` holds one `import()` for each), so a bundler makes a chunk of every one and a page fetches only the one it draws. The world is 170 kB (61 kB gzipped).
+Each country's map is its own file and its own dynamic import (`@johnmorrisdotca/chizu/load` holds one `import()` for each), so a bundler makes a chunk of every one and a page fetches only the one it draws. The world is 180 kB minified (61 kB gzipped).
 
 ### What a developer gets
 
@@ -328,11 +328,11 @@ Guides: [script tag](./docs/guides/html-and-cdn.md), [Vite and webpack](./docs/g
 
 ## Examples
 
-Each example is a whole recipe: copy it and it works. They are run in CI against the built package (`pnpm test:readme`), so none of them is a guess, and the output shown is what they print.
+CI runs the command-line examples against the built package and compares their fenced outputs (`pnpm test:readme`).
 
 ### A map in a page, with no bundler
 
-Save this as a file and open it: a world you can drag, zoom with the buttons, the wheel or a pinch, and press. The two modules come from a CDN; `@1` is the major version.
+Save this as a file and open it: a world you can drag, zoom with the buttons, the wheel or a pinch, and press. The two modules come from a CDN using the `@2` version range.
 
 ```html
 <!doctype html>
@@ -410,7 +410,7 @@ true
 
 ### Number twenty places for a printed sheet
 
-`layoutCallouts` puts a numbered circle for each place in open water, with a leader line from the circle to its place and no two leaders crossing. `drawChizu` draws them, so the sheet is one string.
+`layoutCallouts` finds positions for numbered circles and leader lines. `drawChizu` puts them into one SVG.
 
 ```ts
 import WORLD from "@johnmorrisdotca/chizu/world";
@@ -435,7 +435,7 @@ true
 
 ### Every country's name, in two languages
 
-The table of countries has no outlines, so a page that only needs names loads 56 kB (10 kB gzipped). `nameOf` picks the language; `reading` is the kana.
+The table of countries has no outlines, so a page that only needs names loads 57 kB minified (11 kB gzipped). `nameOf` picks the language; `reading` is the kana.
 
 ```ts
 import { CHIZU_COUNTRIES, countryByCode } from "@johnmorrisdotca/chizu/names";
@@ -493,12 +493,12 @@ Every country is its own file, so a page that draws one country never loads anot
 
 | Map | Entry | What it is | Size |
 | --- | --- | --- | --- |
-| The world | `@johnmorrisdotca/chizu/world` | 173 countries, Natural Earth at 1:110m | 170 kB |
+| The world | `@johnmorrisdotca/chizu/world` | 173 countries, Natural Earth at 1:110m | 180 kB |
 | The world drawn finer | `loadWorldDetail()` from `@johnmorrisdotca/chizu/load` | the same 173 countries on the same canvas, at 1:50m, for a map zoomed in (`mountChizu`'s `detail`) | 1.3 MB, fetched only when asked for |
-| A country alone | `@johnmorrisdotca/chizu/countries/<code>` or `loadCountry("<code>")` | 253 countries and territories at 1:50m (1:10m under 60,000 km²), on a canvas of their own whose longer side is 1,000 | 16 kB for Japan, 157 kB for Canada |
+| A country alone | `@johnmorrisdotca/chizu/countries/<code>` or `loadCountry("<code>")` | 253 countries and territories at 1:50m (1:10m under 60,000 km²), on a canvas of their own whose longer side is 1,000 | 15 kB for Japan, 156 kB for Canada |
 | A country's regions | `@johnmorrisdotca/chizu/divisions/<code>` or `loadDivisions("<code>")` | 33 countries, Natural Earth admin-1 at 1:10m; dated maps `vn-2025`, `gb-2025` ([docs/maps.md](./docs/maps.md)) | 203 kB for Germany, 1.8 MB for Russia |
-| Japan's prefectures | `divisions/jp` or `loadDivisions("jp")` | 47 prefectures, Natural Earth admin-1 at 1:10m, with Okinawa and the outlying islands in boxes | 186 kB |
-| A map's seas, lakes, rivers, mountains and capitals | `@johnmorrisdotca/chizu/features/<map>` or `loadFeatures("<map id>")` | 286 maps' named features on their own canvases: [docs/features.md](./docs/features.md) | 203 kB for the world, 29 kB for Japan's prefectures |
+| Japan's prefectures | `divisions/jp` or `loadDivisions("jp")` | 47 prefectures, Natural Earth admin-1 at 1:10m, with Okinawa and the outlying islands in boxes | 187 kB |
+| A map's seas, lakes, rivers, mountains and capitals | `@johnmorrisdotca/chizu/features/<map>` or `loadFeatures("<map id>")` | 286 maps' named features on their own canvases: [docs/features.md](./docs/features.md) | 205 kB for the world, 29 kB for Japan's prefectures |
 
 The codes are ISO 3166-1 alpha-2, in lower case in a file's name (`fr`), and Natural Earth's own three letters for the few places that have none. `CHIZU_COUNTRIES` (from `@johnmorrisdotca/chizu/names`) lists every country with its names, and says which have a map of their own regions.
 
@@ -540,7 +540,7 @@ A group of places is a list of codes, and `groupMap`, `groupBox` and `groupTones
 
 ## Pasted names
 
-`placesFromText(text, map.regions)` is shown under [Features](#features). Case and surrounding space never matter, a name may be English, Japanese, the short Japanese or the reading, and a line that matches nothing is said back and never guessed at: "Tokyo" does not quietly become Tochigi. `optionalEnding` lets a pasted prefecture leave off its 県 or 府 (`/[県府都道]$/u`). `countriesFromText` does the same over the table of every country.
+`placesFromText(text, map.regions)` is shown under [Features](#features). It matches English, Japanese, short Japanese and kana readings regardless of case or surrounding space, and reports unmatched items. Commas and middle dots can separate names or belong to one, as in トリニダード・トバゴ (Trinidad and Tobago). `optionalEnding` lets a pasted prefecture leave off its 県 or 府 (`/[県府都道]$/u`). `countriesFromText` searches the table of every country the same way.
 
 ## Longitude and latitude
 
@@ -730,7 +730,7 @@ Placing callouts takes about 70 ms for twenty countries and 240 ms for France's 
 
 ## Browser and runtime support
 
-Any browser with ES2020 modules, pointer events and CSS `aspect-ratio`: Chrome and Edge 88, Safari 15, Firefox 89, all from 2021 on. The mounted map draws in the page's own DOM, with no shadow DOM and no CSS the page cannot reach. The demo is played in Chromium (phone and desk, with touch) and WebKit (phone); Firefox is not in that run. The package itself (everything but the page) needs no DOM: it runs in Node 22 or later (CI tests 22 and 24). Deno and Bun are not tested.
+Use a browser with ES2022 modules, pointer events and CSS `aspect-ratio`. The mounted map draws in the page's own DOM, with no shadow DOM and no CSS the page cannot reach. The demo is played in Chromium (phone and desk, with touch) and WebKit (phone); Firefox is not in that run. The package itself (everything but the page) needs no DOM: it runs in Node 22 or later (CI tests 22 and 24). Deno and Bun are not tested.
 
 ## Languages
 

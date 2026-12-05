@@ -56,6 +56,7 @@ describe("the regions as longitude and latitude", () => {
     );
     expect(DIVISIONS_GEO_CODES).toHaveLength(35);
     expect(await loadDivisionsGeo("xx")).toBeNull();
+    expect(await loadDivisionsGeo("constructor")).toBeNull();
   });
 
   for (const code of DIVISIONS_GEO_CODES) {

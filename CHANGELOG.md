@@ -6,6 +6,21 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Japanese labels for four UK councils in `gb-2025`, Çukurova International Airport and the ports of Antwerp, Valparaíso and New York.
+
+### Fixed
+
+- Pasted names keep their punctuation, including middle dots in トリニダード・トバゴ (Trinidad and Tobago) and commas in Bournemouth, Christchurch and Poole. Unknown map and feature identifiers return `null` even when they match inherited object properties.
+- The embed builder and elements can load all nine United States Minor Outlying Islands as individual insets using `divisions-um-islands`.
+- Callout previews and downloads use the numbers from their drawings, including the gaps that can appear after zooming.
+- Invalid callout radii and non-finite search grids report an error before placement.
+
+### Documentation
+
+- The README checks its fenced example output. The English and Japanese guides explain upgrading to 2.x, the available points of view and callout numbering.
+
 ## [2.1.1] - 2026-11-29
 
 ### Changed

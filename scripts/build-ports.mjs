@@ -26,8 +26,10 @@ import { geoContains, geoDistance } from "d3-geo";
 
 import { cache, lowerProperties, root, source } from "./natural-earth.mjs";
 import {
+  AIRPORT_NAMES_JA,
   AIRPORT_TIERS,
   COUNTRY_FIXES,
+  HARBOUR_NAMES_JA,
   HARBOUR_TIER_RANKS,
   METRES_PER_FOOT,
   OURAIRPORTS,
@@ -104,11 +106,12 @@ function airports(countryOf) {
   const tierOf = (index) => AIRPORT_TIERS.findIndex((end) => index < end) + 1;
   const list = shippedAirports.map((airport, index) => {
     const code = (airport.iata ?? airport.icao ?? "").toUpperCase();
+    const ja = airport.ja || AIRPORT_NAMES_JA[airport.q];
     return {
       id: slug(code || airport.q),
       kind: "airport",
       ...(code && { code }),
-      name: { en: airport.en, ...(airport.ja && { ja: plainJapanese(airport.ja) }) },
+      name: { en: airport.en, ...(ja && { ja: plainJapanese(ja) }) },
       country: countryOf([airport.lon, airport.lat]),
       lat: round(airport.lat),
       lon: round(airport.lon),
@@ -126,7 +129,7 @@ function harbours(ports, countryOf) {
     .map((feature) => ({ p: lowerProperties(feature), at: feature.geometry.coordinates }))
     .sort((a, b) => a.p.scalerank - b.p.scalerank || a.p.natlscale - b.p.natlscale || (a.p.name < b.p.name ? -1 : 1))
     .map(({ p, at }) => {
-      const ja = wikidata.harbours[String(p.ne_id)]?.ja;
+      const ja = wikidata.harbours[String(p.ne_id)]?.ja || HARBOUR_NAMES_JA[p.ne_id];
       return {
         id: slug(p.name) || `port-${p.ne_id}`,
         kind: "harbour",
@@ -276,7 +279,7 @@ async function main() {
   const airportList = airports(countryOf);
   write(
     "airports.data.ts",
-    `The ${airportList.length} busiest airports by passengers a year: Wikidata (CC0), figures of ${wikidata.firstYear} or later, retrieved ${wikidata.retrieved}.`,
+    `The ${airportList.length} busiest airports by passengers a year: Wikidata (CC0), figures of ${wikidata.firstYear} or later, retrieved ${wikidata.retrieved}. Japanese label additions are credited in docs/ports.md.`,
     airportList,
   );
   writeRunways(
@@ -287,7 +290,7 @@ async function main() {
   const harbourList = harbours(portFeatures, countryOf);
   write(
     "harbours.data.ts",
-    `${harbourList.length} harbours: Natural Earth 5.1.2 ports at 1:10m (public domain); Japanese names from Wikidata (CC0), retrieved ${wikidata.retrieved}.`,
+    `${harbourList.length} harbours: Natural Earth 5.1.2 ports at 1:10m (public domain); Japanese names from Wikidata (CC0), retrieved ${wikidata.retrieved}. Japanese label additions are credited in docs/ports.md.`,
     harbourList,
   );
   const lost = [...airportList, ...harbourList].filter((one) => one.country === "");

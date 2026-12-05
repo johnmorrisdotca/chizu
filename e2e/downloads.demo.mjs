@@ -85,3 +85,16 @@ test("callouts download as a sheet to print, the map and its numbered list as on
   expect(json.rows.map((row) => row.number)).toEqual([1, 2, 3, 4, 5, 6, 7, 8]);
   expect((await take(page, "download-legend-txt")).body.toString("utf8")).toContain("Kagoshima");
 });
+
+test("at a closer zoom the callout answer key uses the numbers on the downloaded sheet", async ({ page }) => {
+  await open(page, "?mode=callouts&map=world");
+  for (let i = 0; i < 3; i += 1) await page.locator(`${at("board")} [data-action="zoom-in"]`).click();
+  const sheet = (await take(page, "download-sheet-svg")).body.toString("utf8");
+  const numbers = [...sheet.matchAll(/class="cz-callout" data-code="([^"]+)" data-number="(\d+)"/g)].map(
+    ([, code, number]) => ({ code, number: Number(number) }),
+  );
+  expect(numbers.length).toBeGreaterThan(0);
+  expect(numbers.length).toBeLessThan(20);
+  const { rows } = JSON.parse((await take(page, "download-legend-json")).body.toString("utf8"));
+  expect(rows.map(({ code, number }) => ({ code, number }))).toEqual(numbers);
+});

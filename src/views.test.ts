@@ -30,6 +30,8 @@ describe("the points of view", () => {
     expect((await loadView("ukr")).id).toBe("ukr");
     // @ts-expect-error not a view
     await expect(loadView("xyz")).rejects.toThrow(/no point of view xyz/);
+    // @ts-expect-error not a view
+    await expect(loadView("constructor")).rejects.toThrow(/no point of view constructor/);
   });
 
   it("leave a map as it is when there is no view, or the view does not change it", async () => {

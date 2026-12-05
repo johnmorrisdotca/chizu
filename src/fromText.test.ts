@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import { countriesFromText, countryByCode } from "./countries.ts";
 import world from "./data/world.data.ts";
 import { placesFromText, splitPastedPlaces } from "./fromText.ts";
+import { loadDivisions } from "./load-entry.ts";
 import type { ChizuRegion } from "./types.ts";
 
 const region = (code: string, name: string, nameJa: string, reading: string) =>
@@ -38,6 +39,15 @@ describe("a paste of place names", () => {
     expect(placesFromText("ほっかいどう", JP).codes).toEqual(["1"]);
   });
 
+  it("keeps a comma inside a subdivision's name", async () => {
+    const map = (await loadDivisions("gb-2025"))!;
+    const place = map.regions.find((one) => one.name === "Bournemouth, Christchurch and Poole")!;
+    expect(placesFromText("Bournemouth, Christchurch and Poole, Atlantis", map.regions)).toEqual({
+      codes: [place.code],
+      missing: ["Atlantis"],
+    });
+  });
+
   /* Somebody who wrote them in lesson order meant that order. */
   it("keeps the order they were written in", () => {
     expect(placesFromText("Osaka\nTokyo\nHokkaido", JP).codes).toEqual(["27", "13", "1"]);
@@ -72,6 +82,13 @@ describe("a paste of countries", () => {
 
   it("finds a place on the world map the same way", () => {
     expect(placesFromText("日本\nKorea\n中国", world.regions).codes).toEqual(["JP", "CN"]);
+  });
+
+  it("keeps middle dots inside Japanese names and also accepts them between names", () => {
+    const found = countriesFromText("日本・トリニダード・トバゴ・カナダ\rAtlantis、トリニダード・トバゴ");
+    expect(found.countries.map((country) => country.code)).toEqual(["JP", "TT", "CA"]);
+    expect(found.missing).toEqual(["Atlantis"]);
+    expect(splitPastedPlaces("日本・カナダ")).toEqual(["日本", "カナダ"]);
   });
 
   it("looks a country up by code, in either case", () => {

@@ -1,6 +1,6 @@
 // Every way of using the package that the guides and the README show, run against the package as npm packs it: the files in examples/ are copied beside a copy of the
 // packed package (.usage/node_modules/@johnmorrisdotca/chizu) and each one is built, type-checked or run, and the ones with a page are opened in a browser,
-// which must show the day's card. The guides and the README must hold these files' text, word for word, so what a reader copies is what was tested.
+// which must show the map. The guides and the README must hold these files' text, word for word, so what a reader copies is what was tested.
 // `pnpm test:usage` (builds the package and the site first). One browser, one page at a time.
 import { execFileSync } from "node:child_process";
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
@@ -74,8 +74,10 @@ const serve = async (page: Page, origin: string, folder: string, prefix = ""): P
   });
 };
 
-const opened = async (browser: Browser, run: (page: Page, errors: string[]) => Promise<void>): Promise<void> => {
-  const context = await browser.newContext({ viewport: { width: 800, height: 700 }, reducedMotion: "reduce" });
+let browser: Promise<Browser> | undefined;
+const opened = async (run: (page: Page, errors: string[]) => Promise<void>): Promise<void> => {
+  browser ??= chromium.launch();
+  const context = await (await browser).newContext({ viewport: { width: 800, height: 700 }, reducedMotion: "reduce" });
   const page = await context.newPage();
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(String(error)));
@@ -142,7 +144,6 @@ const unpkgAnswer = async (pathname: string): Promise<string | null> => {
 };
 
 const pageOf = (file: string) => readFileSync(file, "utf8");
-const browser = await chromium.launch();
 
 await step("node", () => {
   const out = execFileSync(process.execPath, [join(examples("node"), "server.mjs")], {
@@ -193,7 +194,7 @@ await step("typescript", () => {
 });
 
 await step("cdn-jsdelivr", async () => {
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await page.route("https://cdn.jsdelivr.net/**", async (route) => {
       const { pathname } = new URL(route.request().url());
       if (pathname === "/npm/@johnmorrisdotca/chizu/element/define/+esm")
@@ -209,7 +210,7 @@ await step("cdn-jsdelivr", async () => {
 });
 
 await step("cdn-unpkg", async () => {
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await page.route("https://unpkg.com/**", async (route) => {
       const { pathname, searchParams } = new URL(route.request().url());
       if (!searchParams.has("module")) return route.fulfill({ status: 404, body: "" });
@@ -229,7 +230,7 @@ await step("cdn-unpkg", async () => {
 await step("iframe", async () => {
   if (!existsSync(at("site", "embed", "index.html")))
     throw new Error("site/ is not built: `pnpm test:usage` builds it");
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await serve(page, "https://johnmorrisdotca.github.io", at("site"), "/chizu");
     await page.route("https://page.test/**", (route) =>
       route.fulfill({ body: pageOf(join(examples(""), "iframe.html")), contentType: "text/html" }),
@@ -252,7 +253,7 @@ const viteApp = async (name: string, plugins: unknown[] = []): Promise<void> => 
     base: "./",
     configFile: false,
   });
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await serve(page, "https://app.test", out);
     await page.goto("https://app.test/");
     await seesMap(page);
@@ -304,7 +305,7 @@ await step("webpack", async () => {
   if (stats.hasErrors()) throw new Error(stats.toString({ colors: false, errors: true }));
   const out = join(usage, "out", "webpack");
   writeFileSync(join(out, "index.html"), `<!doctype html><html><body><script src="main.js"></script></body></html>`);
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await serve(page, "https://app.test", out);
     await page.goto("https://app.test/");
     await seesMap(page);
@@ -337,14 +338,17 @@ await step("angular", async () => {
     minify: true,
   });
   writeFileSync(join(out, "index.html"), readFileSync(join(dir, "index.html")));
-  await opened(browser, async (page) => {
+  await opened(async (page) => {
     await serve(page, "https://app.test", out);
     await page.goto("https://app.test/");
     await seesMap(page);
   });
 });
 
-await browser.close();
+await browser?.then(
+  (started) => started.close(),
+  () => {},
+);
 
 // 4. The guides and the README hold what was tested, word for word.
 const everything = only.length === 0;

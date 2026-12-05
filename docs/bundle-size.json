@@ -2,40 +2,40 @@
   "measured": "esbuild 0.28.2, bundled, minified, ES2020, gzip level 9",
   "entries": {
     ".": {
-      "minified": 52984,
-      "gzip": 21183
+      "minified": 53416,
+      "gzip": 21336
     },
     "./draw": {
-      "minified": 59706,
-      "gzip": 20467
+      "minified": 59915,
+      "gzip": 20568
     },
     "./mount": {
-      "minified": 534056,
-      "gzip": 209900
+      "minified": 534275,
+      "gzip": 210014
     },
     "./names": {
-      "minified": 56856,
-      "gzip": 10649
+      "minified": 56988,
+      "gzip": 10762
     },
     "./cities": {
       "minified": 6104353,
       "gzip": 1574828
     },
     "./airports": {
-      "minified": 148750,
-      "gzip": 31249
+      "minified": 148812,
+      "gzip": 31261
     },
     "./harbours": {
-      "minified": 156511,
-      "gzip": 32388
+      "minified": 156661,
+      "gzip": 32412
     },
     "./runways": {
       "minified": 45930,
       "gzip": 18891
     },
     "./load": {
-      "minified": 19681294,
-      "gzip": 7072309
+      "minified": 19681715,
+      "gzip": 7072411
     },
     "./world": {
       "minified": 179685,
@@ -50,8 +50,8 @@
       "gzip": 4186
     },
     "./views": {
-      "minified": 459479,
-      "gzip": 181992
+      "minified": 459488,
+      "gzip": 182007
     },
     "./world-geo": {
       "minified": 171656,
@@ -62,16 +62,16 @@
       "gzip": 409129
     },
     "./divisions-geo": {
-      "minified": 4455627,
-      "gzip": 1076373
+      "minified": 4456022,
+      "gzip": 1076433
     },
     "./element": {
-      "minified": 19130381,
-      "gzip": 6895949
+      "minified": 19131019,
+      "gzip": 6895899
     },
     "./element/define": {
-      "minified": 19130396,
-      "gzip": 6895928
+      "minified": 19131034,
+      "gzip": 6896175
     },
     "./countries/ad": {
       "minified": 1370,
@@ -1142,8 +1142,8 @@
       "gzip": 125479
     },
     "./divisions/gb-2025": {
-      "minified": 298771,
-      "gzip": 111411
+      "minified": 299141,
+      "gzip": 111487
     },
     "./divisions/ie": {
       "minified": 117704,
