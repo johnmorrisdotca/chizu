@@ -3056,7 +3056,7 @@
     "check:lines": "node scripts/check-max-lines.mjs",
     "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm check:lines && pnpm check:size",
     "prepublishOnly": "pnpm check && pnpm build",
-    "site": "pnpm build && node scripts/site.mjs && kazoku-family-css site",
+    "site": "pnpm build && node scripts/site.mjs && kazoku-family-css site && kazoku-parts site",
     "test:demo": "pnpm site && kazoku-docs-site build && playwright test",
     "screenshots:readme": "pnpm site && node scripts/readme-pictures.mjs",
     "test:readme": "pnpm build && node scripts/check-readme-examples.mjs",
