@@ -42,6 +42,7 @@ test("API anchors lead through a reference and back to the native table", async 
   await page.locator("#main-focusRegionFit h3 a").click();
   await expect(page.locator("h1")).toContainText("focusRegionFit");
   await expect(page.locator("main")).toContainText("map");
+  await page.locator("header kazoku-menu.fam-menu button.opener").click();
   await page.locator('header .lang a[data-lang="ja"]').click();
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
   await page.getByRole("link", { name: "デモ", exact: true }).click();
