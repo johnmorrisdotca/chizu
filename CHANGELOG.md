@@ -9,6 +9,7 @@ All notable changes to this project are written here. The format follows
 ### Fixed
 
 - Give the Japanese embed builder's code section a distinct landmark name for screen readers.
+- Make the demo's scrollable code sample reachable by keyboard.
 
 ### Development
 

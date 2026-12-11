@@ -120,7 +120,8 @@
         <h2 id="code-title" data-say="codeTitle"></h2>
         <p data-say="codeText"></p>
         <div class="fam-seg" role="group" id="code-kind" data-testid="code-kind"></div>
-        <pre class="snippet"><code id="code" data-testid="code"></code></pre>
+        <!-- biome-ignore lint/a11y/noNoninteractiveTabindex: Keyboard users need to focus the horizontally scrolling code sample. -->
+        <pre class="snippet" tabindex="0"><code id="code" data-testid="code"></code></pre>
         <div class="fam-row"><button type="button" class="fam-button" id="copy-code" data-testid="copy-code" data-copy data-say="copy"></button></div>
       </section>
       <!-- family:unreviewed -->
