@@ -37,6 +37,19 @@ console.log(DIVISIONS_CODES.includes("GB-2025"),uk?.id,uk?.regions.some((region)
 
 いつも同じ地図を描くページでは、データを直接importできます。利用者が選ぶ場合は`loadCountry`、`loadDivisions`、`loadFeatures`を使います。今回一覧に加えた名前付きのエクスポートは、既存のワイルドカードと同じパスです。データと並び順は変えていません。
 
+## アメリカ合衆国とカナダを1枚の地図に
+
+`loadDivisions("us-ca")`で読み込むか、`@johnmorrisdotca/chizu/divisions/us-ca`から直接importします。アラスカ州はカナダと地続きに描き、ハワイ州は別枠で表示します。両国の行政区画のコードと名前は、各国の地図と同じです。`projectPoint(map, lon, lat)`に経度と緯度を渡すと、どちらの国でもピンを置けます。`unprojectPoint(map, x, y)`で経度と緯度に戻せます。`us`と`ca`の地図でも同じ関数を使えます。`us`ではアラスカ州とハワイ州の別枠にも対応します。
+
+```ts
+import map from "@johnmorrisdotca/chizu/divisions/us-ca";
+import { projectPoint } from "@johnmorrisdotca/chizu";
+
+const ottawa = projectPoint(map, -75.6972, 45.4215);
+console.log(map.id, map.regions.length, ottawa !== null);
+// divisions-us-ca 64 true
+```
+
 ## ベトナム：63の省と2025年の34の省・市
 
 ベトナムには行政区画の地図が2つあります。`/divisions/vn`はNatural Earthの63の省・市で、2025年6月30日までの区分です。`/divisions/vn-2025`は決議202/2025/QH15による34の省・市で、こちらが今の法律に合っています（新しい省・市は2025年7月1日から動いています）。同じ輪郭を古い境界でつないで作っているので、2つの地図のキャンバスと投影は同じです。

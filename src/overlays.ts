@@ -143,6 +143,8 @@ const pixels = (value: number | undefined, fallback: number, most: number): numb
  * ```
  */
 export function overlaysSvg(map: ChizuMap, overlays: readonly ChizuOverlay[], box: MapBox): string {
+  // Connecting the vertices assumes one continuous canvas. Subdivision insets can move parts of a shape apart.
+  if (map.projection.kind === "other") return '<g class="cz-overlays"></g>';
   const wraps = mapWrapsAround(map);
   const centre = map.projection.kind === "miller" ? map.projection.centre : 0;
   // The whole-width shifts at which a shape spanning these x values shows in the window: a track two orbits long

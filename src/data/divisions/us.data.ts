@@ -31,6 +31,37 @@ const map: ChizuMap = {
     kind: "other",
     description:
       "d3-geo geoAlbers for the lower 48, a conic equal-area of its own for Alaska and for Hawaii, at one scale; fitted to 1000x600",
+    canvas: {
+      formula: "conic-equal-area",
+      meridian: -96,
+      scale: 1316.586736,
+      translate: [510.356259, 1146.272251],
+      parallels: [29.5, 45.5],
+    },
+    insets: [
+      {
+        box: { x: 20, y: 610, width: 360, height: 120 },
+        bounds: [88.42952, 610, 311.57048, 730],
+        projection: {
+          formula: "conic-equal-area",
+          meridian: -154,
+          scale: 389.820643,
+          translate: [220.580819, 1058.773449],
+          parallels: [55, 65],
+        },
+      },
+      {
+        box: { x: 400, y: 640, width: 230, height: 90 },
+        bounds: [419.923492, 640, 610.076508, 730],
+        projection: {
+          formula: "conic-equal-area",
+          meridian: -157,
+          scale: 507.8771,
+          translate: [591.760962, 897.197086],
+          parallels: [8, 18],
+        },
+      },
+    ],
   },
   insets: [
     { code: "AK", box: { x: 20, y: 610, width: 360, height: 120 } },

@@ -1583,6 +1583,11 @@
       "import": "./dist/data/divisions/us.data.js",
       "default": "./dist/data/divisions/us.data.js"
     },
+    "./divisions/us-ca": {
+      "types": "./dist/data/divisions/us-ca.data.d.ts",
+      "import": "./dist/data/divisions/us-ca.data.js",
+      "default": "./dist/data/divisions/us-ca.data.js"
+    },
     "./divisions/vn": {
       "types": "./dist/data/divisions/vn.data.d.ts",
       "import": "./dist/data/divisions/vn.data.js",

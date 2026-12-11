@@ -30,6 +30,44 @@ const map: ChizuMap = {
   projection: {
     kind: "other",
     description: "d3-geo geoMercator, fitted to the mainland 1000 across (scale 3326.41, translate -7466.125,2974.732)",
+    canvas: { formula: "mercator", meridian: 0, scale: 3326.407327, translate: [-7466.124838, 2974.731715] },
+    insets: [
+      {
+        box: { x: 790, y: 880, width: 40, height: 200 },
+        bounds: [796.996691, 880, 823.003309, 1080],
+        projection: { formula: "mercator", meridian: 0, scale: 9173.765381, translate: [-21951.554986, 5504.136004] },
+      },
+      {
+        box: { x: 840, y: 880, width: 40, height: 140 },
+        bounds: [847.439118, 880, 872.560882, 1020],
+        projection: { formula: "mercator", meridian: 0, scale: 2387.577676, translate: [-5022.680735, 2060.386773] },
+      },
+      {
+        box: { x: 840, y: 1035, width: 35, height: 35 },
+        bounds: [840, 1038.218391, 875, 1066.781609],
+        projection: { formula: "mercator", meridian: 0, scale: 44606.994807, translate: [-119008.781352, 20564.3525] },
+      },
+      {
+        box: { x: 300, y: 160, width: 110, height: 230 },
+        bounds: [300, 160.729112, 410, 389.270888],
+        projection: { formula: "mercator", meridian: 0, scale: 3855.281909, translate: [-8339.450344, 2278.825083] },
+      },
+      {
+        box: { x: 200, y: 420, width: 230, height: 280 },
+        bounds: [200.360399, 420, 429.639601, 700],
+        projection: { formula: "mercator", meridian: 0, scale: 8011.302697, translate: [-17514.985848, 4480.148634] },
+      },
+      {
+        box: { x: 20, y: 570, width: 170, height: 125 },
+        bounds: [20, 570.016441, 190, 694.983559],
+        projection: { formula: "mercator", meridian: 0, scale: 3873.744661, translate: [-8291.803826, 2386.298065] },
+      },
+      {
+        box: { x: 440, y: 450, width: 40, height: 50 },
+        bounds: [440.594002, 450, 479.405998, 500],
+        projection: { formula: "mercator", meridian: 0, scale: 19183.433258, translate: [-43491.037128, 9452.835727] },
+      },
+    ],
   },
   insets: [
     {

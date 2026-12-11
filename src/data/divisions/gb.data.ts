@@ -27,7 +27,17 @@ const map: ChizuMap = {
   width: 1000,
   height: 1100,
   wraps: false,
-  projection: { kind: "other", description: "d3-geo geoTransverseMercator().rotate([2, -54]), fitted to 1000x1100" },
+  projection: {
+    kind: "other",
+    description: "d3-geo geoTransverseMercator().rotate([2, -54]), fitted to 1000x1100",
+    canvas: {
+      formula: "transverse-mercator",
+      meridian: -2,
+      scale: 5801.317431,
+      translate: [699.988882, 693.884293],
+      latitude: 54,
+    },
+  },
   insets: [],
   source: "Natural Earth 5.1.2 admin-1 states and provinces, 1:10m, fitted to 1000x1100",
   regions: [

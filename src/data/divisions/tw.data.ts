@@ -30,6 +30,13 @@ const map: ChizuMap = {
   projection: {
     kind: "other",
     description: "d3-geo geoTransverseMercator().rotate([-121, -23.7]), fitted to 1000x1400",
+    canvas: {
+      formula: "transverse-mercator",
+      meridian: 121,
+      scale: 16905.81526,
+      translate: [731.138934, 669.474029],
+      latitude: 23.7,
+    },
   },
   insets: [],
   source: "Natural Earth 5.1.2 admin-1 states and provinces, 1:10m, fitted to 1000x1400",

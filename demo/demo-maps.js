@@ -52,7 +52,10 @@ export function populateMaps() {
       ...withDivisions.flatMap((country) => [
         option(`divisions:${country.code.toLowerCase()}`, mapLabel(country)),
         ...DIVISIONS_CODES.filter((code) => code.startsWith(`${country.code}-`)).map((code) =>
-          option(`divisions:${code.toLowerCase()}`, `${mapLabel(country)} ${code.slice(3)}`),
+          option(
+            `divisions:${code.toLowerCase()}`,
+            code === "US-CA" ? say("unitedStatesCanada") : `${mapLabel(country)} ${code.slice(3)}`,
+          ),
         ),
       ]),
     ),

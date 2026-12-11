@@ -48,13 +48,14 @@ const NOT_SHARED: Record<string, number> = { CH: 10, ES: 7, GB: 4, "GB-2025": 13
 
 describe("the regions as longitude and latitude", () => {
   it("has the 33 countries that have regions, Vietnam's of 2025 and gb-2025, and says nothing of one that has none", async () => {
-    // `um-islands` (the nine places of UM, each in a box) is a map of the flat kind only: it has no file in degrees.
+    // The two extra canvases have no separate file in degrees.
     expect(DIVISIONS_GEO_CODES).toEqual(
       Object.keys(DIVISIONS_LOADERS)
-        .filter((code) => code !== "um-islands")
+        .filter((code) => code !== "um-islands" && code !== "us-ca")
         .map((code) => code.toUpperCase()),
     );
     expect(DIVISIONS_GEO_CODES).toHaveLength(35);
+    expect(await loadDivisionsGeo("us-ca")).toBeNull();
     expect(await loadDivisionsGeo("xx")).toBeNull();
     expect(await loadDivisionsGeo("constructor")).toBeNull();
   });

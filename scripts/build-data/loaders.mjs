@@ -26,7 +26,7 @@ ${lines(loaders.countries, "countries")}
 /** The world drawn finer, from the 1:50m outlines, on the world's own canvas. */
 export const WORLD_DETAIL_LOADER: Load = () => import("./world-detail.data.ts");
 
-/** The ${loaders.divisions.length} maps of a country's regions, by lower-case code: the country's, or the country's and a year for a dated map (\`vn-2025\`, \`gb-2025\`). */
+/** The ${loaders.divisions.length} subdivision maps, by lower-case code, including dated maps and \`us-ca\`. */
 export const DIVISIONS_LOADERS: Readonly<Record<string, Load>> = {
 ${lines(loaders.divisions, "divisions")}
 };

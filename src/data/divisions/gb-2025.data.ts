@@ -27,7 +27,17 @@ const map: ChizuMap = {
   width: 1000,
   height: 1100,
   wraps: false,
-  projection: { kind: "other", description: "d3-geo geoTransverseMercator().rotate([2, -54]), fitted to 1000x1100" },
+  projection: {
+    kind: "other",
+    description: "d3-geo geoTransverseMercator().rotate([2, -54]), fitted to 1000x1100",
+    canvas: {
+      formula: "transverse-mercator",
+      meridian: -2,
+      scale: 5800.151462,
+      translate: [565.523719, 693.329513],
+      latitude: 54,
+    },
+  },
   insets: [],
   source:
     "Counties and Unitary Authorities (December 2025) Boundaries UK BGC, simplified to 0.7 km, for England, Scotland and Wales (Source: Office for National Statistics licensed under the Open Government Licence v.3.0. Contains OS data © Crown copyright and database right 2025); Natural Earth 5.1.2 admin-1 states and provinces, 1:10m, for Northern Ireland, fitted to 1000x1100",

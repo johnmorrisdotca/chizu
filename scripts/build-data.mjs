@@ -32,7 +32,14 @@ import {
   subregionName,
 } from "@johnmorrisdotca/kuni";
 import { geoDistance } from "d3-geo";
-import { buildCountry, buildDivisions, buildUnitedStates, DEGREES, withOns } from "./build-data/divisions.mjs";
+import {
+  buildCountry,
+  buildDivisions,
+  buildUnitedStates,
+  buildUnitedStatesCanada,
+  DEGREES,
+  withOns,
+} from "./build-data/divisions.mjs";
 import { writeDivisionsGeo, writeWorldGeoDetail } from "./build-data/geo-files.mjs";
 import { literal, out, writeFeatures, writeMap } from "./build-data/geometry.mjs";
 import { buildJapan } from "./build-data/japan.mjs";
@@ -299,26 +306,24 @@ export async function main() {
     throw new Error(`regions asked for a country that has no map of its own: ${missing.join(" ")}`);
   const builtDivisions = [];
   for (const config of configs) builtDivisions.push(buildDivisions(config, divisionsSource.features, countryNames));
-  builtDivisions.push(buildUnitedStates(divisionsSource.features, countryNames));
+  const us = buildUnitedStates(divisionsSource.features, countryNames);
+  builtDivisions.push(us);
   builtDivisions.push(buildJapan(divisionsSource.features, countryNames));
-  for (const map of builtDivisions) {
-    const file = map.id.replace("divisions-", "");
+  // These two maps sit beside the 33 countries' maps. They have no separate feature or longitude-and-latitude files.
+  const usCa = buildUnitedStatesCanada(
+    us,
+    builtDivisions.find((map) => map.id === "divisions-ca"),
+  );
+  for (const map of [...builtDivisions, await buildUmIslands(countryNames), usCa]) {
+    const file = map.id.slice("divisions-".length);
     writeMap(
       join(out, "divisions", `${file}.data.ts`),
       `${map.name}: ${map.regions.length} ${map.regionNamePlural.toLowerCase()}, ${map.source}.`,
       map,
     );
-    allMaps.push(map);
     loaders.divisions.push(file);
   }
-  // The nine islands of UM, each in a box: a map beside the countries' own, not one of the 33 countries' regions (it has no file in degrees and no features).
-  const umIslands = await buildUmIslands(countryNames);
-  writeMap(
-    join(out, "divisions", "um-islands.data.ts"),
-    `${umIslands.name}: ${umIslands.regions.length} ${umIslands.regionNamePlural.toLowerCase()}, ${umIslands.source}.`,
-    umIslands,
-  );
-  loaders.divisions.push("um-islands");
+  allMaps.push(...builtDivisions);
   loaders.divisions.sort();
 
   const sources = await featureSources({ divisions: [...divisionCodes] });

@@ -1,30 +1,48 @@
-import type { ChizuMap } from "./types.ts";
+import { projectFitted, unprojectFitted, wrapLongitude } from "./project-fitted.ts";
+import type { Bounds, ChizuMap, ChizuProjection, MapBox } from "./types.ts";
 
 /**
  * Where a place on the earth is on a map's canvas, and back: so that a member's home town, a photograph or a
  * battle can be pinned on the world map the regions are drawn on.
  *
- * A map keeps how its canvas was made (`projection`). Three are closed formulas and are done here with no dependency:
- * Miller's cylindrical projection round a centre longitude (the world), a Lambert azimuthal equal-area
- * projection round a centre (a country alone), and a transverse Mercator round a centre for a city or a venue
- * (`localMap`). A map's regions (a country's provinces) were fitted with a projection
- * of their own and are not reversible from here: `projectPoint` answers `null` for them, never a guess.
- *
- * The tests hold both formulas to d3-geo's own, point for point.
+ * A map keeps how its canvas was made (`projection`). A map with insets also keeps the fitted projection of each box,
+ * so the same longitude and latitude can be placed where the inset is drawn and recovered from there.
  */
 
 const RAD = Math.PI / 180;
+// The outlines are rounded to two decimals before an inset can magnify them.
+const INSET_TOLERANCE = 0.1;
 
-/** A longitude brought into -180 to 180. */
-function wrapLongitude(lon: number): number {
-  return ((((lon + 180) % 360) + 360) % 360) - 180;
+function inBox(box: MapBox, [x, y]: [number, number]): boolean {
+  return inBounds([box.x, box.y, box.x + box.width, box.y + box.height], [x, y]);
+}
+
+function inBounds([left, top, right, bottom]: Bounds, [x, y]: [number, number]): boolean {
+  return (
+    x >= left - INSET_TOLERANCE &&
+    x <= right + INSET_TOLERANCE &&
+    y >= top - INSET_TOLERANCE &&
+    y <= bottom + INSET_TOLERANCE
+  );
+}
+
+function projectInInsets(
+  p: Extract<ChizuProjection, { kind: "other" }>,
+  lon: number,
+  lat: number,
+): [number, number] | null {
+  for (const { bounds, projection } of p.insets ?? []) {
+    const at = "formula" in projection ? projectFitted(projection, lon, lat) : projectPoint({ projection }, lon, lat);
+    if (at && inBounds(bounds, at)) return at;
+  }
+  return null;
 }
 
 /**
  * Where a longitude and latitude (in degrees) fall on the map's canvas, as `[x, y]`; `null` for a map whose canvas
  * cannot be reversed from here. On the world a point just east of the seam is at the far left of the canvas and one just
  * west of it at the far right, and the canvas repeats either side, so a page that pans past the edge adds or takes away
- * `width` (`wrapAcross`).
+ * `width` (`wrapAcross`). On maps with insets, a location in an inset is projected into its drawn box.
  *
  * @example
  * ```ts
@@ -39,7 +57,7 @@ function wrapLongitude(lon: number): number {
  * @param map - The native map or map fields required by this signature; coordinates and region codes belong to its canvas.
  * @param lon - Longitude in degrees, in [longitude, latitude] order.
  * @param lat - Latitude in degrees, in [longitude, latitude] order.
- * @returns The native [x, y] point, or null when the map’s projection is not reversible here.
+ * @returns The native [x, y] point, or null where the map has no projection for the location.
  */
 export function projectPoint(map: Pick<ChizuMap, "projection">, lon: number, lat: number): [number, number] | null {
   const p = map.projection;
@@ -64,11 +82,16 @@ export function projectPoint(map: Pick<ChizuMap, "projection">, lon: number, lat
     const m = localMetres(p.centre, p.radius, lon, lat);
     return m ? [p.translate[0] + m[0] / p.metresPerUnit, p.translate[1] - m[1] / p.metresPerUnit] : null;
   }
-  return null;
+  if (!Number.isFinite(lon) || !Number.isFinite(lat) || Math.abs(lat) > 90) return null;
+  const inset = projectInInsets(p, lon, lat);
+  if (inset) return inset;
+  const at = p.canvas ? projectFitted(p.canvas, lon, lat) : null;
+  return at && !p.insets?.some(({ box }) => inBox(box, at)) ? at : null;
 }
 
 /**
- * The longitude and latitude (in degrees) of a point on the map's canvas, as `[lon, lat]`; `null` where `projectPoint` is.
+ * The longitude and latitude (in degrees) of a point on the map's canvas, as `[lon, lat]`. A point in an inset's
+ * drawn bounds uses the inset's projection. The space between those bounds and its frame returns `null`.
  *
  * @example
  * ```ts
@@ -83,7 +106,7 @@ export function projectPoint(map: Pick<ChizuMap, "projection">, lon: number, lat
  * @param map - The native map or map fields required by this signature; coordinates and region codes belong to its canvas.
  * @param x - The horizontal native map coordinate.
  * @param y - The vertical native map coordinate.
- * @returns The [longitude, latitude] pair in degrees, or null when the map’s projection is not reversible here.
+ * @returns The [longitude, latitude] pair in degrees, or null where the map has no projection for the point.
  */
 export function unprojectPoint(map: Pick<ChizuMap, "projection">, x: number, y: number): [number, number] | null {
   const p = map.projection;
@@ -115,7 +138,15 @@ export function unprojectPoint(map: Pick<ChizuMap, "projection">, x: number, y: 
     );
     return [lon, lat];
   }
-  return null;
+  if (!Number.isFinite(x) || !Number.isFinite(y)) return null;
+  const inset = p.insets?.find(({ box }) => inBox(box, [x, y]));
+  if (inset) {
+    const { bounds, projection } = inset;
+    if (!inBounds(bounds, [x, y])) return null;
+    return "formula" in projection ? unprojectFitted(projection, x, y) : unprojectPoint({ projection }, x, y);
+  }
+  const at = p.canvas ? unprojectFitted(p.canvas, x, y) : null;
+  return at && !projectInInsets(p, ...at) ? at : null;
 }
 
 /**

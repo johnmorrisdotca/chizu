@@ -11,6 +11,7 @@ export const DIVISION_CONFIGS = [
     height: 720,
     filter: (f) => f.properties.iso_a2 === "CA" || f.properties.admin === "Canada",
     codeFn: (f) => f.properties.postal || f.properties.iso_3166_2?.replace(/^CA-/, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([49, 77]).rotate([96, 0]),
     regionFn: (f) => f.properties.region || "Canada",
     divisionType: "province",
@@ -40,6 +41,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^FR-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^FR\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([44, 49]).rotate([-3, 0]),
     regionFn: (f) => f.properties.region || "Metropolitan France",
     divisionType: "department",
@@ -53,6 +55,7 @@ export const DIVISION_CONFIGS = [
     height: 1100,
     filter: (f) => f.properties.iso_a2 === "DE",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^DE-/, "") || f.properties.postal,
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([48, 54]).rotate([-10.5, 0]),
     regionFn: (f) => f.properties.region || "Germany",
     divisionType: "state",
@@ -79,6 +82,7 @@ export const DIVISION_CONFIGS = [
     height: 850,
     filter: (f) => f.properties.iso_a2 === "ES",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^ES-/, "") || f.properties.code_hasc?.replace(/^ES\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([36, 43]).rotate([3.5, 0]),
     regionFn: (f) => f.properties.region || "Spain",
     divisionType: "province",
@@ -92,6 +96,7 @@ export const DIVISION_CONFIGS = [
     height: 650,
     filter: (f) => f.properties.iso_a2 === "MX" && Boolean(f.properties.name),
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^MX-/, "") || f.properties.postal,
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([17.5, 29.5]).rotate([102, 0]),
     regionFn: (f) => f.properties.region || "Mexico",
     divisionType: "state",
@@ -105,6 +110,7 @@ export const DIVISION_CONFIGS = [
     height: 750,
     filter: (f) => f.properties.iso_a2 === "CN" && f.properties.name !== "Paracel Islands",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^CN-/, "") || f.properties.postal,
+    projectionKind: "conic-equal-area",
     projection: () => geoAlbers().parallels([25, 47]).rotate([-105, 0]),
     regionFn: (f) => f.properties.region || "China",
     divisionType: "province",
@@ -131,6 +137,7 @@ export const DIVISION_CONFIGS = [
     height: 800,
     filter: (f) => f.properties.iso_a2 === "AU" && ["State", "Territory"].includes(f.properties.type_en),
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^AU-/, "") || f.properties.postal,
+    projectionKind: "conic-equal-area",
     projection: () => geoConicEqualArea().parallels([-18, -36]).rotate([-134, 0]),
     regionFn: (f) => f.properties.region || "Australia",
     divisionType: "state",
@@ -144,6 +151,7 @@ export const DIVISION_CONFIGS = [
     height: 1000,
     filter: (f) => f.properties.iso_a2 === "BR",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^BR-/, "") || f.properties.postal,
+    projectionKind: "conic-equal-area",
     projection: () => geoConicEqualArea().parallels([-5, -25]).rotate([52, 0]),
     regionFn: (f) => f.properties.region || "Brazil",
     divisionType: "state",
@@ -227,6 +235,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^MY-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^MY\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([2.5, 6]).rotate([-109, 0]),
     regionFn: (f) => f.properties.region || "Malaysia",
     divisionType: "state",
@@ -256,6 +265,7 @@ export const DIVISION_CONFIGS = [
     height: 600,
     filter: (f) => f.properties.iso_a2 === "RU",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^RU-/, "") || f.properties.code_hasc?.replace(/^RU\./, ""),
+    projectionKind: "conic-equidistant",
     projection: () => geoConicEquidistant().parallels([50, 70]).rotate([-100, 0]),
     regionFn: (f) => f.properties.region || "Russia",
     divisionType: "federal subject",
@@ -339,6 +349,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^CH-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^CH\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([46, 47.5]).rotate([-8.2, 0]),
     regionFn: (f) => f.properties.region || "Switzerland",
     divisionType: "canton",
@@ -355,6 +366,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^AT-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^AT\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([47, 49]).rotate([-13.5, 0]),
     regionFn: (f) => f.properties.region || "Austria",
     divisionType: "state",
@@ -387,6 +399,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^PL-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^PL\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([50, 54]).rotate([-19, 0]),
     regionFn: (f) => f.properties.region || "Poland",
     divisionType: "voivodeship",
@@ -464,6 +477,7 @@ export const DIVISION_CONFIGS = [
     height: 1100,
     filter: (f) => f.properties.iso_a2 === "IN",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^IN-/, "") || f.properties.postal,
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([12, 28]).rotate([-80, 0]),
     // Natural Earth gives Ladakh and the Andaman and Nicobar Islands no region: Ladakh joins the North, the islands the South.
     regionFn: (f) => f.properties.region || (f.properties.postal === "LA" ? "North" : "South"),

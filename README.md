@@ -11,7 +11,7 @@ The world and its 253 countries and territories, each on its own, drawn from Nat
   <a href="./LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-2f5d4a"></a>
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-2f5d4a">
   <img alt="TypeScript" src="https://img.shields.io/badge/types-TypeScript-3178c6">
-  <a href="https://johnmorrisdotca.github.io/chizu/docs/api/main/index.html"><img alt="21.3 kB minified and gzipped" src="https://img.shields.io/badge/min%2Bgzip-21.3%20kB-2f5d4a"></a>
+  <a href="https://johnmorrisdotca.github.io/chizu/docs/api/main/index.html"><img alt="22.3 kB minified and gzipped" src="https://img.shields.io/badge/min%2Bgzip-22.3%20kB-2f5d4a"></a>
   <a href="https://www.npmjs.com/package/@johnmorrisdotca/chizu#provenance"><img alt="Published with npm provenance" src="https://img.shields.io/badge/npm-provenance-2f5d4a"></a>
 </p>
 
@@ -544,7 +544,7 @@ A group of places is a list of codes, and `groupMap`, `groupBox` and `groupTones
 
 ## Longitude and latitude
 
-`projectPoint(WORLD, 139.69, 35.69)` is Tokyo on the world's canvas, `[457.5, 212.5]`, and `unprojectPoint` goes back. A map keeps how its canvas was made (`projection`). How each canvas was projected, and why `projectPoint` answers `null` on a country's regions: [docs/map-data.md](./docs/map-data.md).
+`projectPoint(WORLD, 139.69, 35.69)` is Tokyo on the world's canvas, `[457.5, 212.5]`, and `unprojectPoint` goes back. Both work on subdivision maps and their insets. Use `loadDivisions("us-ca")` to put US and Canadian points on one map. See [the map data guide](./docs/map-data.md#longitude-and-latitude).
 
 `@johnmorrisdotca/chizu/world-geo` is the same world before any projection: a GeoJSON `FeatureCollection` of 177 features (Natural Earth 5.1.2, 1:110m) in WGS84 `[longitude, latitude]` degrees, for d3-geo's `geoOrthographic` or any spherical view: the 173 countries of `WORLD` and four it leaves out (`AQ`, `TF`, `CYN`, `SOL`). It is its own entry (172 kB minified, 46 kB gzipped), so a flat map never loads it. Zoomed in, `world-geo-detail` (1:50m) and `divisions-geo/<code>` are the same in degrees: [docs/maps.md](./docs/maps.md). Every country of `world-geo` and `world-geo-detail` also has `labelLon` and `labelLat`, the point in degrees where its label goes, and `nameShortJa`, the short Japanese name where `nameJa` is long.
 

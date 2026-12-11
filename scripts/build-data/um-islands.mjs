@@ -6,7 +6,8 @@ import { subdivision } from "@johnmorrisdotca/kuni/subdivisions";
 import { geoAzimuthalEqualArea, geoCentroid, geoPath } from "d3-geo";
 import { NATURAL_EARTH } from "../data-config.mjs";
 import { source } from "../natural-earth.mjs";
-import { regionOf } from "./geometry.mjs";
+import { fixed, regionOf } from "./geometry.mjs";
+import { insetProjection } from "./projection.mjs";
 
 const FILE = "ne_10m_admin_0_map_units.geojson";
 const WIDTH = 1000;
@@ -31,6 +32,7 @@ const GROUPS_JA = { "Pacific Ocean": "太平洋", "Caribbean Sea": "カリブ海
 export async function buildUmIslands(countryNames) {
   const units = (await source(FILE)).features.filter((feature) => feature.properties.ADM0_A3 === "UMI");
   const insets = [];
+  const projectedInsets = [];
   const regions = PLACES.map((place, index) => {
     const feature = units.find((one) => one.properties.GU_A3 === place.unit);
     if (!feature) throw new Error(`${FILE} has no map unit ${place.unit}`);
@@ -53,8 +55,9 @@ export async function buildUmIslands(countryNames) {
         ],
         feature,
       );
-    insets.push({ code: place.number, box });
-    return regionOf(geoPath(projection), feature, {
+    const inset = { code: place.number, box };
+    insets.push(inset);
+    const region = regionOf(geoPath(projection), feature, {
       code: place.number,
       iso,
       name: known.name.en,
@@ -65,6 +68,15 @@ export async function buildUmIslands(countryNames) {
       path: "",
       neighbors: [],
     });
+    projectedInsets.push(
+      insetProjection(region, inset, {
+        kind: "azimuthal-equal-area",
+        centre: [lon, lat].map(fixed(9)),
+        scale: projection.scale(),
+        translate: projection.translate(),
+      }),
+    );
+    return region;
   });
   const parent = countryNames.get("UM");
   return {
@@ -82,6 +94,7 @@ export async function buildUmIslands(countryNames) {
       kind: "other",
       description:
         "a Lambert azimuthal equal-area of its own for each place, centred on it and fitted to its own box in a 3 by 3 grid, so no two places are at one scale",
+      insets: projectedInsets,
     },
     insets,
     source: `Natural Earth ${NATURAL_EARTH.version} admin-0 map units, 1:10m; each of the nine places of ISO 3166-2:UM drawn in a box of its own`,
