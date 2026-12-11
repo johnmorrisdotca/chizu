@@ -227,7 +227,7 @@ export function buildDivisions(config, rawFeatures, countryNames) {
         .toString()
         .replace(/^\(\) => /, "")
         .replace(/\s+/g, " ")}, fitted to ${config.width}x${config.height}`,
-      canvas: fittedProjection(config.projectionKind, projection),
+      canvas: fittedProjection(config.projectionKind ?? "transverse-mercator", projection),
     },
     insets: [],
     source: `${config.code === "GB-2025" ? GB_SOURCE : `Natural Earth ${NATURAL_EARTH.version} admin-1 states and provinces, 1:10m`}, ${config.units ? `${config.units.note}, ` : ""}fitted to ${config.width}x${config.height}`,

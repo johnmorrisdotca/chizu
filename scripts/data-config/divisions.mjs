@@ -25,7 +25,6 @@ export const DIVISION_CONFIGS = [
     height: 1100,
     filter: (f) => f.properties.iso_a2 === "GB",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^GB-/, "") || f.properties.postal || f.properties.adm1_code,
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([2, -54]),
     regionFn: (f) => f.properties.geonunit || f.properties.region || "United Kingdom",
     divisionType: "district",
@@ -70,7 +69,6 @@ export const DIVISION_CONFIGS = [
     height: 1150,
     filter: (f) => f.properties.iso_a2 === "IT",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^IT-/, "") || f.properties.code_hasc?.replace(/^IT\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-12.5, -42]),
     regionFn: (f) => f.properties.region || "Italy",
     divisionType: "province",
@@ -126,7 +124,6 @@ export const DIVISION_CONFIGS = [
     height: 1200,
     filter: (f) => f.properties.iso_a2 === "KR",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^KR-/, "") || f.properties.code_hasc?.replace(/^KR\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-127.5, -36]),
     regionFn: (f) => f.properties.region || "South Korea",
     divisionType: "province",
@@ -168,7 +165,6 @@ export const DIVISION_CONFIGS = [
     height: 1300,
     filter: (f) => f.properties.iso_a2 === "VN",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^VN-/, "") || f.properties.code_hasc?.replace(/^VN\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-106.5, -16]),
     regionFn: vietnamRegion,
     divisionType: "province",
@@ -183,7 +179,6 @@ export const DIVISION_CONFIGS = [
     height: 1300,
     filter: (f) => f.properties.iso_a2 === "VN",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^VN-/, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-106.5, -16]),
     regionFn: vietnamRegion,
     divisionType: "province",
@@ -198,7 +193,6 @@ export const DIVISION_CONFIGS = [
     height: 1400,
     filter: (f) => f.properties.iso_a2 === "TW",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^TW-/, "") || f.properties.code_hasc?.replace(/^TW\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-121, -23.7]),
     regionFn: (f) => f.properties.region || "Taiwan",
     divisionType: "county",
@@ -212,7 +206,6 @@ export const DIVISION_CONFIGS = [
     height: 1400,
     filter: (f) => f.properties.iso_a2 === "PH" && f.properties.type_en === "Province",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^PH-/, "") || f.properties.code_hasc?.replace(/^PH\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-122, -13]),
     regionFn: (f) => f.properties.region || "Philippines",
     divisionType: "province",
@@ -226,7 +219,6 @@ export const DIVISION_CONFIGS = [
     height: 1400,
     filter: (f) => f.properties.iso_a2 === "TH",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^TH-/, "") || f.properties.code_hasc?.replace(/^TH\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-101, -15]),
     regionFn: (f) => f.properties.region || "Thailand",
     divisionType: "province",
@@ -260,7 +252,6 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^NL-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^NL\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-5.3, -52.2]),
     regionFn: (f) => f.properties.region || "Netherlands",
     divisionType: "province",
@@ -293,7 +284,6 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^NZ-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^NZ\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-173, -41]),
     regionFn: (f) => f.properties.region || "New Zealand",
     divisionType: "region",
@@ -311,7 +301,6 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^CO-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^CO\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([73, -4]),
     regionFn: (f) => f.properties.region || "Colombia",
     divisionType: "department",
@@ -328,7 +317,6 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^AR-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^AR\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([65, -38]),
     regionFn: (f) => f.properties.region || "Argentina",
     divisionType: "province",
@@ -345,7 +333,6 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^IE-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^IE\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([8, -53.5]),
     regionFn: (f) => f.properties.region || "Ireland",
     divisionType: "county",
@@ -396,7 +383,6 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^BE-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^BE\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-4.5, -50.5]),
     regionFn: (f) => f.properties.region || "Belgium",
     divisionType: "province",
@@ -430,7 +416,6 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^SE-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^SE\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-15, -62]),
     regionFn: (f) => f.properties.region || "Sweden",
     divisionType: "county",
@@ -447,7 +432,6 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^NO-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^NO\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-15, -65]),
     regionFn: (f) => f.properties.region || "Norway",
     divisionType: "county",
@@ -464,7 +448,6 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^CL-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^CL\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([71, -38]),
     regionFn: (f) => f.properties.region || "Chile",
     divisionType: "region",
@@ -481,7 +464,6 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^PE-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^PE\./, ""),
-    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([75, -9]),
     regionFn: (f) => f.properties.region || "Peru",
     divisionType: "department",

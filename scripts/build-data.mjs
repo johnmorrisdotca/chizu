@@ -309,22 +309,12 @@ export async function main() {
   const us = buildUnitedStates(divisionsSource.features, countryNames);
   builtDivisions.push(us);
   builtDivisions.push(buildJapan(divisionsSource.features, countryNames));
-  for (const map of builtDivisions) {
-    const file = map.id.replace("divisions-", "");
-    writeMap(
-      join(out, "divisions", `${file}.data.ts`),
-      `${map.name}: ${map.regions.length} ${map.regionNamePlural.toLowerCase()}, ${map.source}.`,
-      map,
-    );
-    allMaps.push(map);
-    loaders.divisions.push(file);
-  }
   // These two maps sit beside the 33 countries' maps. They have no separate feature or longitude-and-latitude files.
   const usCa = buildUnitedStatesCanada(
     us,
     builtDivisions.find((map) => map.id === "divisions-ca"),
   );
-  for (const map of [await buildUmIslands(countryNames), usCa]) {
+  for (const map of [...builtDivisions, await buildUmIslands(countryNames), usCa]) {
     const file = map.id.slice("divisions-".length);
     writeMap(
       join(out, "divisions", `${file}.data.ts`),
@@ -333,6 +323,7 @@ export async function main() {
     );
     loaders.divisions.push(file);
   }
+  allMaps.push(...builtDivisions);
   loaders.divisions.sort();
 
   const sources = await featureSources({ divisions: [...divisionCodes] });

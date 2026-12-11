@@ -420,4 +420,14 @@ describe("handing over from a country's map to the city and back", () => {
     expect(inner.width).toBeLessThan(back.width / 4);
     expect(mapBoxFromLocal(gb, gb)).toBeNull();
   });
+
+  it("keeps the local hand-over on single-projection canvases", async () => {
+    const { default: us } = await import("./data/divisions/us.data.ts");
+    const centre = [-157.86, 21.3] as const;
+    const [x, y] = projectPoint(us, ...centre)!;
+    const window = { x: x - 5, y: y - 5, width: 10, height: 10 };
+    expect(mapBoxMetres(us, window)).toBeNull();
+    expect(localCanvasFromBox(us, window)).toBeNull();
+    expect(mapBoxFromLocal(us, localMap({ centre, widthMetres: 1000 }))).toBeNull();
+  });
 });

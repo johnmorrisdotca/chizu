@@ -149,6 +149,8 @@ export function localConvergence(centre: readonly [number, number], lon: number,
  * ```
  */
 export function mapBoxMetres(map: Pick<ChizuMap, "projection">, box: MapBox): { width: number; height: number } | null {
+  // A subdivision map can move or rescale part of a window into an inset.
+  if (map.projection.kind === "other") return null;
   const cx = box.x + box.width / 2;
   const cy = box.y + box.height / 2;
   const d = Math.max(box.width, box.height) / 200;
@@ -218,7 +220,7 @@ export function mapBoxFromLocal(
   box?: MapBox,
 ): MapBox | null {
   const p = local.projection;
-  if (p.kind !== "local") return null;
+  if (p.kind !== "local" || map.projection.kind === "other") return null;
   const window = box ?? { x: 0, y: 0, width: local.width, height: local.height };
   const corners: Array<[number, number]> = [
     [window.x, window.y],

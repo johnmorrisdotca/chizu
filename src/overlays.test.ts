@@ -147,6 +147,12 @@ describe("overlays", () => {
     expect(svg.indexOf("cz-overlays")).toBeGreaterThan(svg.lastIndexOf("cz-land-copy"));
   });
 
+  it("keeps the overlay layer empty on a subdivision canvas with insets", async () => {
+    const { default: us } = await import("./data/divisions/us.data.ts");
+    const svg = overlaysSvg(us, [{ kind: "mark", at: [21.3, -157.86] }], wholeMapBox(us));
+    expect(svg).toBe('<g class="cz-overlays"></g>');
+  });
+
   it("read well on a 240 by 120 inset: no country names unless asked, and a label sized to the window", () => {
     const svg = drawChizu(world, { overlays: [{ kind: "mark", at: [0, 0], label: "ISS" }] });
     expect(svg).not.toContain('class="cz-label"');
