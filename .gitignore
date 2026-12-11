@@ -4,7 +4,10 @@ site/
 test-results/
 playwright-report/
 *.tgz
+.env*
+!.env.example
 .cache/
+coverage/
 .readme-examples/
 .docs-examples/
 .usage/

@@ -3055,12 +3055,13 @@
     "format": "biome check --write .",
     "typecheck": "tsc -p tsconfig.check.json",
     "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
     "test:package": "pnpm build && node scripts/check-package.mjs",
     "family:readme": "kazoku-family-readme",
     "check:size": "node scripts/check-size.mjs",
     "check:lines": "node scripts/check-max-lines.mjs",
-    "check": "pnpm lint && pnpm typecheck && pnpm test && pnpm check:lines && pnpm check:size",
-    "prepublishOnly": "pnpm check && pnpm build",
+    "check": "pnpm lint && pnpm typecheck && pnpm build && pnpm test:coverage && node scripts/check-package.mjs && pnpm check:lines && pnpm check:size",
+    "prepublishOnly": "pnpm check",
     "site": "pnpm build && node scripts/site.mjs && kazoku-family-css site && kazoku-parts site",
     "test:demo": "pnpm site && kazoku-docs-site build && playwright test",
     "screenshots:readme": "pnpm site && node scripts/readme-pictures.mjs",
@@ -3098,6 +3099,7 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-vue": "^6.0.10",
+    "@vitest/coverage-v8": "5.0.3",
     "d3-geo": "^3.1.1",
     "esbuild": "^0.28.0",
     "marked": "^18.0.0",
@@ -3108,10 +3110,10 @@
     "svelte": "^5.57.3",
     "typescript": "^5.9.0",
     "vite": "^8.3.5",
-    "vitest": "^5.0.0",
+    "vitest": "5.0.3",
     "vue": "^3.5.44",
     "webpack": "^5.112.2",
     "webpack-cli": "^7.3.1"
   },
-  "packageManager": "pnpm@10.11.0"
+  "packageManager": "pnpm@10.34.10"
 }
