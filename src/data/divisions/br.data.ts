@@ -30,6 +30,13 @@ const map: ChizuMap = {
   projection: {
     kind: "other",
     description: "d3-geo geoConicEqualArea().parallels([-5, -25]).rotate([52, 0]), fitted to 1000x1000",
+    canvas: {
+      formula: "conic-equal-area",
+      meridian: -52,
+      scale: 1279.935182,
+      translate: [483.641768, 178.38934],
+      parallels: [-5, -25],
+    },
   },
   insets: [],
   source: "Natural Earth 5.1.2 admin-1 states and provinces, 1:10m, fitted to 1000x1000",

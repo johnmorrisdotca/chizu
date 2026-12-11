@@ -298,6 +298,7 @@ description: 既存の公開パスから作る、地図と地物の固定 import
 | `@johnmorrisdotca/chizu/divisions/tw` | [台湾の行政区画](entry:divisions-tw) |
 | `@johnmorrisdotca/chizu/divisions/um-islands` | [合衆国領有小離島（各島を別枠で表示）](entry:divisions-um-islands) |
 | `@johnmorrisdotca/chizu/divisions/us` | [アメリカの行政区画](entry:divisions-us) |
+| `@johnmorrisdotca/chizu/divisions/us-ca` | [アメリカ合衆国とカナダの行政区画](entry:divisions-us-ca) |
 | `@johnmorrisdotca/chizu/divisions/vn` | [ベトナムの行政区画](entry:divisions-vn) |
 | `@johnmorrisdotca/chizu/divisions/vn-2025` | [ベトナムの行政区画（2025年、34の省・市）](entry:divisions-vn-2025) |
 | `@johnmorrisdotca/chizu/features/country-ad` | [地物：country-ad](entry:features-country-ad) |

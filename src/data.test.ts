@@ -256,9 +256,9 @@ describe("each country alone", () => {
 });
 
 describe("the regions of a country", () => {
-  it("has 33 countries, Vietnam's of 2025, gb-2025 and the islands of UM, each a real map", async () => {
+  it("has 33 countries, two dated maps, the islands of UM, and the US and Canada together", async () => {
     const maps = await divisions();
-    expect(maps).toHaveLength(36);
+    expect(maps).toHaveLength(37);
     for (const map of maps) {
       checkMap(map);
       expect(map.kind).toBe("divisions");

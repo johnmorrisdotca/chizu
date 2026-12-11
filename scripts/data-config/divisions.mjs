@@ -11,6 +11,7 @@ export const DIVISION_CONFIGS = [
     height: 720,
     filter: (f) => f.properties.iso_a2 === "CA" || f.properties.admin === "Canada",
     codeFn: (f) => f.properties.postal || f.properties.iso_3166_2?.replace(/^CA-/, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([49, 77]).rotate([96, 0]),
     regionFn: (f) => f.properties.region || "Canada",
     divisionType: "province",
@@ -24,6 +25,7 @@ export const DIVISION_CONFIGS = [
     height: 1100,
     filter: (f) => f.properties.iso_a2 === "GB",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^GB-/, "") || f.properties.postal || f.properties.adm1_code,
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([2, -54]),
     regionFn: (f) => f.properties.geonunit || f.properties.region || "United Kingdom",
     divisionType: "district",
@@ -40,6 +42,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^FR-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^FR\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([44, 49]).rotate([-3, 0]),
     regionFn: (f) => f.properties.region || "Metropolitan France",
     divisionType: "department",
@@ -53,6 +56,7 @@ export const DIVISION_CONFIGS = [
     height: 1100,
     filter: (f) => f.properties.iso_a2 === "DE",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^DE-/, "") || f.properties.postal,
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([48, 54]).rotate([-10.5, 0]),
     regionFn: (f) => f.properties.region || "Germany",
     divisionType: "state",
@@ -66,6 +70,7 @@ export const DIVISION_CONFIGS = [
     height: 1150,
     filter: (f) => f.properties.iso_a2 === "IT",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^IT-/, "") || f.properties.code_hasc?.replace(/^IT\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-12.5, -42]),
     regionFn: (f) => f.properties.region || "Italy",
     divisionType: "province",
@@ -79,6 +84,7 @@ export const DIVISION_CONFIGS = [
     height: 850,
     filter: (f) => f.properties.iso_a2 === "ES",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^ES-/, "") || f.properties.code_hasc?.replace(/^ES\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([36, 43]).rotate([3.5, 0]),
     regionFn: (f) => f.properties.region || "Spain",
     divisionType: "province",
@@ -92,6 +98,7 @@ export const DIVISION_CONFIGS = [
     height: 650,
     filter: (f) => f.properties.iso_a2 === "MX" && Boolean(f.properties.name),
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^MX-/, "") || f.properties.postal,
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([17.5, 29.5]).rotate([102, 0]),
     regionFn: (f) => f.properties.region || "Mexico",
     divisionType: "state",
@@ -105,6 +112,7 @@ export const DIVISION_CONFIGS = [
     height: 750,
     filter: (f) => f.properties.iso_a2 === "CN" && f.properties.name !== "Paracel Islands",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^CN-/, "") || f.properties.postal,
+    projectionKind: "conic-equal-area",
     projection: () => geoAlbers().parallels([25, 47]).rotate([-105, 0]),
     regionFn: (f) => f.properties.region || "China",
     divisionType: "province",
@@ -118,6 +126,7 @@ export const DIVISION_CONFIGS = [
     height: 1200,
     filter: (f) => f.properties.iso_a2 === "KR",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^KR-/, "") || f.properties.code_hasc?.replace(/^KR\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-127.5, -36]),
     regionFn: (f) => f.properties.region || "South Korea",
     divisionType: "province",
@@ -131,6 +140,7 @@ export const DIVISION_CONFIGS = [
     height: 800,
     filter: (f) => f.properties.iso_a2 === "AU" && ["State", "Territory"].includes(f.properties.type_en),
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^AU-/, "") || f.properties.postal,
+    projectionKind: "conic-equal-area",
     projection: () => geoConicEqualArea().parallels([-18, -36]).rotate([-134, 0]),
     regionFn: (f) => f.properties.region || "Australia",
     divisionType: "state",
@@ -144,6 +154,7 @@ export const DIVISION_CONFIGS = [
     height: 1000,
     filter: (f) => f.properties.iso_a2 === "BR",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^BR-/, "") || f.properties.postal,
+    projectionKind: "conic-equal-area",
     projection: () => geoConicEqualArea().parallels([-5, -25]).rotate([52, 0]),
     regionFn: (f) => f.properties.region || "Brazil",
     divisionType: "state",
@@ -157,6 +168,7 @@ export const DIVISION_CONFIGS = [
     height: 1300,
     filter: (f) => f.properties.iso_a2 === "VN",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^VN-/, "") || f.properties.code_hasc?.replace(/^VN\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-106.5, -16]),
     regionFn: vietnamRegion,
     divisionType: "province",
@@ -171,6 +183,7 @@ export const DIVISION_CONFIGS = [
     height: 1300,
     filter: (f) => f.properties.iso_a2 === "VN",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^VN-/, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-106.5, -16]),
     regionFn: vietnamRegion,
     divisionType: "province",
@@ -185,6 +198,7 @@ export const DIVISION_CONFIGS = [
     height: 1400,
     filter: (f) => f.properties.iso_a2 === "TW",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^TW-/, "") || f.properties.code_hasc?.replace(/^TW\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-121, -23.7]),
     regionFn: (f) => f.properties.region || "Taiwan",
     divisionType: "county",
@@ -198,6 +212,7 @@ export const DIVISION_CONFIGS = [
     height: 1400,
     filter: (f) => f.properties.iso_a2 === "PH" && f.properties.type_en === "Province",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^PH-/, "") || f.properties.code_hasc?.replace(/^PH\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-122, -13]),
     regionFn: (f) => f.properties.region || "Philippines",
     divisionType: "province",
@@ -211,6 +226,7 @@ export const DIVISION_CONFIGS = [
     height: 1400,
     filter: (f) => f.properties.iso_a2 === "TH",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^TH-/, "") || f.properties.code_hasc?.replace(/^TH\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-101, -15]),
     regionFn: (f) => f.properties.region || "Thailand",
     divisionType: "province",
@@ -227,6 +243,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^MY-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^MY\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([2.5, 6]).rotate([-109, 0]),
     regionFn: (f) => f.properties.region || "Malaysia",
     divisionType: "state",
@@ -243,6 +260,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^NL-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^NL\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-5.3, -52.2]),
     regionFn: (f) => f.properties.region || "Netherlands",
     divisionType: "province",
@@ -256,6 +274,7 @@ export const DIVISION_CONFIGS = [
     height: 600,
     filter: (f) => f.properties.iso_a2 === "RU",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^RU-/, "") || f.properties.code_hasc?.replace(/^RU\./, ""),
+    projectionKind: "conic-equidistant",
     projection: () => geoConicEquidistant().parallels([50, 70]).rotate([-100, 0]),
     regionFn: (f) => f.properties.region || "Russia",
     divisionType: "federal subject",
@@ -274,6 +293,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^NZ-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^NZ\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-173, -41]),
     regionFn: (f) => f.properties.region || "New Zealand",
     divisionType: "region",
@@ -291,6 +311,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^CO-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^CO\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([73, -4]),
     regionFn: (f) => f.properties.region || "Colombia",
     divisionType: "department",
@@ -307,6 +328,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^AR-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^AR\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([65, -38]),
     regionFn: (f) => f.properties.region || "Argentina",
     divisionType: "province",
@@ -323,6 +345,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^IE-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^IE\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([8, -53.5]),
     regionFn: (f) => f.properties.region || "Ireland",
     divisionType: "county",
@@ -339,6 +362,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^CH-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^CH\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([46, 47.5]).rotate([-8.2, 0]),
     regionFn: (f) => f.properties.region || "Switzerland",
     divisionType: "canton",
@@ -355,6 +379,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^AT-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^AT\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([47, 49]).rotate([-13.5, 0]),
     regionFn: (f) => f.properties.region || "Austria",
     divisionType: "state",
@@ -371,6 +396,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^BE-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^BE\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-4.5, -50.5]),
     regionFn: (f) => f.properties.region || "Belgium",
     divisionType: "province",
@@ -387,6 +413,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^PL-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^PL\./, ""),
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([50, 54]).rotate([-19, 0]),
     regionFn: (f) => f.properties.region || "Poland",
     divisionType: "voivodeship",
@@ -403,6 +430,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^SE-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^SE\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-15, -62]),
     regionFn: (f) => f.properties.region || "Sweden",
     divisionType: "county",
@@ -419,6 +447,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^NO-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^NO\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([-15, -65]),
     regionFn: (f) => f.properties.region || "Norway",
     divisionType: "county",
@@ -435,6 +464,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^CL-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^CL\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([71, -38]),
     regionFn: (f) => f.properties.region || "Chile",
     divisionType: "region",
@@ -451,6 +481,7 @@ export const DIVISION_CONFIGS = [
       f.properties.iso_3166_2?.replace(/^PE-/, "") ||
       f.properties.postal ||
       f.properties.code_hasc?.replace(/^PE\./, ""),
+    projectionKind: "transverse-mercator",
     projection: () => geoTransverseMercator().rotate([75, -9]),
     regionFn: (f) => f.properties.region || "Peru",
     divisionType: "department",
@@ -464,6 +495,7 @@ export const DIVISION_CONFIGS = [
     height: 1100,
     filter: (f) => f.properties.iso_a2 === "IN",
     codeFn: (f) => f.properties.iso_3166_2?.replace(/^IN-/, "") || f.properties.postal,
+    projectionKind: "conic-conformal",
     projection: () => geoConicConformal().parallels([12, 28]).rotate([-80, 0]),
     // Natural Earth gives Ladakh and the Andaman and Nicobar Islands no region: Ladakh joins the North, the islands the South.
     regionFn: (f) => f.properties.region || (f.properties.postal === "LA" ? "North" : "South"),

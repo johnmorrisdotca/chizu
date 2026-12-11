@@ -4,6 +4,7 @@ import { geoMercator, geoPath } from "d3-geo";
 import { isoCodes, polygonsOf } from "../build-data.mjs";
 import { AMAMI, JAPAN_GROUPING, JAPAN_OUTLYING, NATURAL_EARTH } from "../data-config.mjs";
 import { keepScale, keepTranslate, neighboursBySharedPoints, regionOf, round } from "./geometry.mjs";
+import { fittedProjection, insetProjection } from "./projection.mjs";
 import { geoSources, projections } from "./world.mjs";
 
 /** Okinawa's pieces that are the Amami Islands, which Natural Earth draws inside Okinawa, moved to Kagoshima (see AMAMI in data-config.mjs). */
@@ -125,6 +126,12 @@ export function buildJapan(rawFeatures, countryNames) {
   regions.sort((a, b) => Number(a.code) - Number(b.code));
   projections.set("divisions-jp", projection);
   const [tx, ty] = projection.translate();
+  const canvas = fittedProjection("mercator", projection);
+  const insets = JAPAN_INSETS(lineAt, (lon0, lat0, lon1, lat1) => {
+    const [x0, y1] = projection([lon0, lat0]).map(round);
+    const [x1, y0] = projection([lon1, lat1]).map(round);
+    return { x: x0, y: y0, width: round(x1 - x0), height: round(y1 - y0) };
+  });
   return {
     id: "divisions-jp",
     kind: "divisions",
@@ -139,12 +146,16 @@ export function buildJapan(rawFeatures, countryNames) {
     projection: {
       kind: "other",
       description: `d3-geo geoMercator, fitted to the mainland ${width} across (scale ${keepScale(projection.scale())}, translate ${keepTranslate(tx)},${keepTranslate(ty)})`,
+      canvas,
+      insets: insets.map((inset) =>
+        insetProjection(
+          regions.find((region) => region.code === inset.code),
+          inset,
+          canvas,
+        ),
+      ),
     },
-    insets: JAPAN_INSETS(lineAt, (lon0, lat0, lon1, lat1) => {
-      const [x0, y1] = projection([lon0, lat0]).map(round);
-      const [x1, y0] = projection([lon1, lat1]).map(round);
-      return { x: x0, y: y0, width: round(x1 - x0), height: round(y1 - y0) };
-    }),
+    insets,
     source: `Natural Earth ${NATURAL_EARTH.version} admin-1 states and provinces, 1:10m, the Amami Islands given back to Kagoshima; Okinawa, Kagoshima's islands south of Yakushima and Tokyo's south of Torishima drawn in boxes, each holding its own part of the sea`,
     regions,
   };

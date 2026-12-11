@@ -1,3 +1,5 @@
+import type { FittedProjection } from "./project-fitted.ts";
+
 /**
  * THE SHAPES chizu's maps and engine share. Plain data: a map is a canvas (a width and a height in its own units,
  * 1000 across or tall at most for a country) and the regions drawn on it, each region an SVG path in the canvas's
@@ -152,12 +154,20 @@ export interface ChizuInset {
   magnify?: boolean;
 }
 
+type AzimuthalProjection = {
+  kind: "azimuthal-equal-area";
+  centre: [number, number];
+  scale: number;
+  translate: [number, number];
+};
+
 /**
  * How a map's canvas was made from the earth, enough to put a longitude and latitude on it (`projectPoint`):
  * Miller's cylindrical projection round a centre longitude (the world), a Lambert azimuthal equal-area
  * projection round a centre (one country on its own), or, for a city or a single venue (`localMap`), a transverse
  * Mercator on the WGS 84 ellipsoid round a centre (`radius` is its rectifying radius, in metres), a unit of the canvas being
- * `metresPerUnit` metres.
+ * `metresPerUnit` metres. Subdivision maps (`other`) include the fitted settings for the main canvas, when there is
+ * one, and the separate settings and canvas area for each inset.
  *
  * @example
  * ```ts
@@ -171,9 +181,16 @@ export interface ChizuInset {
  */
 export type ChizuProjection =
   | { kind: "miller"; centre: number; scale: number; translate: [number, number] }
-  | { kind: "azimuthal-equal-area"; centre: [number, number]; scale: number; translate: [number, number] }
+  | AzimuthalProjection
   | { kind: "local"; centre: [number, number]; radius: number; metresPerUnit: number; translate: [number, number] }
-  | { kind: "other"; description: string };
+  | {
+      kind: "other";
+      description: string;
+      /** The fitted projection of the main canvas, if the map has one. */
+      canvas?: FittedProjection;
+      /** Each inset's frame, drawn bounds and projection, including its scale and placement. */
+      insets?: { box: MapBox; bounds: Bounds; projection: FittedProjection | AzimuthalProjection }[];
+    };
 
 /**
  * A map: a canvas and its regions. What every file of data holds, and what every function of the engine takes.

@@ -37,6 +37,19 @@ Where those boundaries come from is on `CHIZU_SOURCE` (`@johnmorrisdotca/chizu/n
 
 Use a fixed resource import when the page always draws it. Use `loadCountry`, `loadDivisions` and `loadFeatures` when the visitor chooses. The explicit named resource exports document the same paths supported by the wildcard exports; their data and order are unchanged.
 
+## The United States and Canada on one map
+
+Use `loadDivisions("us-ca")` or import `@johnmorrisdotca/chizu/divisions/us-ca`. Alaska adjoins Canada, and Hawaii has its own inset. The two countries keep their subdivision codes and names. `projectPoint(map, lon, lat)` places a pin in either country, and `unprojectPoint(map, x, y)` reads its coordinates back. The same functions work on `us` and `ca` individually, including the Alaska and Hawaii insets on `us`.
+
+```ts
+import map from "@johnmorrisdotca/chizu/divisions/us-ca";
+import { projectPoint } from "@johnmorrisdotca/chizu";
+
+const ottawa = projectPoint(map, -75.6972, 45.4215);
+console.log(map.id, map.regions.length, ottawa !== null);
+// divisions-us-ca 64 true
+```
+
 ## Vietnam: the 63 provinces and the 34 of 2025
 
 Vietnam has two maps of its regions. `/divisions/vn` is Natural Earth's 63 provinces and cities, as they were until 30 June 2025. `/divisions/vn-2025` is the 34 provinces and cities of Resolution 202/2025/QH15, which is current law: their governments began work on 1 July 2025. It is drawn from the same outlines, joined along the old borders, so the two maps share a canvas and a projection.

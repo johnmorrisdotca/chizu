@@ -124,6 +124,8 @@ const CITY_HALO = 0.22;
  * @returns Kilometres across, or null.
  */
 export function windowKilometres(map: Pick<ChizuMap, "projection">, box: MapBox): number | null {
+  // The city and port layers use one scale for a window. A subdivision canvas may combine several scales.
+  if (map.projection.kind === "other") return null;
   const middle = unprojectPoint(map, box.x + box.width / 2, box.y + box.height / 2);
   if (!middle) return null;
   const [lon, lat] = middle;

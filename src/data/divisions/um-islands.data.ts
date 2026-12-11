@@ -31,6 +31,98 @@ const map: ChizuMap = {
     kind: "other",
     description:
       "a Lambert azimuthal equal-area of its own for each place, centred on it and fitted to its own box in a 3 by 3 grid, so no two places are at one scale",
+    insets: [
+      {
+        box: { x: 25, y: 20, width: 300, height: 200 },
+        bounds: [98.85, 30, 251.15, 210],
+        projection: {
+          kind: "azimuthal-equal-area",
+          centre: [-169.534997366, 16.737093264],
+          scale: 248003.163088,
+          translate: [159.004366, 140.407277],
+        },
+      },
+      {
+        box: { x: 350, y: 20, width: 300, height: 200 },
+        bounds: [360, 79.02, 640, 160.99],
+        projection: {
+          kind: "azimuthal-equal-area",
+          centre: [-177.367664739, 28.207232678],
+          scale: 265981.877734,
+          translate: [449.732093, 116.5494],
+        },
+      },
+      {
+        box: { x: 675, y: 20, width: 300, height: 200 },
+        bounds: [716.82, 30, 933.19, 210],
+        projection: {
+          kind: "azimuthal-equal-area",
+          centre: [-75.014657891, 18.407049789],
+          scale: 463358.222374,
+          translate: [840.920147, 112.600679],
+        },
+      },
+      {
+        box: { x: 25, y: 240, width: 300, height: 200 },
+        bounds: [82.14, 250, 267.86, 430],
+        projection: {
+          kind: "azimuthal-equal-area",
+          centre: [166.641539095, 19.287155747],
+          scale: 342040.476444,
+          translate: [206.919745, 360.896005],
+        },
+      },
+      {
+        box: { x: 350, y: 240, width: 300, height: 200 },
+        bounds: [432.55, 250, 567.45, 430],
+        projection: {
+          kind: "azimuthal-equal-area",
+          centre: [-176.474651675, 0.201864404],
+          scale: 289990.958967,
+          translate: [489.125038, 371.641202],
+        },
+      },
+      {
+        box: { x: 675, y: 240, width: 300, height: 200 },
+        bounds: [801.41, 250, 848.59, 430],
+        projection: {
+          kind: "azimuthal-equal-area",
+          centre: [-176.637833121, 0.799954054],
+          scale: 615201.647559,
+          translate: [829.958846, 325.139013],
+        },
+      },
+      {
+        box: { x: 25, y: 460, width: 300, height: 200 },
+        bounds: [58.46, 470, 291.55, 650],
+        projection: {
+          kind: "azimuthal-equal-area",
+          centre: [-160.019757295, -0.379631291],
+          scale: 633647.314636,
+          translate: [171.485485, 548.966057],
+        },
+      },
+      {
+        box: { x: 350, y: 460, width: 300, height: 200 },
+        bounds: [410.57, 470, 589.43, 650],
+        projection: {
+          kind: "azimuthal-equal-area",
+          centre: [-162.392730497, 6.437689505],
+          scale: 692489.108919,
+          translate: [500.000042, 560.000588],
+        },
+      },
+      {
+        box: { x: 675, y: 460, width: 300, height: 200 },
+        bounds: [685, 496.16, 965, 623.84],
+        projection: {
+          kind: "azimuthal-equal-area",
+          centre: [-162.076545622, 5.88075678],
+          scale: 350453.016458,
+          translate: [849.770788, 554.19849],
+        },
+      },
+    ],
   },
   insets: [
     { code: "67", box: { x: 25, y: 20, width: 300, height: 200 } },

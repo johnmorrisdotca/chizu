@@ -76,10 +76,14 @@ const options = [
       default: "world",
       control: "select",
       choiceLabels: {
-        en: { "divisions-um-islands": "United States Minor Outlying Islands (each island in an inset)" },
+        en: {
+          "divisions-um-islands": "United States Minor Outlying Islands (each island in an inset)",
+          "divisions-us-ca": "United States and Canada",
+        },
         ja: Object.fromEntries(
           choices.region.map((value) => {
             if (value === "world") return [value, "世界"];
+            if (value === "divisions-us-ca") return [value, "アメリカ合衆国とカナダ"];
             const [, code, variant] = value.toUpperCase().split("-");
             const country = CHIZU_COUNTRIES.find((one) => one.code === code);
             if (variant === "ISLANDS") return [value, `${country?.nameJa ?? code}（各島を別枠で表示）`];

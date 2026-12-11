@@ -1202,6 +1202,10 @@
       "en": "United States regions",
       "ja": "アメリカの行政区画"
     },
+    "./divisions/us-ca": {
+      "en": "United States and Canada regions",
+      "ja": "アメリカ合衆国とカナダの行政区画"
+    },
     "./divisions/vn": {
       "en": "Vietnam regions",
       "ja": "ベトナムの行政区画"

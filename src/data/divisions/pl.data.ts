@@ -30,6 +30,13 @@ const map: ChizuMap = {
   projection: {
     kind: "other",
     description: "d3-geo geoConicConformal().parallels([50, 54]).rotate([-19, 0]), fitted to 1000x900",
+    canvas: {
+      formula: "conic-conformal",
+      meridian: 19,
+      scale: 8922.994103,
+      translate: [476.505781, 9616.984603],
+      parallels: [50, 54],
+    },
   },
   insets: [],
   source: "Natural Earth 5.1.2 admin-1 states and provinces, 1:10m, fitted to 1000x900",

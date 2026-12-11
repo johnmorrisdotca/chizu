@@ -57,7 +57,7 @@ describe("the ground a window shows", () => {
     expect(windowKilometres(world, near)).toBeLessThan(4_000);
   });
 
-  it("is unknown on a country's regions, whose canvas cannot be read back", () => {
+  it("does not estimate one ground scale for a subdivision map", () => {
     expect(windowKilometres(japanRegions, wholeMapBox(japanRegions))).toBeNull();
   });
 

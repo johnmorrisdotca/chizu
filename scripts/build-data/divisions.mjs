@@ -24,6 +24,7 @@ import {
   regionOf,
   SMALL_KM2,
 } from "./geometry.mjs";
+import { fittedProjection, insetProjection } from "./projection.mjs";
 import { geoSources, identityOf, insetProjections, namesOf, projections } from "./world.mjs";
 
 // ---- Each country alone -----------------------------------------------------------------------------------------
@@ -226,11 +227,16 @@ export function buildDivisions(config, rawFeatures, countryNames) {
         .toString()
         .replace(/^\(\) => /, "")
         .replace(/\s+/g, " ")}, fitted to ${config.width}x${config.height}`,
+      canvas: fittedProjection(config.projectionKind, projection),
     },
     insets: [],
     source: `${config.code === "GB-2025" ? GB_SOURCE : `Natural Earth ${NATURAL_EARTH.version} admin-1 states and provinces, 1:10m`}, ${config.units ? `${config.units.note}, ` : ""}fitted to ${config.width}x${config.height}`,
     regions,
   };
+}
+
+function hawaiiProjection(scale) {
+  return geoConicEqualArea().parallels([8, 18]).rotate([157, 0]).center([0, 20]).scale(scale).translate([0, 0]);
 }
 
 /**
@@ -257,7 +263,7 @@ export function buildUnitedStates(rawFeatures, countryNames) {
   );
   const k = main.scale();
   const alaska = geoConicEqualArea().parallels([55, 65]).rotate([154, 0]).center([0, 62]).scale(k).translate([0, 0]);
-  const hawaii = geoConicEqualArea().parallels([8, 18]).rotate([157, 0]).center([0, 20]).scale(k).translate([0, 0]);
+  const hawaii = hawaiiProjection(k);
   const near = neighboursBySharedPoints(states, (feature) => feature.properties.__code);
   const isos = isoCodes(config.code, states);
   const regions = states.map((feature, index) => {
@@ -272,6 +278,10 @@ export function buildUnitedStates(rawFeatures, countryNames) {
   projections.set("divisions-us", main);
   insetProjections.set("divisions-us", { AK: alaska, HI: hawaii });
   const height = 740;
+  const insets = [
+    { code: "AK", box: { x: 20, y: 610, width: 360, height: 120 } },
+    { code: "HI", box: { x: 400, y: 640, width: 230, height: 90 } },
+  ];
   return {
     id: "divisions-us",
     kind: "divisions",
@@ -286,12 +296,75 @@ export function buildUnitedStates(rawFeatures, countryNames) {
     projection: {
       kind: "other",
       description: `d3-geo geoAlbers for the lower 48, a conic equal-area of its own for Alaska and for Hawaii, at one scale; fitted to ${width}x${mainHeight}`,
+      canvas: fittedProjection("conic-equal-area", main),
+      insets: insets.map((inset) =>
+        insetProjection(
+          regions.find((region) => region.code === inset.code),
+          inset,
+          fittedProjection("conic-equal-area", inset.code === "AK" ? alaska : hawaii),
+        ),
+      ),
     },
-    insets: [
-      { code: "AK", box: { x: 20, y: 610, width: 360, height: 120 } },
-      { code: "HI", box: { x: 400, y: 640, width: 230, height: 90 } },
-    ],
+    insets,
     source: `Natural Earth ${NATURAL_EARTH.version} admin-1 states and provinces, 1:10m; Alaska and Hawaii drawn in boxes under the lower 48`,
+    regions,
+  };
+}
+
+/** The US and Canada on one canvas, with Alaska adjoining Canada and Hawaii in a box in the Pacific. */
+export function buildUnitedStatesCanada(us, ca) {
+  const features = [...geoSources.get(us.id), ...geoSources.get(ca.id)];
+  const codeOf = (feature) => feature.properties.__code;
+  const names = new Map([...us.regions, ...ca.regions].map((region) => [region.code, region]));
+  if (names.size !== features.length) throw new Error("US and Canada region codes must be unique on the combined map");
+  const mainland = { type: "FeatureCollection", features: features.filter((feature) => codeOf(feature) !== "HI") };
+  const width = 1000;
+  const margin = 12;
+  // The central meridian balances Alaska and the Atlantic. The parallels straddle the contiguous US and Canada.
+  const main = geoAlbers()
+    .parallels([35, 62])
+    .rotate([110, 0])
+    .center([0, 52])
+    .fitWidth(width - 2 * margin, mainland);
+  const [x, y] = main.translate();
+  main.translate([x + margin, y + margin]);
+  const drawMain = geoPath(main);
+  const height = Math.ceil(drawMain.bounds(mainland)[1][1] + margin);
+  const hawaii = hawaiiProjection(main.scale());
+  const drawHawaii = geoPath(hawaii);
+  const inset = { code: "HI", box: { x: margin, y: height - margin - 90, width: 230, height: 90 } };
+  const near = neighboursBySharedPoints(features, codeOf);
+  const regions = features.map((feature, index) => {
+    const code = codeOf(feature);
+    return regionOf(code === "HI" ? drawHawaii : drawMain, feature, { ...names.get(code), neighbors: near[index] });
+  });
+  regions.sort((a, b) => a.code.localeCompare(b.code));
+  return {
+    id: "divisions-us-ca",
+    kind: "divisions",
+    name: "United States and Canada",
+    nameJa: "アメリカ合衆国とカナダ",
+    regionName: "State, province or territory",
+    regionNamePlural: "States, provinces and territories",
+    viewBox: `0 0 ${width} ${height}`,
+    width,
+    height,
+    wraps: false,
+    projection: {
+      kind: "other",
+      description:
+        "Albers equal-area conic for the United States and Canada, with a separate equal-area conic for Hawaii",
+      canvas: fittedProjection("conic-equal-area", main),
+      insets: [
+        insetProjection(
+          regions.find((region) => region.code === inset.code),
+          inset,
+          fittedProjection("conic-equal-area", hawaii),
+        ),
+      ],
+    },
+    insets: [inset],
+    source: `Natural Earth ${NATURAL_EARTH.version} admin-1 states and provinces, 1:10m; Hawaii drawn in a box`,
     regions,
   };
 }

@@ -2,16 +2,16 @@
   "measured": "esbuild 0.28.2, bundled, minified, ES2020, gzip level 9",
   "entries": {
     ".": {
-      "minified": 53416,
-      "gzip": 21336
+      "minified": 56296,
+      "gzip": 22286
     },
     "./draw": {
-      "minified": 59915,
-      "gzip": 20568
+      "minified": 62796,
+      "gzip": 21526
     },
     "./mount": {
-      "minified": 534275,
-      "gzip": 210014
+      "minified": 537187,
+      "gzip": 211165
     },
     "./names": {
       "minified": 56988,
@@ -34,8 +34,8 @@
       "gzip": 18891
     },
     "./load": {
-      "minified": 19681249,
-      "gzip": 7072307
+      "minified": 21472411,
+      "gzip": 7681396
     },
     "./world": {
       "minified": 179685,
@@ -46,8 +46,8 @@
       "gzip": 82819
     },
     "./small-states": {
-      "minified": 11774,
-      "gzip": 4186
+      "minified": 13690,
+      "gzip": 4940
     },
     "./views": {
       "minified": 459488,
@@ -66,12 +66,12 @@
       "gzip": 1076385
     },
     "./element": {
-      "minified": 19130553,
-      "gzip": 6895787
+      "minified": 20924642,
+      "gzip": 7505659
     },
     "./element/define": {
-      "minified": 19130568,
-      "gzip": 6896101
+      "minified": 20924657,
+      "gzip": 7505782
     },
     "./countries/ad": {
       "minified": 1370,
@@ -1086,148 +1086,152 @@
       "gzip": 1624
     },
     "./divisions/ar": {
-      "minified": 153108,
-      "gzip": 58030
+      "minified": 153225,
+      "gzip": 58130
     },
     "./divisions/at": {
-      "minified": 36468,
-      "gzip": 13858
+      "minified": 36589,
+      "gzip": 13949
     },
     "./divisions/au": {
-      "minified": 215689,
-      "gzip": 81056
+      "minified": 215811,
+      "gzip": 81158
     },
     "./divisions/be": {
-      "minified": 26801,
-      "gzip": 10213
+      "minified": 26920,
+      "gzip": 10305
     },
     "./divisions/br": {
-      "minified": 477525,
-      "gzip": 172155
+      "minified": 477644,
+      "gzip": 172263
     },
     "./divisions/ca": {
-      "minified": 1047448,
-      "gzip": 363042
+      "minified": 1047567,
+      "gzip": 363177
     },
     "./divisions/ch": {
-      "minified": 73338,
-      "gzip": 27124
+      "minified": 73461,
+      "gzip": 27225
     },
     "./divisions/cl": {
-      "minified": 274455,
-      "gzip": 94457
+      "minified": 274573,
+      "gzip": 94560
     },
     "./divisions/cn": {
-      "minified": 734575,
-      "gzip": 261744
+      "minified": 734693,
+      "gzip": 261850
     },
     "./divisions/co": {
-      "minified": 184034,
-      "gzip": 72374
+      "minified": 184149,
+      "gzip": 72473
     },
     "./divisions/de": {
-      "minified": 202632,
-      "gzip": 74191
+      "minified": 202752,
+      "gzip": 74294
     },
     "./divisions/es": {
-      "minified": 206527,
-      "gzip": 78140
+      "minified": 206646,
+      "gzip": 78231
     },
     "./divisions/fr": {
-      "minified": 324404,
-      "gzip": 123837
+      "minified": 324520,
+      "gzip": 123929
     },
     "./divisions/gb": {
-      "minified": 336578,
-      "gzip": 125479
+      "minified": 336693,
+      "gzip": 125571
     },
     "./divisions/gb-2025": {
-      "minified": 298771,
-      "gzip": 111411
+      "minified": 298886,
+      "gzip": 111507
     },
     "./divisions/ie": {
-      "minified": 117704,
-      "gzip": 46073
+      "minified": 117822,
+      "gzip": 46174
     },
     "./divisions/in": {
-      "minified": 460926,
-      "gzip": 173206
+      "minified": 461044,
+      "gzip": 173291
     },
     "./divisions/it": {
-      "minified": 288129,
-      "gzip": 110507
+      "minified": 288246,
+      "gzip": 110608
     },
     "./divisions/jp": {
-      "minified": 187248,
-      "gzip": 65467
+      "minified": 188600,
+      "gzip": 65911
     },
     "./divisions/kr": {
-      "minified": 65790,
-      "gzip": 26767
+      "minified": 65909,
+      "gzip": 26866
     },
     "./divisions/mx": {
-      "minified": 299546,
-      "gzip": 112418
+      "minified": 299670,
+      "gzip": 112509
     },
     "./divisions/my": {
-      "minified": 86019,
-      "gzip": 30529
+      "minified": 86137,
+      "gzip": 30622
     },
     "./divisions/nl": {
-      "minified": 34226,
-      "gzip": 12845
+      "minified": 34345,
+      "gzip": 12942
     },
     "./divisions/no": {
-      "minified": 257403,
-      "gzip": 80704
+      "minified": 257516,
+      "gzip": 80806
     },
     "./divisions/nz": {
-      "minified": 88725,
-      "gzip": 35294
+      "minified": 88843,
+      "gzip": 35392
     },
     "./divisions/pe": {
-      "minified": 133037,
-      "gzip": 50158
+      "minified": 133153,
+      "gzip": 50261
     },
     "./divisions/ph": {
-      "minified": 171705,
-      "gzip": 66548
+      "minified": 171820,
+      "gzip": 66640
     },
     "./divisions/pl": {
-      "minified": 51009,
-      "gzip": 19733
+      "minified": 51127,
+      "gzip": 19825
     },
     "./divisions/ru": {
-      "minified": 1845369,
-      "gzip": 623629
+      "minified": 1845489,
+      "gzip": 623727
     },
     "./divisions/se": {
-      "minified": 118888,
-      "gzip": 43540
+      "minified": 119003,
+      "gzip": 43645
     },
     "./divisions/th": {
-      "minified": 384159,
-      "gzip": 127259
+      "minified": 384275,
+      "gzip": 127357
     },
     "./divisions/tw": {
-      "minified": 29326,
-      "gzip": 10870
+      "minified": 29444,
+      "gzip": 10962
     },
     "./divisions/um-islands": {
-      "minified": 4608,
-      "gzip": 1855
+      "minified": 6428,
+      "gzip": 2337
     },
     "./divisions/us": {
-      "minified": 722665,
-      "gzip": 265817
+      "minified": 723197,
+      "gzip": 266048
+    },
+    "./divisions/us-ca": {
+      "minified": 1783469,
+      "gzip": 604516
     },
     "./divisions/vn": {
-      "minified": 146019,
-      "gzip": 52485
+      "minified": 146137,
+      "gzip": 52580
     },
     "./divisions/vn-2025": {
-      "minified": 120471,
-      "gzip": 45291
+      "minified": 120589,
+      "gzip": 45384
     },
     "./features/country-ad": {
       "minified": 731,
