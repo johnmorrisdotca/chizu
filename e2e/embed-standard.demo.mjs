@@ -61,7 +61,7 @@ test("locators frame named water and coordinate pins, and reject unsuitable plac
   await expect(locator.locator('.cz-feature[data-code="Q200239"]').first()).toHaveAttribute("data-tone", "selected");
   await page.goto("http://chizu.test/embed/locator/?place=35.69,139.69");
   await expect(page.locator(".locator-pin")).toBeVisible();
-  await page.goto("http://chizu.test/embed/locator/?region=divisions-jp&place=35.69,139.69");
+  await page.goto("http://chizu.test/embed/locator/?region=divisions-um-islands&place=35.69,139.69");
   await expect(page.getByRole("status")).toContainText("known projection");
 });
 
