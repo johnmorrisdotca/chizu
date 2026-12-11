@@ -50,6 +50,7 @@ const words = {
     makerMapSays: "場所を強調したり、自分の数値で色分けしたりします。",
     makerLocatorSays: "名前のある場所、または緯度・経度を表示します。",
     makerQuizSays: "同じシードで同じ地理の問題が出ます。",
+    codeTitle: "埋め込みコード",
     copyLink: "この設定へのリンクをコピー",
     badColors: "JP:#2f6b4f,GB:#8a3b3bのように、地域コードと色を指定してください。",
     badData: '{"JP":10,"CA":20} のように、地域コードと数値をJSONで指定してください。',

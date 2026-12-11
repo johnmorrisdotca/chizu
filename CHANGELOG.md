@@ -6,6 +6,10 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- Give the Japanese embed builder's code section a distinct landmark name for screen readers.
+
 ### Development
 
 - Adopt the published family Biome settings and pnpm install policy. Require Vitest coverage and the packed-package check in the local gate, and compare demo screenshots and check accessibility with Playwright in CI.
