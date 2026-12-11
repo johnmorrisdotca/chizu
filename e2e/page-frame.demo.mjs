@@ -5,7 +5,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { pageProblems } from "@johnmorrisdotca/kazoku-ui/page-frame";
 import { expect, test } from "@playwright/test";
 import { FRAME_TEXTS, NOTICE } from "../scripts/page-frame.mjs";
-import { serve } from "./demo.mjs";
+import { demoOrigin, serve } from "./demo.mjs";
 
 /** Each page, and what says it has finished drawing its map. */
 const PAGES = [
@@ -26,7 +26,7 @@ for (const lang of ["en", "ja"]) {
   for (const { path, ready } of PAGES) {
     test(`${path} in ${lang} says what it is, links home, and shows its credits`, async ({ page }) => {
       await serve(page);
-      await page.goto(`http://chizu.test/${path}?lang=${lang}`);
+      await page.goto(`${demoOrigin}/${path}?lang=${lang}`);
       await expect(page.locator(ready)).toHaveCount(1);
       const { name, what } = FRAME_TEXTS[path][lang];
       const header = page.locator("kazoku-page-header");
@@ -49,7 +49,7 @@ for (const lang of ["en", "ja"]) {
 for (const path of EMBEDS) {
   test(`${path} has the small credit line in its corner, linking the credits in a new tab`, async ({ page }) => {
     await serve(page);
-    await page.goto(`http://chizu.test/${path}?region=world`);
+    await page.goto(`${demoOrigin}/${path}?region=world`);
     const credits = page.locator("kazoku-page-credits");
     await expect(credits).toBeVisible();
     await expect(credits).toHaveAttribute("embed", "");

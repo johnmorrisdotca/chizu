@@ -93,11 +93,11 @@ Bug reports and ideas go in the [issues](https://github.com/johnmorrisdotca/chiz
 ### Commands and rules
 
 ```sh
-pnpm check          # lint, types and tests
+pnpm check          # Biome, strict types, build, Vitest coverage and package checks
 pnpm data           # make src/data again from Natural Earth (downloads once into .cache/)
 pnpm data:ports     # make src/ports-data/ again from scripts/data-wikidata-ports.json and Natural Earth
 pnpm test:package   # pack it as npm does, install it in an empty project, import every entry
-pnpm test:demo      # build the demo and play it in a real browser
+CHIZU_TEST_PORT=8126 pnpm test:demo  # Playwright screenshots and axe scans
 pnpm docs:make      # rewrite docs/strings-ja.md after changing a word of the board
 ```
 

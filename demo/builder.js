@@ -366,11 +366,11 @@ mounted = builder.mount({
   renderPreview: ({ stage, maker, settings, attrs, note, say }) => {
     if (readMapColors(settings.colors ?? null) === null) {
       note.textContent = say("badColors");
-      return { destroy() {} };
+      return { destroy: () => undefined };
     }
     if (maker === "map" && readMapData(settings.data ?? null) === null) {
       note.textContent = say("badData");
-      return { destroy() {} };
+      return { destroy: () => undefined };
     }
     const element = globalThis.document.createElement(`chizu-${maker}`);
     for (const [name, value] of attrs) if (name !== "cities") element.setAttribute(name, value);

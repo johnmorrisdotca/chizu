@@ -2,7 +2,7 @@
 // the nine ways a page is made, Copy, "Copy a link to this setup" and "Start again", and adds the embed
 // page, the guide and the credit. The builder's preview and its choices stay the package's, so the panel shows neither.
 import { expect, test } from "@playwright/test";
-import { serve } from "./demo.mjs";
+import { demoOrigin, serve } from "./demo.mjs";
 
 const TABS = [
   "Custom element",
@@ -23,7 +23,7 @@ test("the code section is the embed panel, with every item it had and the guide,
   const errors = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   await serve(page);
-  await page.goto("http://chizu.test/builder.html?lang=en");
+  await page.goto(`${demoOrigin}/builder.html?lang=en`);
   await expect(page.locator("#bld-stage chizu-map")).toHaveAttribute("data-ready", "true");
   // the nine tabs, by their names, and the code of the one chosen
   await expect(panel(page).getByRole("tab")).toHaveText(TABS);
@@ -65,7 +65,7 @@ test("the panel's tab follows the address, and Start again sets the choices back
   page,
 }) => {
   await serve(page);
-  await page.goto("http://chizu.test/builder.html?lang=en#show=react");
+  await page.goto(`${demoOrigin}/builder.html?lang=en#show=react`);
   const react = panel(page).getByRole("tab", { name: "React 19", exact: true });
   await expect(react).toHaveAttribute("aria-selected", "true");
   await expect(panel(page).locator("[part=code]")).toContainText("export function Example()");
@@ -78,7 +78,7 @@ test("a page opened in Japanese gives the panel its Japanese tabs, note, buttons
   page,
 }) => {
   await serve(page);
-  await page.goto("http://chizu.test/builder.html?lang=ja");
+  await page.goto(`${demoOrigin}/builder.html?lang=ja`);
   await expect(page.locator("#bld-stage chizu-map")).toHaveAttribute("data-ready", "true");
   await expect(panel(page).getByRole("tab").first()).toHaveText("カスタム要素");
   await expect(panel(page).locator("[part=note]")).toHaveText("初期値と異なる選択だけがコードに含まれます。");

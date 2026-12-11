@@ -1,10 +1,17 @@
-// What every demo test starts from: the built demo in `site/`, served to the page without a port, and the helpers a
+// What every demo test starts from: the built demo in `site/`, served through browser routes, and the helpers a
 // test plays with.
 import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
+import process from "node:process";
 import { fileURLToPath } from "node:url";
 
 import { expect } from "@playwright/test";
+
+export const testPort = Number(process.env.CHIZU_TEST_PORT);
+if (!Number.isInteger(testPort) || testPort < 8125 || testPort > 8149) {
+  throw new Error("Set CHIZU_TEST_PORT to a port from 8125 to 8149 (see AGENTS.md).");
+}
+export const demoOrigin = `http://chizu.test:${testPort}`;
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
 const TYPES = {
@@ -12,14 +19,16 @@ const TYPES = {
   ".js": "text/javascript",
   ".css": "text/css",
   ".json": "application/json",
+  ".png": "image/png",
   ".svg": "image/svg+xml",
+  ".webp": "image/webp",
 };
 
-/** Serve `site/` to a page at http://chizu.test/. */
+/** Serve `site/` to a page at the configured demo origin. */
 export async function serve(page) {
   if (!existsSync(join(site, "index.html")))
     throw new Error("site/ is not built: run `pnpm site` first (`pnpm test:demo` does)");
-  await page.route("http://chizu.test/**", (route) => {
+  await page.route(`${demoOrigin}/**`, (route) => {
     const { pathname } = new URL(route.request().url());
     const file = join(site, pathname.endsWith("/") ? `${pathname}index.html` : pathname);
     if (!existsSync(file)) return route.fulfill({ status: 404, body: "" });
@@ -46,7 +55,7 @@ export const region = (page, code) => page.locator(`${at("board")} .cz-region[da
 export async function open(page, query = "") {
   const errors = listen(page);
   await serve(page);
-  await page.goto(`http://chizu.test/${query}`);
+  await page.goto(`${demoOrigin}/${query}`);
   await page.waitForSelector(`${at("board")}[data-ready="true"] svg.chizu`);
   return errors;
 }

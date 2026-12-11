@@ -9,12 +9,15 @@ import { extname, join, relative } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { type Browser, chromium, type Page } from "@playwright/test";
 import { build as esbuild } from "esbuild";
+import { testPort } from "../e2e/demo.mjs";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
 const at = (...parts: string[]) => join(root, ...parts);
 const usage = at(".usage");
 const NAME = "@johnmorrisdotca/chizu";
 const require = createRequire(import.meta.url);
+const pageOrigin = `https://page.test:${testPort}`;
+const appOrigin = `https://app.test:${testPort}`;
 
 /** Run a program and, if it fails, say what it printed. */
 const sh = (program: string, args: string[], cwd: string): string => {
@@ -201,10 +204,10 @@ await step("cdn-jsdelivr", async () => {
         return route.fulfill({ body: await bundleOf(modules("element-define.js")), contentType: "text/javascript" });
       return route.fulfill({ status: 404, body: "" });
     });
-    await page.route("https://page.test/**", (route) =>
+    await page.route(`${pageOrigin}/**`, (route) =>
       route.fulfill({ body: pageOf(join(examples(""), "cdn-jsdelivr.html")), contentType: "text/html" }),
     );
-    await page.goto("https://page.test/");
+    await page.goto(`${pageOrigin}/`);
     await seesMap(page);
   });
 });
@@ -219,10 +222,10 @@ await step("cdn-unpkg", async () => {
         ? route.fulfill({ status: 404, body: "" })
         : route.fulfill({ body, contentType: "text/javascript" });
     });
-    await page.route("https://page.test/**", (route) =>
+    await page.route(`${pageOrigin}/**`, (route) =>
       route.fulfill({ body: pageOf(join(examples(""), "cdn-unpkg.html")), contentType: "text/html" }),
     );
-    await page.goto("https://page.test/");
+    await page.goto(`${pageOrigin}/`);
     await seesMap(page);
   });
 });
@@ -232,10 +235,10 @@ await step("iframe", async () => {
     throw new Error("site/ is not built: `pnpm test:usage` builds it");
   await opened(async (page) => {
     await serve(page, "https://johnmorrisdotca.github.io", at("site"), "/chizu");
-    await page.route("https://page.test/**", (route) =>
+    await page.route(`${pageOrigin}/**`, (route) =>
       route.fulfill({ body: pageOf(join(examples(""), "iframe.html")), contentType: "text/html" }),
     );
-    await page.goto("https://page.test/");
+    await page.goto(`${pageOrigin}/`);
     await seesMap(page.frameLocator("iframe"));
   });
 });
@@ -254,8 +257,8 @@ const viteApp = async (name: string, plugins: unknown[] = []): Promise<void> => 
     configFile: false,
   });
   await opened(async (page) => {
-    await serve(page, "https://app.test", out);
-    await page.goto("https://app.test/");
+    await serve(page, appOrigin, out);
+    await page.goto(`${appOrigin}/`);
     await seesMap(page);
   });
 };
@@ -306,8 +309,8 @@ await step("webpack", async () => {
   const out = join(usage, "out", "webpack");
   writeFileSync(join(out, "index.html"), `<!doctype html><html><body><script src="main.js"></script></body></html>`);
   await opened(async (page) => {
-    await serve(page, "https://app.test", out);
-    await page.goto("https://app.test/");
+    await serve(page, appOrigin, out);
+    await page.goto(`${appOrigin}/`);
     await seesMap(page);
   });
 });
@@ -339,15 +342,15 @@ await step("angular", async () => {
   });
   writeFileSync(join(out, "index.html"), readFileSync(join(dir, "index.html")));
   await opened(async (page) => {
-    await serve(page, "https://app.test", out);
-    await page.goto("https://app.test/");
+    await serve(page, appOrigin, out);
+    await page.goto(`${appOrigin}/`);
     await seesMap(page);
   });
 });
 
 await browser?.then(
   (started) => started.close(),
-  () => {},
+  () => undefined,
 );
 
 // 4. The guides and the README hold what was tested, word for word.

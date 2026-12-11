@@ -4,6 +4,7 @@
 import { ChizuQuiz } from "../../dist/element.js";
 import "../../dist/element-define.js";
 import { validatedAttributes } from "../../embed-options.js";
+
 const query = new URLSearchParams(location.search.length > 1 ? location.search : location.hash.slice(1));
 const element = document.createElement("chizu-quiz");
 for (const [name,value] of validatedAttributes(query,ChizuQuiz.observedAttributes)) element.setAttribute(name,value);

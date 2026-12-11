@@ -3,7 +3,7 @@
 // Written to the test rules: what the page said is recorded in the page (a log), and the test reads the record.
 import { expect, test } from "@playwright/test";
 
-import { at, open, pointOn, serve } from "./demo.mjs";
+import { at, demoOrigin, open, pointOn, serve } from "./demo.mjs";
 
 // A busy machine: Chromium runs at a quarter of its speed, so a test that only passes on a quiet one fails here.
 test.beforeEach(async ({ page, browserName }) => {
@@ -112,7 +112,7 @@ test("the map is one tab stop; Shift and an arrow move the focus between places,
 
 test("<chizu-map> sends chizu-hover and chizu-focus with the code of the place", async ({ page }, testInfo) => {
   await serve(page);
-  await page.goto("http://chizu.test/embed/?region=world");
+  await page.goto(`${demoOrigin}/embed/?region=world`);
   const map = page.locator("chizu-map");
   await expect(map).toHaveAttribute("data-ready", "true");
   await map.evaluate((element) => {

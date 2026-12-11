@@ -1,7 +1,36 @@
 {
   "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
-  "extends": ["./scripts/biome-family.json"],
+  "extends": ["@johnmorrisdotca/kazoku-ui/biome.json", "./scripts/biome-family.json"],
+  "formatter": { "enabled": true },
   "files": {
-    "includes": ["!demo/downloads.js", "!scripts/check-standard.mjs", "!examples", "!.usage", "!.docs-examples"]
-  }
+    "includes": [
+      "!demo/downloads.js",
+      "!scripts/check-standard.mjs",
+      "!examples/**/*.{html,js,mjs,ts,json,svelte,vue,css}",
+      "!.usage",
+      "!.docs-examples",
+      "demo/**/*.html"
+    ]
+  },
+  "html": { "experimentalFullSupportEnabled": true, "formatter": { "enabled": false } },
+  "overrides": [
+    {
+      "includes": ["demo/demo-core.js"],
+      "javascript": { "globals": ["familyLanguage"] }
+    },
+    {
+      "includes": ["demo/index.html", "demo/builder.html"],
+      "linter": {
+        "rules": {
+          "a11y": { "noLabelWithoutControl": "off", "useHeadingContent": "off", "useSemanticElements": "off" }
+        }
+      }
+    },
+    {
+      "includes": ["examples/react/**/*.tsx"],
+      "formatter": { "enabled": false },
+      "assist": { "enabled": false },
+      "linter": { "domains": { "react": "recommended" } }
+    }
+  ]
 }

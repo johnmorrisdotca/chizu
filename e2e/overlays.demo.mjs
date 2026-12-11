@@ -2,7 +2,7 @@
 // the page works out; turning it on or off draws the overlays again, not the land.
 import { expect, test } from "@playwright/test";
 
-import { at, noSidewaysScroll, open, serve, tap } from "./demo.mjs";
+import { at, demoOrigin, noSidewaysScroll, open, serve, tap } from "./demo.mjs";
 
 const overlays = (page, part) => page.locator(`${at("board")} .cz-overlays ${part}`);
 
@@ -48,7 +48,7 @@ test("a <chizu-map>'s overlays property draws only the overlays: the land, the z
   const errors = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   await serve(page);
-  await page.goto("http://chizu.test/embed/?region=world&zoom=3");
+  await page.goto(`${demoOrigin}/embed/?region=world&zoom=3`);
   const map = page.locator("chizu-map");
   await expect(map).toHaveAttribute("data-ready", "true");
   const zoomBefore = await map.locator(".czm-stage").getAttribute("data-zoom");

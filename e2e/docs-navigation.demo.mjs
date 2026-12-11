@@ -2,12 +2,13 @@ import { existsSync, readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { expect, test } from "@playwright/test";
+import { demoOrigin } from "./demo.mjs";
 
 const site = join(dirname(fileURLToPath(import.meta.url)), "..", "site");
 async function serve(page) {
   const errors = [];
   page.on("pageerror", (error) => errors.push(error.message));
-  await page.route("http://chizu.test/**", (route) => {
+  await page.route(`${demoOrigin}/**`, (route) => {
     const { pathname } = new URL(route.request().url());
     const file = join(site, pathname.endsWith("/") ? `${pathname}index.html` : pathname);
     if (!existsSync(file)) return route.fulfill({ status: 404, body: "" });
@@ -21,7 +22,7 @@ async function serve(page) {
 for (const path of ["/", "/builder.html"]) {
   test(`Docs follows the selected language on ${path}`, async ({ page }) => {
     const errors = await serve(page);
-    await page.goto(`http://chizu.test${path}?lang=ja&seed=42`);
+    await page.goto(`${demoOrigin}${path}?lang=ja&seed=42`);
     const docs = page.locator('[data-say="pageDocs"]');
     await expect(docs).toHaveText("ドキュメント");
     await expect(docs).toHaveAttribute("href", "docs/ja/index.html");
@@ -33,14 +34,14 @@ for (const path of ["/", "/builder.html"]) {
     await page.locator('kazoku-language-picker button[data-v="ja"]').click();
     await page.keyboard.press("Escape");
     await docs.click();
-    await expect(page).toHaveURL("http://chizu.test/docs/ja/index.html");
+    await expect(page).toHaveURL(`${demoOrigin}/docs/ja/index.html`);
     await expect(page.locator("html")).toHaveAttribute("lang", "ja");
     expect(errors).toEqual([]);
   });
 }
 test("API anchors lead through a reference and back to the native table", async ({ page }) => {
   const errors = await serve(page);
-  await page.goto("http://chizu.test/api.html");
+  await page.goto(`${demoOrigin}/api.html`);
   await expect(page.locator("h1")).toHaveText("Chizu API: every export");
   expect(await page.locator("article[id]").count()).toBeGreaterThan(40);
   await page.locator("#main-focusRegionFit h3 a").click();

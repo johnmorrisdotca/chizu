@@ -26,7 +26,9 @@ export function smallStateDots(isOn: () => boolean, redraw: () => void): SmallSt
         withDots = loaded.withSmallStates;
         if (!gone && isOn()) redraw();
       },
-      () => {},
+      () => {
+        // Keep drawing the original map when the optional dots cannot load.
+      },
     );
   };
   return {

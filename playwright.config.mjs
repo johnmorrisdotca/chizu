@@ -1,5 +1,6 @@
 // The demo's own tests: a real browser, real taps. `pnpm test:demo` builds the demo and runs them.
 import { defineConfig, devices } from "@playwright/test";
+import { demoOrigin } from "./e2e/demo.mjs";
 
 const phone = { viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true };
 
@@ -11,7 +12,7 @@ export default defineConfig({
   fullyParallel: true,
   forbidOnly: true,
   reporter: "list",
-  use: { reducedMotion: "reduce", locale: "en-US" },
+  use: { baseURL: demoOrigin, colorScheme: "light", reducedMotion: "reduce", locale: "en-US", timezoneId: "UTC" },
   projects: [
     { name: "chromium-phone", use: { ...devices["Desktop Chrome"], ...phone } },
     { name: "chromium-desk", use: { ...devices["Desktop Chrome"], viewport: { width: 1280, height: 900 } } },

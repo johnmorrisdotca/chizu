@@ -1,11 +1,14 @@
 import { expect, test } from "@playwright/test";
-import { serve } from "./demo.mjs";
+import { demoOrigin, serve, testPort } from "./demo.mjs";
+
+const hostOrigin = `http://host.test:${testPort}`;
+const articleOrigin = `http://article.test:${testPort}`;
 
 test("the shared builder previews all three makers and writes every host format", async ({ page }) => {
   const errors = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   await serve(page);
-  await page.goto("http://chizu.test/builder.html?lang=en");
+  await page.goto(`${demoOrigin}/builder.html?lang=en`);
   await expect(page.locator("#bld-stage chizu-map")).toHaveAttribute("data-ready", "true");
   for (const maker of ["map", "locator", "quiz"]) {
     await page.locator(`#bld-makers [data-maker="${maker}"]`).click();
@@ -28,7 +31,7 @@ test("map figures, false switches, theme and text labels work inside a shadow ro
   const label = '<img src=x onerror="bad">';
   const figures = JSON.stringify({ JP: 10, CA: 20 });
   await page.goto(
-    `http://chizu.test/embed/?region=world&data=${encodeURIComponent(figures)}&controls=false&labels=no&theme=dark&label=${encodeURIComponent(label)}`,
+    `${demoOrigin}/embed/?region=world&data=${encodeURIComponent(figures)}&controls=false&labels=no&theme=dark&label=${encodeURIComponent(label)}`,
   );
   const map = page.locator("chizu-map");
   await expect(map).toHaveAttribute("data-ready", "true");
@@ -54,26 +57,26 @@ test("map figures, false switches, theme and text labels work inside a shadow ro
 
 test("locators frame named water and coordinate pins, and reject unsuitable places", async ({ page }) => {
   await serve(page);
-  await page.goto("http://chizu.test/embed/locator/?region=country-jp&place=Q200239&lang=ja");
+  await page.goto(`${demoOrigin}/embed/locator/?region=country-jp&place=Q200239&lang=ja`);
   const locator = page.locator("chizu-locator");
   await expect(locator).toHaveAttribute("data-ready", "true");
   await expect(locator.locator("p").last()).toHaveText("琵琶湖");
   await expect(locator.locator('.cz-feature[data-code="Q200239"]').first()).toHaveAttribute("data-tone", "selected");
-  await page.goto("http://chizu.test/embed/locator/?place=35.69,139.69");
+  await page.goto(`${demoOrigin}/embed/locator/?place=35.69,139.69`);
   await expect(page.locator(".locator-pin")).toBeVisible();
-  await page.goto("http://chizu.test/embed/locator/?region=divisions-um-islands&place=35.69,139.69");
+  await page.goto(`${demoOrigin}/embed/locator/?region=divisions-um-islands&place=35.69,139.69`);
   await expect(page.getByRole("status")).toContainText("known projection");
 });
 
 test("seeded quizzes repeat, answer by keyboard and forward native detail", async ({ page }) => {
   await serve(page);
-  await page.route("http://host.test/", (route) =>
+  await page.route(`${hostOrigin}/`, (route) =>
     route.fulfill({
       contentType: "text/html",
-      body: '<script>window.messages=[];addEventListener("message",event=>{if(event.origin==="http://chizu.test")messages.push(event.data);});</script><iframe src="http://chizu.test/embed/quiz/?seed=7&width=320" width="360" height="600"></iframe>',
+      body: `<script>window.messages=[];addEventListener("message",event=>{if(event.origin==="${demoOrigin}")messages.push(event.data);});</script><iframe src="${demoOrigin}/embed/quiz/?seed=7&width=320" width="360" height="600"></iframe>`,
     }),
   );
-  await page.goto("http://host.test/");
+  await page.goto(`${hostOrigin}/`);
   const quiz = page.frameLocator("iframe").locator("chizu-quiz");
   await expect(quiz).toHaveAttribute("data-ready", "true");
   const first = await quiz.locator(".choices button").allTextContents();
@@ -95,9 +98,7 @@ test("invalid query values are ignored; reconnect and stale map loads keep the l
   page,
 }) => {
   await serve(page);
-  await page.goto(
-    "http://chizu.test/embed/?region=not-a-map&width=Infinity&theme=invalid&data=%7B%22JP%22%3A%22bad%22%7D",
-  );
+  await page.goto(`${demoOrigin}/embed/?region=not-a-map&width=Infinity&theme=invalid&data=%7B%22JP%22%3A%22bad%22%7D`);
   const map = page.locator("chizu-map");
   await expect(map).toHaveAttribute("data-ready", "true");
   for (const name of ["region", "width", "theme", "data"]) await expect(map).not.toHaveAttribute(name, /.*/);
@@ -119,7 +120,7 @@ test("invalid query values are ignored; reconnect and stale map loads keep the l
 test("copied iframe code fits a narrow article with visible zoom controls and no inner scrolling", async ({ page }) => {
   await serve(page);
   for (const maker of ["map", "locator", "quiz"]) {
-    await page.goto("http://chizu.test/builder.html?lang=en");
+    await page.goto(`${demoOrigin}/builder.html?lang=en`);
     await page.locator(`#bld-makers [data-maker="${maker}"]`).click();
     await expect(page.locator(`#bld-stage chizu-${maker}`)).toHaveAttribute("data-ready", "true");
     if (maker === "locator") {
@@ -137,18 +138,18 @@ test("copied iframe code fits a narrow article with visible zoom controls and no
     await page.locator('[data-testid="bld-embed"] button[data-kind="iframe"]').click();
     const code = (await page.locator('[data-testid="bld-embed"] [part="code"]').textContent()).replaceAll(
       "https://johnmorrisdotca.github.io/chizu/",
-      "http://chizu.test/",
+      `${demoOrigin}/`,
     );
-    await page.route("http://article.test/", (route) =>
+    await page.route(`${articleOrigin}/`, (route) =>
       route.fulfill({
         contentType: "text/html",
         body: `<style>body{margin:0;width:320px}</style>${code.replace('loading="lazy"', "")}`,
       }),
     );
-    await page.goto("http://article.test/");
+    await page.goto(`${articleOrigin}/`);
     const frame = page.frameLocator("iframe");
     await expect(frame.locator(`chizu-${maker}`)).toHaveAttribute("data-ready", "true");
-    const child = page.frames().find((frame) => frame.url().startsWith("http://chizu.test/embed/"));
+    const child = page.frames().find((frame) => frame.url().startsWith(`${demoOrigin}/embed/`));
     expect(
       await child.evaluate(
         () =>
@@ -171,13 +172,13 @@ test("copied iframe code fits a narrow article with visible zoom controls and no
       });
     });
     expect(controls).toBe(true);
-    await page.unroute("http://article.test/");
+    await page.unroute(`${articleOrigin}/`);
   }
 });
 
 test("released per-region colours and native callbacks survive the element bridge", async ({ page }) => {
   await serve(page);
-  await page.goto("http://chizu.test/embed/?region=world");
+  await page.goto(`${demoOrigin}/embed/?region=world`);
   const map = page.locator("chizu-map");
   await expect(map).toHaveAttribute("data-ready", "true");
   await map.evaluate((element) => {
@@ -198,7 +199,7 @@ test("released per-region colours and native callbacks survive the element bridg
 
 test("map colours and capital switches survive builder links and validated frames", async ({ page }) => {
   await serve(page);
-  await page.goto("http://chizu.test/builder.html?lang=en");
+  await page.goto(`${demoOrigin}/builder.html?lang=en`);
   await page.locator("#opt-colors").fill("JP:#2f6b4f,GB:#8a3b3b");
   await page.locator("#opt-capital").click();
   const map = page.locator("#bld-stage chizu-map");
@@ -213,7 +214,7 @@ test("map colours and capital switches survive builder links and validated frame
   await page.locator('[data-testid="bld-embed"] button[data-kind="url"]').click();
   const frame = (await page.locator('[data-testid="bld-embed"] [part="code"]').textContent()).replace(
     "https://johnmorrisdotca.github.io/chizu/",
-    "http://chizu.test/",
+    `${demoOrigin}/`,
   );
   await page.goto(frame);
   const embedded = page.locator("chizu-map");
@@ -230,7 +231,7 @@ test("map colours and capital switches survive builder links and validated frame
     element.capital = true;
   });
   await expect(embedded.locator('[data-group="capitals"]').first()).toBeVisible();
-  await page.goto("http://chizu.test/embed/?colors=JP:url(evil)&capital=invalid");
+  await page.goto(`${demoOrigin}/embed/?colors=JP:url(evil)&capital=invalid`);
   await expect(page.locator("chizu-map")).not.toHaveAttribute("colors", /.*/);
   await expect(page.locator("chizu-map")).not.toHaveAttribute("capital", /.*/);
 });
@@ -241,7 +242,7 @@ test("the cities switch names kuni's cities in the preview, its code imports the
   const errors = [];
   page.on("pageerror", (error) => errors.push(String(error)));
   await serve(page);
-  await page.goto("http://chizu.test/builder.html?lang=en#make=map&cities=1");
+  await page.goto(`${demoOrigin}/builder.html?lang=en#make=map&cities=1`);
   await expect(page.locator('#bld-stage chizu-map .cz-city[data-city="Q1490"]')).toHaveCount(1);
   await expect(page.locator("#bld-stage chizu-map")).not.toHaveAttribute("cities");
   await page.locator('[data-testid="bld-embed"] button[data-kind="module"]').click();
@@ -263,9 +264,9 @@ test("the cities switch names kuni's cities in the preview, its code imports the
   await page.locator('[data-testid="bld-embed"] button[data-kind="url"]').click();
   await expect(page.locator('[data-testid="bld-embed"] [part="code"]')).toContainText("cities=1");
   // The frame's own page reads cities=1 and names them from the site's copy of kuni.
-  await page.goto("http://chizu.test/embed/?region=world&cities=1");
+  await page.goto(`${demoOrigin}/embed/?region=world&cities=1`);
   await expect(page.locator('chizu-map .cz-city[data-city="Q1490"]')).toHaveCount(1);
-  await page.goto("http://chizu.test/embed/?region=world");
+  await page.goto(`${demoOrigin}/embed/?region=world`);
   await expect(page.locator("chizu-map")).toHaveAttribute("data-ready", "true");
   await expect(page.locator("chizu-map .cz-city")).toHaveCount(0);
   expect(errors).toEqual([]);

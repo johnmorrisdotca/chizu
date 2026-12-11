@@ -57,13 +57,13 @@ export const GROUP_COLOURS = {
  */
 export const calls = {
   colourTones: () => ({}),
-  docsLink: () => {},
-  refreshAll: () => {},
-  renderCode: () => {},
-  renderInfo: () => {},
-  renderNames: () => {},
-  settings: () => {},
-  startRound: async () => {},
+  docsLink: () => undefined,
+  refreshAll: () => undefined,
+  renderCode: () => undefined,
+  renderInfo: () => undefined,
+  renderNames: () => undefined,
+  settings: () => undefined,
+  startRound: async () => undefined,
 };
 
 export const language = familyLanguage({

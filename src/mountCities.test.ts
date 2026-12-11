@@ -11,10 +11,7 @@ afterEach(() => vi.restoreAllMocks());
 describe("a mounted map's cities", () => {
   it("hand back a list as it is, and nothing without one", () => {
     let cities: readonly ChizuCity[] | null = [TOKYO];
-    const get = mountCities(
-      () => ({ cities }),
-      () => {},
-    );
+    const get = mountCities(() => ({ cities }), vi.fn());
     expect(get()).toEqual([TOKYO]);
     cities = null;
     expect(get()).toBeNull();
@@ -34,7 +31,7 @@ describe("a mounted map's cities", () => {
   });
 
   it("ignore the answer of a loader that was swapped for another, and ask the new one once", async () => {
-    let answerFirst: (list: readonly ChizuCity[]) => void = () => {};
+    let answerFirst: (list: readonly ChizuCity[]) => void = vi.fn();
     const first = vi.fn(() => new Promise<readonly ChizuCity[]>((done) => (answerFirst = done)));
     const second = vi.fn(async () => [PARIS]);
     let loader: () => Promise<readonly ChizuCity[]> = first;
@@ -53,7 +50,7 @@ describe("a mounted map's cities", () => {
   });
 
   it("report a failed loader once and never ask it again, whether it rejects or throws at once", async () => {
-    const error = vi.spyOn(console, "error").mockImplementation(() => {});
+    const error = vi.spyOn(console, "error").mockImplementation(() => undefined);
     for (const loader of [
       vi.fn(async () => Promise.reject(new Error("no kuni"))),
       vi.fn(() => {
@@ -61,10 +58,7 @@ describe("a mounted map's cities", () => {
       }),
     ]) {
       error.mockClear();
-      const get = mountCities(
-        () => ({ cities: loader as () => Promise<readonly ChizuCity[]> }),
-        () => {},
-      );
+      const get = mountCities(() => ({ cities: loader as () => Promise<readonly ChizuCity[]> }), vi.fn());
       for (let draw = 0; draw < 5; draw += 1) {
         expect(get()).toBeNull();
         await settle();
