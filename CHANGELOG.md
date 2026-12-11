@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.2.0] - 2026-12-11
+
 ### Added
 
 - `projectPoint` and `unprojectPoint` support every built-in subdivision map, including Alaska, Hawaii, Japan's island insets and the U.S. Minor Outlying Islands. `divisions/us-ca` and `loadDivisions("us-ca")` draw the United States and Canada together, with Alaska adjoining Canada and Hawaii in an inset.
