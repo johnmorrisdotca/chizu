@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.3.0] - 2026-12-15
+
 ### Added
 
 - The words chizu says itself are also in French: `CHIZU_STRINGS.fr`, `language: "fr"` on `drawChizu` and `mountChizu`, and `lang="fr"` (any `fr` tag, such as `fr-CA`) on the map, locator and quiz elements and the embed page and builder. `ChizuLanguage` gains `"fr"` and `chizuLanguageOf` returns it for `fr` tags. The names of places are not translated: a French map reads them in English. Every line is listed in `docs/strings-fr.md`.
