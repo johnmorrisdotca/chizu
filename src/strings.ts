@@ -1,9 +1,9 @@
 import type { ChizuFeature, ChizuFeatureKind, ChizuRegion } from "./types.ts";
 
 /**
- * THE WORDS chizu says itself, in English and Japanese: what a screen reader hears of a drawing, and the labels on a
- * mounted map's buttons. Plain data, so a page can read them, replace a few or add a language of its own beside these
- * two. `{name}` in a line is a value filled in.
+ * THE WORDS chizu says itself, in English, Japanese and French: what a screen reader hears of a drawing, and the labels
+ * on a mounted map's buttons. Plain data, so a page can read them, replace a few or add a language of its own beside
+ * these three. `{name}` in a line is a value filled in.
  *
  * @example
  * ```ts
@@ -14,10 +14,10 @@ import type { ChizuFeature, ChizuFeatureKind, ChizuRegion } from "./types.ts";
  * // 日本
  * ```
  */
-export type ChizuLanguage = "en" | "ja";
+export type ChizuLanguage = "en" | "ja" | "fr";
 
 /**
- * Native English and Japanese map controls, descriptions and physical-feature labels.
+ * Native English, Japanese and French map controls, descriptions and physical-feature labels.
  *
  *
  * @example
@@ -25,7 +25,7 @@ export type ChizuLanguage = "en" | "ja";
  * import { CHIZU_STRINGS } from "@johnmorrisdotca/chizu";
  *
  * console.log(Object.keys(CHIZU_STRINGS).join(" "), CHIZU_STRINGS.en.zoomIn, CHIZU_STRINGS.ja.zoomIn);
- * // en ja Zoom in 拡大
+ * // en ja fr Zoom in 拡大
  * ```
  */
 export const CHIZU_STRINGS: Record<ChizuLanguage, Record<string, string>> = {
@@ -133,28 +133,78 @@ export const CHIZU_STRINGS: Record<ChizuLanguage, Record<string, string>> = {
     "kind.seat": "行政の中心地",
     "kind.seat.JP": "県庁所在地",
   },
+  fr: {
+    map: "Carte\u00a0: {name}",
+    mapOfRegions: "Carte\u00a0: {name}, {n} régions",
+    region: "{name}",
+    regionOf: "{name}, {kind}",
+    zoomIn: "Zoom avant",
+    zoomOut: "Zoom arrière",
+    zoomWhole: "Afficher toute la carte",
+    zoomLevel: "{n}×",
+    selected: "Sélection\u00a0: {name}",
+    none: "Aucune sélection",
+    keys: "Faites glisser pour déplacer la carte. Les boutons plus et moins ou la molette règlent le zoom. Les touches fléchées déplacent la carte, les touches plus et moins règlent le zoom, et 0 affiche toute la carte. Maj et une touche fléchée passent d'un lieu à l'autre, Entrée en choisit un.",
+    callout: "Numéro {n}\u00a0: {name}",
+    inset: "{name}, dans un encadré à part",
+    feature: "{name}, {kind}",
+    localMap: "Carte des environs, {size} de large",
+    creditNaturalEarth: "Données cartographiques\u00a0: Natural Earth, domaine public",
+    "kind.ocean": "Océan",
+    "kind.sea": "Mer",
+    "kind.gulf": "Golfe",
+    "kind.bay": "Baie",
+    "kind.strait": "Détroit",
+    "kind.channel": "Canal",
+    "kind.sound": "Bras de mer",
+    "kind.fjord": "Fjord",
+    "kind.inlet": "Anse",
+    "kind.lagoon": "Lagune",
+    "kind.reef": "Récif",
+    "kind.lake": "Lac",
+    "kind.reservoir": "Réservoir",
+    "kind.river": "Cours d'eau",
+    "kind.desert": "Désert",
+    "kind.range": "Chaîne de montagnes",
+    "kind.plateau": "Plateau",
+    "kind.plain": "Plaine",
+    "kind.peninsula": "Péninsule",
+    "kind.cape": "Cap",
+    "kind.basin": "Bassin",
+    "kind.delta": "Delta",
+    "kind.valley": "Vallée",
+    "kind.wetland": "Milieu humide",
+    "kind.tundra": "Toundra",
+    "kind.isthmus": "Isthme",
+    "kind.depression": "Dépression",
+    "kind.lowland": "Basses terres",
+    "kind.gorge": "Gorge",
+    "kind.foothills": "Contreforts",
+    "kind.peak": "Sommet",
+    "kind.capital": "Capitale",
+    "kind.seat": "Siège du gouvernement",
+    "kind.seat.JP": "Chef-lieu de préfecture",
+  },
 };
 
 /**
- * A language this package has words for, from a tag such as `ja-JP` or `en`: Japanese for any `ja`, English otherwise.
+ * A language this package has words for, from a tag such as `ja-JP` or `fr-CA`: Japanese for any `ja`, French for any
+ * `fr`, English otherwise.
  *
  * @example
  * ```ts
  * import { chizuLanguageOf } from "@johnmorrisdotca/chizu";
  *
- * console.log(chizuLanguageOf("ja-JP"), chizuLanguageOf("fr"), chizuLanguageOf(undefined));
- * // ja en en
+ * console.log(chizuLanguageOf("ja-JP"), chizuLanguageOf("fr-CA"), chizuLanguageOf(undefined));
+ * // ja fr en
  * ```
  *
  * @param tag - The custom-element tag or language tag specified by the signature.
- * @returns A language this package has words for, from a tag such as `ja-JP` or `en`: Japanese for any `ja`, English otherwise.
+ * @returns A language this package has words for, from a tag such as `ja-JP` or `fr-CA`: Japanese for any `ja`, French for any `fr`, English otherwise.
  */
 export function chizuLanguageOf(tag: string | undefined | null): ChizuLanguage {
-  return String(tag ?? "")
-    .toLowerCase()
-    .startsWith("ja")
-    ? "ja"
-    : "en";
+  const lower = String(tag ?? "").toLowerCase();
+  return lower.startsWith("ja") ? "ja" : lower.startsWith("fr") ? "fr" : "en";
 }
 
 /**
@@ -170,7 +220,7 @@ export function chizuLanguageOf(tag: string | undefined | null): ChizuLanguage {
  * // 日本の地図
  * ```
  *
- * @param language - The English or Japanese display language.
+ * @param language - The English, Japanese or French display language.
  * @param key - The native localized-message key.
  * @param values - Replacement values for brace-delimited message placeholders.
  * @returns A line of the board's words with its `{name}` values filled in.
@@ -182,7 +232,7 @@ export function chizuSay(language: ChizuLanguage, key: string, values: Record<st
 
 /**
  * What a region is called in a language: the English name, or in Japanese the everyday short name where there is one
- * (アメリカ), else the full Japanese name, else the English.
+ * (アメリカ), else the full Japanese name, else the English. French has no names of its own yet, so it reads the English.
  *
  * @example
  * ```ts
@@ -195,8 +245,8 @@ export function chizuSay(language: ChizuLanguage, key: string, values: Record<st
  * ```
  *
  * @param region - The native region, or built-in map selector where the signature requires text.
- * @param language - The English or Japanese display language.
- * @returns What a region is called in a language: the English name, or in Japanese the everyday short name where there is one (アメリカ), else the full Japanese name, else the English.
+ * @param language - The English, Japanese or French display language.
+ * @returns What a region is called in a language: the English name, or in Japanese the everyday short name where there is one (アメリカ), else the full Japanese name, else the English. French has no names of its own yet, so it reads the English.
  */
 export function nameOf(region: Pick<ChizuRegion, "name" | "nameJa" | "nameShortJa">, language: ChizuLanguage): string {
   return language === "ja" ? (region.nameShortJa ?? region.nameJa ?? region.name) : region.name;
@@ -215,7 +265,7 @@ export function nameOf(region: Pick<ChizuRegion, "name" | "nameJa" | "nameShortJ
  * ```
  *
  * @param kind - The native physical-feature kind.
- * @param language - The English or Japanese display language.
+ * @param language - The English, Japanese or French display language.
  * @returns What a kind of feature is called, in a language: `Sea` and 海, `Mountain range` and 山脈. From `CHIZU_STRINGS` (`kind.sea`), so a page can replace one.
  */
 export function featureKindName(kind: ChizuFeatureKind, language: ChizuLanguage): string {
@@ -236,7 +286,7 @@ export function featureKindName(kind: ChizuFeatureKind, language: ChizuLanguage)
  * ```
  *
  * @param feature - The physical feature being classified or tested.
- * @param language - The English or Japanese display language.
+ * @param language - The English, Japanese or French display language.
  * @returns What a feature is called as a kind, on the map it is drawn on: `featureKindName`, except that a kind may have a word of its own in one country, written `kind.<kind>.<COUNTRY>` in `CHIZU_STRINGS` and read from the country in a seat's code (`seat-JP-47`). A region's seat is a 行政の中心地 everywhere, and a 県庁所在地 on a map of Japan's prefectures.
  */
 export function featureKindOf(feature: Pick<ChizuFeature, "kind" | "code">, language: ChizuLanguage): string {

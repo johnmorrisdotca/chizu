@@ -18,7 +18,7 @@ import { ensureChizuMapStyle, selectedTones, wearTheme } from "./mountStyle.ts";
 import type { ChizuMount, ChizuMountOptions, ChizuView } from "./mountTypes.ts";
 import { DRAG_PIXELS, KEY_STEP, WHEEL_GESTURE_MS, WHEEL_PAUSE_MS } from "./mountTypes.ts";
 import { drawnOver, redrawOverlays } from "./overlays.ts";
-import { type ChizuLanguage, chizuSay, nameOf } from "./strings.ts";
+import { type ChizuLanguage, chizuLanguageOf, chizuSay, nameOf } from "./strings.ts";
 import type { ChizuFeatureLayer, ChizuMap } from "./types.ts";
 import { mapWrapsAround, wrapAcross, wrapOffsets } from "./wrap.ts";
 
@@ -57,8 +57,7 @@ export function mountChizu(host: HTMLElement, initial: ChizuMountOptions): Chizu
   let centre = boxCentre(wholeMapBox(map));
   let clampNext = true;
   let drawnOffsets = "";
-  const language = (): ChizuLanguage =>
-    options.language ?? (host.ownerDocument.documentElement.lang.toLowerCase().startsWith("ja") ? "ja" : "en");
+  const language = (): ChizuLanguage => options.language ?? chizuLanguageOf(host.ownerDocument.documentElement.lang);
 
   host.classList.add("chizu-map");
   wearTheme(host, options.theme);

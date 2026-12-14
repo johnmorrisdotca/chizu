@@ -11,7 +11,7 @@ The world and its 253 countries and territories, each on its own, drawn from Nat
   <a href="./LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-2f5d4a"></a>
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-2f5d4a">
   <img alt="TypeScript" src="https://img.shields.io/badge/types-TypeScript-3178c6">
-  <a href="https://johnmorrisdotca.github.io/chizu/docs/api/main/index.html"><img alt="22.3 kB minified and gzipped" src="https://img.shields.io/badge/min%2Bgzip-22.3%20kB-2f5d4a"></a>
+  <a href="https://johnmorrisdotca.github.io/chizu/docs/api/main/index.html"><img alt="22.9 kB minified and gzipped" src="https://img.shields.io/badge/min%2Bgzip-22.9%20kB-2f5d4a"></a>
   <a href="https://www.npmjs.com/package/@johnmorrisdotca/chizu#provenance"><img alt="Published with npm provenance" src="https://img.shields.io/badge/npm-provenance-2f5d4a"></a>
 </p>
 
@@ -165,7 +165,7 @@ console.log(drawChizu(WORLD, { tones: { BR: "selected" }, language: "en" }).incl
 console.log(drawLocal(localMap({ centre: [-0.1276, 51.5072], widthMetres: 300 }), {}).startsWith("<svg"));   // true
 ```
 
-- **Dragged and zoomed in any page**: drag, buttons, the wheel or a pinch, arrow keys, a press to choose; words for a screen reader in English and Japanese.
+- **Dragged and zoomed in any page**: drag, buttons, the wheel or a pinch, arrow keys, a press to choose; words for a screen reader in English, Japanese and French.
 
 ```ts no-run
 import WORLD from "@johnmorrisdotca/chizu/world";
@@ -726,7 +726,7 @@ Placing callouts takes about 70 ms for twenty countries and 240 ms for France's 
 - **Reduced motion.** Nothing in the package animates, so there is nothing for `prefers-reduced-motion` to change.
 - **Colour.** Land, sea and the six tones follow the device's light or dark setting. A tone (`correct`, `wrong`, `selected`) is a fill colour and a `data-tone` attribute and nothing more, so a page says so in words as well, as the demo's quiz does. The colour pairs in [Theming](#theming) have not been measured against WCAG contrast ratios.
 - **Keyboard choice inside the map.** Shift and an arrow key move the focus between places, Enter chooses one, Escape returns to the map; `onHover` and `onFocus` name the place ([docs/embeds.md](./docs/embeds.md#hover-and-focus)).
-- **Not yet: Japanese read by a native reader.** The words are listed beside their English in [docs/strings-ja.md](./docs/strings-ja.md) (see [Languages](#languages)).
+- **Not yet: Japanese and French read by a native reader.** The words are listed beside their English in [docs/strings-ja.md](./docs/strings-ja.md) and [docs/strings-fr.md](./docs/strings-fr.md) (see [Languages](#languages)).
 
 ## Browser and runtime support
 
@@ -734,7 +734,7 @@ Use a browser with ES2022 modules, pointer events and CSS `aspect-ratio`. The mo
 
 ## Languages
 
-English and Japanese: the names of every country, of nearly every region and of most seas, lakes and rivers (kuni's, from Unicode CLDR and Wikidata, and Natural Earth's, from Wikidata; [docs/features.md](./docs/features.md)), the everyday short name where it is not the formal one (アメリカ), the reading in kana of every country and every prefecture, the words of the drawing and the mounted map (`CHIZU_STRINGS`), and the demo. **Japanese: included; not yet reviewed by a native reader. Corrections welcome.** The readings are kuni's, but for the three places kuni does not have, whose readings are hand-written, 3 of them (`KANJI_READINGS` in `scripts/data-config.mjs`); a name in katakana is its own reading. Every string of the board is listed beside its English in [docs/strings-ja.md](./docs/strings-ja.md), and there is an [issue template](https://github.com/johnmorrisdotca/chizu/issues/new?template=fix-a-translation.md) for fixing one. Any other language is a table of your own, passed beside these two: Natural Earth carries names in more than twenty.
+English and Japanese: the names of every country, of nearly every region and of most seas, lakes and rivers (kuni's, from Unicode CLDR and Wikidata, and Natural Earth's, from Wikidata; [docs/features.md](./docs/features.md)), the everyday short name where it is not the formal one (アメリカ), the reading in kana of every country and every prefecture, the words of the drawing and the mounted map (`CHIZU_STRINGS`), and the demo. **Japanese: included; not yet reviewed by a native reader. Corrections welcome.** The readings are kuni's, but for the three places kuni does not have, whose readings are hand-written, 3 of them (`KANJI_READINGS` in `scripts/data-config.mjs`); a name in katakana is its own reading. Every string of the board is listed beside its English in [docs/strings-ja.md](./docs/strings-ja.md), and there is an [issue template](https://github.com/johnmorrisdotca/chizu/issues/new?template=fix-a-translation.md) for fixing one. **French: the words of the drawing, the mounted map and the embed are included (`language: "fr"`, or `lang="fr"` on an element; any `fr` tag such as `fr-CA` counts); not yet reviewed by a native reader.** The names are not translated yet, so a map in French reads its places in English. Every French string is listed beside its English in [docs/strings-fr.md](./docs/strings-fr.md). Any other language is a table of your own, passed beside these three: Natural Earth carries names in more than twenty.
 
 ## Roadmap
 

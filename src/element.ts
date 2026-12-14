@@ -385,14 +385,18 @@ export class ChizuQuiz extends ChizuElement {
     stage.className = "map";
     const question = this.text(
       "p",
-      this.words("Which place is highlighted?", "ハイライトされている場所はどこですか？"),
+      this.words(
+        "Which place is highlighted?",
+        "ハイライトされている場所はどこですか？",
+        "Quel lieu est en surbrillance?",
+      ),
     );
     const choices = this.text("div", "");
     choices.className = "choices";
     const result = this.text("p", "");
     result.className = "result";
     result.setAttribute("aria-live", "polite");
-    const next = this.text("button", this.words("Next question", "次の問題")) as HTMLButtonElement;
+    const next = this.text("button", this.words("Next question", "次の問題", "Question suivante")) as HTMLButtonElement;
     next.type = "button";
     wrap.append(stage, question, choices, result, next);
     this.mount = mountChizu(stage, {
@@ -428,6 +432,9 @@ export class ChizuQuiz extends ChizuElement {
               ? "Correct."
               : `The answer is ${nameOf(places.find((one) => one.code === target)!, this.language)}.`,
             correct ? "正解です。" : `正解は${nameOf(places.find((one) => one.code === target)!, this.language)}です。`,
+            correct
+              ? "Bonne réponse."
+              : `La réponse est ${nameOf(places.find((one) => one.code === target)!, this.language)}.`,
           );
           for (const option of choices.querySelectorAll("button")) option.disabled = true;
           this.tell("chizu-answer", { region: map.id, target, answer: code, correct, seed, round: this.#round });

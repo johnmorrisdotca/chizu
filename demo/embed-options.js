@@ -9,7 +9,7 @@ export const choices = {
   region: regions,
   size: ["small", "medium", "large"],
   theme: ["auto", "light", "dark"],
-  lang: ["en", "ja"],
+  lang: ["en", "ja", "fr"],
   features: ["none", "water", "all"],
 };
 export function validatedAttributes(query, observed) {

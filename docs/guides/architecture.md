@@ -65,7 +65,7 @@ src/
 ├── localGeo.ts         GeoJSON on the canvas
 ├── localMarker.ts      a picture placed and cleaned
 ├── localStyle.ts       the city scale's look
-├── strings.ts          the words, in English and Japanese
+├── strings.ts          the words, in English, Japanese and French
 ├── style.ts            the drawing's colours
 ├── draw.ts             a map as SVG text
 ├── drawFeatures.ts     the features in a drawing, and their names

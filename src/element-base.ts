@@ -5,7 +5,7 @@ import type { MapZoom } from "./frame.ts";
 import { loadCountry, loadDivisions, loadFeatures } from "./load-entry.ts";
 import { type ChizuMount, type ChizuMountOptions, mountChizu } from "./mount.ts";
 import { CHIZU_MAP_STYLE } from "./mountStyle.ts";
-import { type ChizuLanguage, nameOf } from "./strings.ts";
+import { type ChizuLanguage, chizuLanguageOf, nameOf } from "./strings.ts";
 import type { ChizuFeatureLayer, ChizuMap as MapData } from "./types.ts";
 import WORLD from "./world-entry.ts";
 
@@ -261,8 +261,8 @@ export class ChizuElement extends ElementBase {
     element.textContent = value;
     return element;
   }
-  protected words(en: string, ja: string): string {
-    return this.language === "ja" ? ja : en;
+  protected words(en: string, ja: string, fr: string): string {
+    return this.language === "ja" ? ja : this.language === "fr" ? fr : en;
   }
 
   async #render(): Promise<void> {
@@ -287,21 +287,18 @@ export class ChizuElement extends ElementBase {
       if (!this.isConnected || revision !== this.#revision) return;
       this.mount?.destroy();
       this.mount = null;
-      this.language = (
+      this.language = chizuLanguageOf(
         this.getAttribute("lang") ??
-        this.options_.language ??
-        this.closest("[lang]")?.getAttribute("lang") ??
-        this.ownerDocument.documentElement.lang
-      )
-        .toLowerCase()
-        .startsWith("ja")
-        ? "ja"
-        : "en";
+          this.options_.language ??
+          this.closest("[lang]")?.getAttribute("lang") ??
+          this.ownerDocument.documentElement.lang,
+      );
       if (this.hasAttribute("colors") && readMapColors(this.colors) === null)
         throw new Error(
           this.words(
             "Colours must be code:colour pairs with valid CSS colours.",
             "地域コードと有効なCSSの色を、コード:色の形式で指定してください。",
+            "Les couleurs doivent être des paires code:couleur avec des couleurs CSS valides.",
           ),
         );
       const theme = this.getAttribute("theme");
@@ -425,10 +422,10 @@ export class ChizuElement extends ElementBase {
     if (selectable) {
       const choose = this.ownerDocument.createElement("select");
       choose.className = "choose";
-      choose.setAttribute("aria-label", this.words("Choose a place", "場所を選ぶ"));
+      choose.setAttribute("aria-label", this.words("Choose a place", "場所を選ぶ", "Choisir un lieu"));
       const empty = this.ownerDocument.createElement("option");
       empty.value = "";
-      empty.textContent = this.words("Nothing chosen", "選択なし");
+      empty.textContent = this.words("Nothing chosen", "選択なし", "Aucune sélection");
       choose.append(empty);
       for (const region of [
         ...map.regions.filter((one) => !one.unnamed),
@@ -447,6 +444,7 @@ export class ChizuElement extends ElementBase {
       });
       wrap.append(choose);
     }
-    if (figures.length) wrap.append(this.text("p", `${this.words("Figures", "数値")}: ${low}–${high}`));
+    if (figures.length)
+      wrap.append(this.text("p", `${this.words("Figures", "数値", "Valeurs\u00a0")}: ${low}–${high}`));
   }
 }
