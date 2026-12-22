@@ -1,5 +1,5 @@
 {
-  "measured": "esbuild 0.28.2, bundled, minified, ES2020, gzip level 9",
+  "measured": "esbuild 0.28.2, bundled with splitting, minified, ES2020, gzip level 9",
   "entries": {
     ".": {
       "minified": 58187,
@@ -10,16 +10,28 @@
       "gzip": 22126
     },
     "./mount": {
-      "minified": 539044,
-      "gzip": 211801
+      "minified": 28607,
+      "gzip": 10086,
+      "chunks": {
+        "count": 582,
+        "minified": 21926701,
+        "gzip": 8118890,
+        "largestGzip": 623727
+      }
     },
     "./names": {
       "minified": 56988,
       "gzip": 10762
     },
     "./cities": {
-      "minified": 6104353,
-      "gzip": 1574828
+      "minified": 611309,
+      "gzip": 210345,
+      "chunks": {
+        "count": 249,
+        "minified": 5524811,
+        "gzip": 1960106,
+        "largestGzip": 188161
+      }
     },
     "./airports": {
       "minified": 148750,
@@ -34,8 +46,14 @@
       "gzip": 18891
     },
     "./load": {
-      "minified": 21472411,
-      "gzip": 7681396
+      "minified": 28617,
+      "gzip": 10090,
+      "chunks": {
+        "count": 579,
+        "minified": 21872580,
+        "gzip": 8096652,
+        "largestGzip": 623727
+      }
     },
     "./world": {
       "minified": 179685,
@@ -50,8 +68,14 @@
       "gzip": 4940
     },
     "./views": {
-      "minified": 459488,
-      "gzip": 182007
+      "minified": 28617,
+      "gzip": 10090,
+      "chunks": {
+        "count": 579,
+        "minified": 21847439,
+        "gzip": 8090197,
+        "largestGzip": 623727
+      }
     },
     "./world-geo": {
       "minified": 171656,
@@ -62,16 +86,34 @@
       "gzip": 409129
     },
     "./divisions-geo": {
-      "minified": 4455644,
-      "gzip": 1076385
+      "minified": 17121,
+      "gzip": 3748,
+      "chunks": {
+        "count": 35,
+        "minified": 4436682,
+        "gzip": 1076101,
+        "largestGzip": 174800
+      }
     },
     "./element": {
-      "minified": 20926764,
-      "gzip": 7506179
+      "minified": 28645,
+      "gzip": 10118,
+      "chunks": {
+        "count": 584,
+        "minified": 22170109,
+        "gzip": 8211717,
+        "largestGzip": 623766
+      }
     },
     "./element/define": {
-      "minified": 20926779,
-      "gzip": 7506318
+      "minified": 28645,
+      "gzip": 10118,
+      "chunks": {
+        "count": 584,
+        "minified": 22170124,
+        "gzip": 8211727,
+        "largestGzip": 623766
+      }
     },
     "./countries/ad": {
       "minified": 1370,
