@@ -1,6 +1,6 @@
 # The source tree
 
-Every file under `src/`, with what it holds. The README's [Architecture](../README.md#architecture) section says how the parts fit; `src/architecture.test.js` checks that this tree names every source file and nothing that is not one.
+Every file under `src/`, with what it holds. The README's [Architecture](../README.md#architecture--構成) section says how the parts fit; `src/architecture.test.js` checks that this tree names every source file and nothing that is not one.
 
 ```text
 src/

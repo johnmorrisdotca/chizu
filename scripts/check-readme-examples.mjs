@@ -15,25 +15,28 @@ import { parts } from "./readme-lint.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pkg = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
-const readme = readFileSync(join(root, "README.md"), "utf8").replace(/\r\n/g, "\n");
+// The README, and the guides its longer examples were moved to.
+const files = ["README.md", ...["features-in-code", "using-chizu", "more-examples", "working-with-maps"].map((name) => `docs/guides/${name}.md`)];
 const work = join(root, ".readme-examples");
 rmSync(work, { recursive: true, force: true });
 mkdirSync(work, { recursive: true });
 
 const blocks = [];
-const readmeParts = parts(readme);
-for (const [index, part] of readmeParts.entries()) {
-  if (part.type !== "code") continue;
-  const [language, ...flags] = part.info.split(/\s+/);
-  if (!["ts", "js", "mjs"].includes(language) || flags.includes("no-check")) continue;
-  const typescript = language === "ts";
-  // A block is a module, so that its `await`s and its names are its own, and each file has the same imports as the block says.
-  const file = join(work, `line-${part.line}.${typescript ? "ts" : "mjs"}`);
-  writeFileSync(file, `${part.body}\nexport {};\n`);
-  let output = readmeParts[index + 1];
-  if (output?.type === "prose" && !output.text.trim()) output = readmeParts[index + 2];
-  const expected = output?.type === "code" && output.info === "text" ? output.body.trimEnd() : null;
-  blocks.push({ file, line: part.line, typescript, run: !flags.includes("no-run"), expected });
+for (const name of files) {
+  const readmeParts = parts(readFileSync(join(root, name), "utf8").replace(/\r\n/g, "\n"));
+  for (const [index, part] of readmeParts.entries()) {
+    if (part.type !== "code") continue;
+    const [language, ...flags] = part.info.split(/\s+/);
+    if (!["ts", "js", "mjs"].includes(language) || flags.includes("no-check")) continue;
+    const typescript = language === "ts";
+    // A block is a module, so that its `await`s and its names are its own, and each file has the same imports as the block says.
+    const file = join(work, `${name.replace(/^.*\//, "").replace(/\.md$/, "")}-line-${part.line}.${typescript ? "ts" : "mjs"}`);
+    writeFileSync(file, `${part.body}\nexport {};\n`);
+    let output = readmeParts[index + 1];
+    if (output?.type === "prose" && !output.text.trim()) output = readmeParts[index + 2];
+    const expected = output?.type === "code" && output.info === "text" ? output.body.trimEnd() : null;
+    blocks.push({ file, line: `${name} line ${part.line}`, typescript, run: !flags.includes("no-run"), expected });
+  }
 }
 // Every export's examples, from its doc comment: a fenced block in each `@example`.
 for (const entry of apiOf()) {
@@ -55,7 +58,7 @@ for (const entry of apiOf()) {
   }
 }
 if (!blocks.length) {
-  console.error("README.md has no ts or js block to run");
+  console.error("the README and its guides have no ts or js block to run");
   process.exit(1);
 }
 
@@ -72,14 +75,14 @@ if (typed.length) {
   const checked = spawnSync(process.execPath, [join(root, "node_modules", "typescript", "bin", "tsc"), "-p", join(work, "tsconfig.json")], { cwd: root, encoding: "utf8" });
   if (checked.status !== 0) {
     failed += 1;
-    const lineOf = (text) => text.replace(/\.readme-examples\/line-(\d+)\.ts\((\d+),(\d+)\)/g, (_, block, row, column) => `README.md:${Number(block) + Number(row)}:${column} (block at line ${block})`);
+    const lineOf = (text) => text.replace(/\.readme-examples\/([\w-]+?)-line-(\d+)\.ts\((\d+),(\d+)\)/g, (_, stem, block, row, column) => `${files.find((name) => name.endsWith(`${stem}.md`))}:${Number(block) + Number(row)}:${column} (block at line ${block})`);
     console.error(`FAIL type check of the README's TypeScript blocks:\n${lineOf(checked.stdout + checked.stderr)}`);
   } else console.log(`ok   ${typed.length} TypeScript block${typed.length === 1 ? "" : "s"} type-check`);
 }
 for (const block of blocks) {
   if (!block.run) continue;
   const ran = spawnSync(process.execPath, [block.file], { cwd: root, encoding: "utf8", timeout: 60_000 });
-  const where = typeof block.line === "number" ? `README.md line ${block.line}` : block.line;
+  const where = block.line;
   if (ran.status !== 0) {
     failed += 1;
     console.error(`FAIL ${where}: the block did not run\n${(ran.stderr || ran.stdout).trim().split("\n").slice(0, 12).join("\n")}`);
