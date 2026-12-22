@@ -154,8 +154,6 @@ Each picture is the real map, drawn by the package and taken from [the demo](htt
 
 [Build a map, locator or quiz embed](https://johnmorrisdotca.github.io/chizu/builder.html). The [embed guide](docs/embeds.md) covers attributes, properties, iframe parameters and event messages. Map/locator embeds support per-place `colors` and `capital="off"`; builder links retain both. See [colours and markers](docs/embeds.md#colours-and-capital-markers).
 
-[Build a map, locator or quiz embed](https://johnmorrisdotca.github.io/chizu/builder.html). The [embed guide](docs/embeds.md) covers attributes, properties, iframe parameters and event messages. Map/locator embeds support per-place `colors` and `capital="off"`; builder links retain both. See [colours and markers](docs/embeds.md#colours-and-capital-markers).
-
 [地図、位置表示、クイズの埋め込みを作る](https://johnmorrisdotca.github.io/chizu/builder.html)。[埋め込みの説明](docs/embeds.md)には、属性、プロパティ、iframe のパラメーター、イベントのメッセージがあります。地図と位置表示の埋め込みは、場所ごとの `colors` と `capital="off"` に対応し、ビルダーのリンクにも残ります。[色と首都の印](docs/embeds.md#colours-and-capital-markers)をご覧ください。
 
 ## Use it in your project / プロジェクトで使う
@@ -292,7 +290,7 @@ true true true
 
 A window is a box in the map's own units. `regionBox` is tight on one shape, `zoomToFit` finds the closest of the ten zoom steps that holds a group, and `loadDivisions` fetches one country's regions only when they are asked for.
 
-窓は地図の単位で表した箱です。`regionBox` は1つの形にぴったり合わせ、`zoomToFit` はまとまりが入る最も近い拡大の段階を10段階から選びます。`loadDivisions` は、求められたときだけ1か国の地域を取得します。
+表示範囲は、地図の単位で表した長方形です。`regionBox` は1つの形にぴったりの範囲を返し、`zoomToFit` はまとまりが入る最も近い拡大の段階を10段階から選びます。`loadDivisions` は、求められたときだけ1か国の地域を取得します。
 
 ```ts
 import { regionBox, zoomToFit } from "@johnmorrisdotca/chizu";
@@ -451,7 +449,7 @@ ES2022 モジュール、ポインターイベント、CSS の `aspect-ratio` �
 
 English and Japanese names, words and demo, and French words for the drawing, the mounted map and the embed. **Japanese: included; not yet reviewed by a native reader. Corrections welcome.** The readings of three places kuni does not have are hand-written, 3 of them (`KANJI_READINGS` in `scripts/data-config.mjs`). To fix a string, use the [issue template](https://github.com/johnmorrisdotca/chizu/issues/new?template=fix-a-translation.md). See [the details](docs/guides/access.md#languages).
 
-名前、言葉、デモは英語と日本語です。描画、置いた地図、埋め込みにはフランス語の言葉もあります。**日本語は入っていますが、母語話者の確認はまだです。直すところがあれば歓迎します**。kuni にない3か所の読みは手で書いたもので、3件あります（`scripts/data-config.mjs` の `KANJI_READINGS`）。文字列を直すときは [issue テンプレート](https://github.com/johnmorrisdotca/chizu/issues/new?template=fix-a-translation.md)を使ってください。[詳しい説明](docs/guides/ja/access.md#言語)もご覧ください。
+名前、言葉、デモは英語と日本語です。描画、置いた地図、埋め込みにはフランス語の言葉もあります。**日本語は入っていますが、母語話者の確認はまだです。直すところがあれば歓迎します**。kuni にない3か所の読みは手書きです（`scripts/data-config.mjs` の `KANJI_READINGS`）。文字列を直すときは [issue テンプレート](https://github.com/johnmorrisdotca/chizu/issues/new?template=fix-a-translation.md)を使ってください。[詳しい説明](docs/guides/ja/access.md#言語)もご覧ください。
 
 ## Roadmap / 今後の予定
 
@@ -484,7 +482,7 @@ Chizu は、ボード、パズル、カード、サイコロのゲームサイ�
 - UmaKuma, a Japanese study app by the same author, for its map sheets and its which-prefecture and which-country questions.
   同じ作者の日本語学習アプリで、地図プリントと、都道府県や国を当てる問題に使っています。
 - **[REST in Pieces](https://github.com/spxis/rest-in-pieces)**, a fake-data REST service, draws `/maps/{code}.svg` with Chizu: any country or region outlined, coloured and with its capital, when Chizu is installed beside it.
-  **偽のデータを返す REST サービス**です。Chizu が一緒にインストールされていると、`/maps/{code}.svg` で国や地域の輪郭を、色と首都付きで描きます。
+  **ダミーデータを返す REST サービス** REST in Pieces は、Chizu が一緒にインストールされていると、`/maps/{code}.svg` で国や地域の輪郭を、色と首都付きで描きます。
 
 Using Chizu in something? Open an *Add my project* issue and we will add you.
 
@@ -604,7 +602,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md). The commands are under [Development](#
 
 Please follow the [code of conduct](./CODE_OF_CONDUCT.md). A way to make the callout placer or a parse of pasted names run for a very long time, or markup that gets out of the drawing, is for the [security policy](./SECURITY.md), not a public issue.
 
-[行動規範](./CODE_OF_CONDUCT.md)を守ってください。番号の配置や貼り付けた名前の解析を非常に長く動かす方法や、描画の外に出るマークアップは、公開の issue ではなく[セキュリティポリシー](./SECURITY.md)に従って知らせてください。
+[行動規範](./CODE_OF_CONDUCT.md)を守ってください。番号の丸の配置や貼り付けた名前の解析がいつまでも終わらなくなる方法や、描画の外に出るマークアップは、公開の issue ではなく[セキュリティポリシー](./SECURITY.md)に従って知らせてください。
 
 ## Changes / 変更履歴
 

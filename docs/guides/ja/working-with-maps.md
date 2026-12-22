@@ -79,7 +79,7 @@ drawChizu(map, {
 });
 ```
 
-結果は文字列なので、サーバー、ビルド処理、メール、`innerHTML` で使えます。地域は `<g class="cz-region" data-code="…">` で、`<title>` と、部分ごとの `<path class="cz-land">` があります。世界地図の継ぎ目をはみ出す窓では、反対側の陸をもう一度描きます。
+結果は文字列なので、サーバー、ビルド処理、メール、`innerHTML` で使えます。地域は `<g class="cz-region" data-code="…">` で、`<title>` と、部分ごとの `<path class="cz-land">` があります。世界地図の継ぎ目をはみ出す表示範囲では、反対側の陸をもう一度描きます。
 
 ## ページで地図を操作する
 
@@ -104,4 +104,4 @@ mount.destroy();
 | 押す | 地域を選びます（もう一度押すと解除） |
 | 矢印キー、`+`、`-`、`0` | 地図にフォーカスがあるとき、移動、拡大縮小、全体表示をします |
 
-`cities`、`cityOptions`、`overlays` は `drawChizu` と同じです（[都市](city-names.md)、[重ね描き](overlays.md)）。`selectable: false` は見るだけの地図にします。クイズ向けです。番号の丸は移動のたびに窓に合わせて置き直し、ボタンの下を避けます。
+`cities`、`cityOptions`、`overlays` は `drawChizu` と同じです（[都市](city-names.md)、[重ね描き](overlays.md)）。`selectable: false` は見るだけの地図にします。クイズ向けです。番号の丸は移動のたびに表示範囲に合わせて置き直し、ボタンの下を避けます。
