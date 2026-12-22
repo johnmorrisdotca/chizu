@@ -58,6 +58,11 @@
       "import": "./dist/mount-entry.js",
       "default": "./dist/mount-entry.js"
     },
+    "./tags": {
+      "types": "./dist/tags-entry.d.ts",
+      "import": "./dist/tags-entry.js",
+      "default": "./dist/tags-entry.js"
+    },
     "./names": {
       "types": "./dist/names-entry.d.ts",
       "import": "./dist/names-entry.js",
