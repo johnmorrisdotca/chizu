@@ -6,10 +6,17 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.4.0] - 2026-12-23
+
 ### Added
 
 - Places by kind, in a new entry, `/tags`: 27 kinds with English and Japanese names (`TAGS`), the kinds of any feature, airport, harbour, country, region or city (`placeTags`), and `findPlaces`, which finds them by code, name or kind, such as "inland waters", "port cities" or "sea passages". No map or layer is loaded by it, and the other entries are unchanged. Islands and coasts have no kind yet: the data does not say which places are either.
   種類で場所を探せるようになりました。新しい入口 `/tags` に、英語と日本語の名前を持つ 27 種類（`TAGS`）、地物・空港・港・国・地域・都市の種類を調べる `placeTags`、コード・名前・種類で探す `findPlaces` があります。他の入口は変わりません。島と海岸の種類は、データで区別できないため、まだありません。
+
+### Changed
+
+- The README is in English and Japanese, and the longer explanations have moved into guides in both languages.
+  README を英語と日本語にし、詳しい説明を英語と日本語のガイドに移しました。
 
 ## [2.3.0] - 2026-12-15
 
