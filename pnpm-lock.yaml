@@ -27,11 +27,11 @@ importers:
         specifier: 2.6.10
         version: 2.6.10
       '@johnmorrisdotca/kazoku-ui':
-        specifier: ^1.4.0
-        version: 1.4.0(esbuild@0.28.2)(marked@18.1.1)(pagefind@1.5.2)(typescript@5.9.3)
+        specifier: ^1.9.0
+        version: 1.9.0(esbuild@0.28.2)(marked@18.1.1)(pagefind@1.5.2)(typescript@5.9.3)
       '@johnmorrisdotca/kuni':
-        specifier: 1.17.2
-        version: 1.17.2
+        specifier: 1.22.0
+        version: 1.22.0
       '@playwright/test':
         specifier: ^1.63.0
         version: 1.63.0
@@ -389,8 +389,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@johnmorrisdotca/kazoku-ui@1.4.0':
-    resolution: {integrity: sha512-9CYszmT7ZZG8YLftbqF6JMLlxBcO3CfbsBIeJedWGTwxVR8exl4WbA1R4vLKgcqBTZLR8NxoRD9QCca6ydlNcA==}
+  '@johnmorrisdotca/kazoku-ui@1.9.0':
+    resolution: {integrity: sha512-Q8Ee066wvrc521uUKaQZO2li/I1c2Ql0kr2t3NvzL++9F26bqrHuojvlgBlGNGFiInHy6thgyW9WRzAlUL+qNA==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -411,8 +411,8 @@ packages:
       typescript:
         optional: true
 
-  '@johnmorrisdotca/kuni@1.17.2':
-    resolution: {integrity: sha512-2Nw1X0ClF7XueotK2qUKJjFQ97NYQItfsHCgQvZvOwWzyuaB9uczIaZO5XHhx9c3lQI2h/rB3DiAQnO/oC0IOg==}
+  '@johnmorrisdotca/kuni@1.22.0':
+    resolution: {integrity: sha512-AiVOLGgP9RlGWoK394Ka/+OBGz2/n1xfCK/iR5IUxz/Tc/NVByhmxsYqQu0o1esJywJBPPzpkMqbh/3nl60hwg==}
     engines: {node: '>=24'}
 
   '@jridgewell/gen-mapping@0.3.13':
@@ -1593,14 +1593,14 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@johnmorrisdotca/kazoku-ui@1.4.0(esbuild@0.28.2)(marked@18.1.1)(pagefind@1.5.2)(typescript@5.9.3)':
+  '@johnmorrisdotca/kazoku-ui@1.9.0(esbuild@0.28.2)(marked@18.1.1)(pagefind@1.5.2)(typescript@5.9.3)':
     optionalDependencies:
       esbuild: 0.28.2
       marked: 18.1.1
       pagefind: 1.5.2
       typescript: 5.9.3
 
-  '@johnmorrisdotca/kuni@1.17.2': {}
+  '@johnmorrisdotca/kuni@1.22.0': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
