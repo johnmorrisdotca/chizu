@@ -23,7 +23,16 @@
     "svg-map",
     "typescript",
     "world-map",
-    "zero-dependencies"
+    "zero-dependencies",
+    "japan-map",
+    "prefectures",
+    "place-search",
+    "地図",
+    "白地図",
+    "日本地図",
+    "世界地図",
+    "地理",
+    "都道府県"
   ],
   "homepage": "https://johnmorrisdotca.github.io/chizu/",
   "repository": {
