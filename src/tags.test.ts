@@ -83,6 +83,14 @@ describe("the kinds of place", () => {
     }
   });
 
+  it("puts right the regions whose Natural Earth word misleads", () => {
+    const held = (iso: string) => placeTags(regions.find((one) => one.iso === iso)!);
+    for (const iso of ["ES-A", "KR-46", "KR-47", "AR-V", "VN-23"]) expect(held(iso), iso).toContain("province");
+    expect(held("KR-46")).not.toContain("city");
+    expect(held("RU-KDA")).toEqual(["subdivision"]);
+    expect(held("CA-NU")).toContain("territory");
+  });
+
   it("finds inland waters, port cities and sea passages as sets", () => {
     const inland = findPlaces(features, "inland waters");
     expect(inland.length).toBeGreaterThan(900);

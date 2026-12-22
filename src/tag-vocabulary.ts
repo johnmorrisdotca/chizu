@@ -49,7 +49,7 @@ export const TAGS = [
     en: "Territory",
     ja: "領土",
     reading: "りょうど",
-    search: { en: ["territories", "dependencies"], ja: ["属領", "ぞくりょう"] },
+    search: { en: ["territories", "dependencies"], ja: ["海外領土", "かいがいりょうど", "属領", "ぞくりょう"] },
   },
   {
     id: "uninhabited-place",
@@ -77,6 +77,7 @@ export const TAGS = [
     en: "State",
     ja: "州",
     reading: "しゅう",
+    parent: "subdivision",
     search: { en: ["states"], ja: ["連邦の州"] },
   },
   {
@@ -84,13 +85,15 @@ export const TAGS = [
     en: "Province",
     ja: "省",
     reading: "しょう",
-    search: { en: ["provinces"], ja: ["行政上の州"] },
+    parent: "subdivision",
+    search: { en: ["provinces"], ja: ["プロビンス"] },
   },
   {
     id: "prefecture",
     en: "Prefecture",
     ja: "県",
     reading: "けん",
+    parent: "subdivision",
     search: { en: ["prefectures"], ja: ["都道府県", "とどうふけん"] },
   },
   {
@@ -98,13 +101,15 @@ export const TAGS = [
     en: "District",
     ja: "区",
     reading: "く",
-    search: { en: ["districts", "counties"], ja: ["行政区", "ぎょうせいく"] },
+    parent: "subdivision",
+    search: { en: ["districts", "counties"], ja: ["郡", "行政区", "ぎょうせいく"] },
   },
   {
     id: "municipality",
     en: "Municipality",
     ja: "市町村",
     reading: "しちょうそん",
+    parent: "subdivision",
     search: { en: ["municipalities", "communes"], ja: ["基礎自治体", "きそじちたい"] },
   },
   {
@@ -128,7 +133,10 @@ export const TAGS = [
     ja: "行政の中心地",
     reading: "ぎょうせいのちゅうしんち",
     parent: "city",
-    search: { en: ["regional capitals", "seats of government"], ja: ["県庁所在地", "けんちょうしょざいち"] },
+    search: {
+      en: ["regional capitals", "seats of government"],
+      ja: ["県庁所在地", "けんちょうしょざいち", "州都", "しゅうと"],
+    },
   },
   {
     id: "airport",
