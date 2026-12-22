@@ -1,15 +1,20 @@
 {
   "name": "@johnmorrisdotca/chizu",
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Chizu 地図 — SVG maps for JavaScript: world and country outlines, 33 countries' regions, English/Japanese names, pan and zoom, insets, geography quizzes and numbered callouts. Zero dependencies.",
   "keywords": [
+    "airports",
     "browser",
     "callouts",
     "choropleth",
+    "countries",
     "country-names",
     "geography",
     "geography-quiz",
+    "geojson",
+    "iso-3166",
     "itsutsu",
+    "japan-map",
     "japanese",
     "javascript",
     "labels",
@@ -20,10 +25,23 @@
     "natural-earth",
     "node",
     "pan-zoom",
+    "prefectures",
+    "projection",
+    "regions",
     "svg-map",
     "typescript",
+    "us-states",
+    "web-component",
     "world-map",
-    "zero-dependencies"
+    "zero-dependencies",
+    "地図",
+    "世界地図",
+    "日本地図",
+    "都道府県",
+    "白地図",
+    "地理",
+    "地理クイズ",
+    "国名"
   ],
   "homepage": "https://johnmorrisdotca.github.io/chizu/",
   "repository": {
@@ -57,6 +75,11 @@
       "types": "./dist/mount-entry.d.ts",
       "import": "./dist/mount-entry.js",
       "default": "./dist/mount-entry.js"
+    },
+    "./tags": {
+      "types": "./dist/tags-entry.d.ts",
+      "import": "./dist/tags-entry.js",
+      "default": "./dist/tags-entry.js"
     },
     "./names": {
       "types": "./dist/names-entry.d.ts",

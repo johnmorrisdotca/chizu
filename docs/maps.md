@@ -1,6 +1,6 @@
 # Notes on the maps
 
-What the README's [Maps](../README.md#maps) section leaves to this page.
+What the README's [Maps](../README.md#maps--地図) section leaves to this page.
 
 **How many regions.** The 33 countries' maps have 1,378 regions in all: among them the 50 states and Washington DC, Canada's 10 provinces and 3 territories, China's 31 provinces and municipalities, Germany's 16 states, Brazil's 27, Mexico's 32, Australia's 10 states and territories, France's 96 départements, India's 36 states and union territories, the United Kingdom's 232 divisions and Japan's 47 prefectures. The dated maps add 34 (`vn-2025`) and 233 (`gb-2025`).
 

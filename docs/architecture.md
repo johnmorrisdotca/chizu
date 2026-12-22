@@ -1,6 +1,6 @@
 # The source tree
 
-Every file under `src/`, with what it holds. The README's [Architecture](../README.md#architecture) section says how the parts fit; `src/architecture.test.js` checks that this tree names every source file and nothing that is not one.
+Every file under `src/`, with what it holds. The README's [Architecture](../README.md#architecture--構成) section says how the parts fit; `src/architecture.test.js` checks that this tree names every source file and nothing that is not one.
 
 ```text
 src/
@@ -58,6 +58,9 @@ src/
 ├── localGeo.ts         GeoJSON on the canvas
 ├── localMarker.ts      a picture placed and cleaned
 ├── localStyle.ts       the city scale's look
+├── tags-entry.ts       the "/tags" entry: the kinds of place
+├── tags.ts             the kinds of each place, and finding places by them
+├── tag-vocabulary.ts   the kinds, with their English and Japanese names and search words
 ├── strings.ts          the words, in English, Japanese and French
 ├── style.ts            the drawing's colours
 ├── draw.ts             a map as SVG text

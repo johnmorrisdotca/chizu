@@ -29,15 +29,18 @@ import { VERSION } from "./version.ts";
 const pkg = JSON.parse(readFileSync("package.json", "utf8"));
 const readme = readFileSync("README.md", "utf8");
 const notice = readFileSync("NOTICE.md", "utf8");
+const referenceGuide = readFileSync("docs/guides/reference.md", "utf8");
+const featuresGuide = readFileSync("docs/guides/features-in-code.md", "utf8");
+const workingGuide = readFileSync("docs/guides/working-with-maps.md", "utf8");
 const config = readFileSync("scripts/data-config.mjs", "utf8");
 const configNames = readFileSync("scripts/data-config/names.mjs", "utf8");
 
-/** A README section's text, from its heading to the next heading of the same level. */
-const section = (heading) => {
-  const from = readme.indexOf(`\n## ${heading}\n`);
-  if (from < 0) throw new Error(`no “## ${heading}” in the README`);
-  const next = readme.indexOf("\n## ", from + 5);
-  return readme.slice(from, next < 0 ? undefined : next);
+/** A section's text, from its heading (English, or English / Japanese) to the next heading of the same level. */
+const section = (heading, text = readme) => {
+  const from = text.search(new RegExp(`\n## ${heading}(?: / [^\n]*)?\n`));
+  if (from < 0) throw new Error(`no “## ${heading}” section`);
+  const next = text.indexOf("\n## ", from + 5);
+  return text.slice(from, next < 0 ? undefined : next);
 };
 
 /** The cells of every table row in a piece of text, header and rule rows left out. */
@@ -67,7 +70,8 @@ describe("the documents", () => {
   it("name every package entry in the README or its linked map-resource catalogue, and no other", () => {
     const catalogue = readFileSync("docs/guides/map-resources.md", "utf8");
     expect(readme).toContain("docs/guides/map-resources.md");
-    const documented = readme + catalogue;
+    expect(readme).toContain("docs/guides/reference.md");
+    const documented = readme + catalogue + referenceGuide;
     const named = [...documented.matchAll(/`(@johnmorrisdotca\/chizu(?:\/[a-z<>/-]+)?)`/g)].map((match) => match[1]);
     for (const key of Object.keys(pkg.exports).filter((one) => one !== ".")) {
       const entry = `${pkg.name}/${key.slice(2).replace("*", key.includes("countries") || key.includes("divisions") ? "<code>" : key.includes("features") ? "<map>" : "*")}`;
@@ -148,7 +152,7 @@ describe("the README's promises", () => {
     const [light, dark] = parts(CHIZU_STYLE, ".chizu {", ':root[data-theme="dark"] .chizu {');
     const [mapLight, mapDark] = parts(CHIZU_MAP_STYLE, ".chizu-map {", ':root[data-theme="dark"] .chizu-map {');
     const table = Object.fromEntries(
-      rows(section("Theming"))
+      rows(section("Theming", referenceGuide))
         .filter((row) => row[0].startsWith("`--"))
         .map((row) => [row[0].replace(/`/g, ""), row]),
     );
@@ -163,7 +167,7 @@ describe("the README's promises", () => {
   });
 
   it("states the limits as the code has them", () => {
-    const limits = section("Limits");
+    const limits = section("Limits", referenceGuide);
     expect(limits).toContain(`ten steps, ${MAP_ZOOM_LEVELS[0]}× to ${MAP_ZOOM_LEVELS.at(-1)}×`);
     expect(MAP_ZOOM_LEVELS).toHaveLength(10);
     expect(limits).toContain(
@@ -232,16 +236,16 @@ describe("the README's promises", () => {
     expect(readme).toContain(
       `// { target: "FR", choices: ${JSON.stringify(question.choices).replace(/","/g, '", "')}, answerIndex: ${question.answerIndex} }`,
     );
-    expect(readme).toContain(
+    expect(workingGuide).toContain(
       `// ${JSON.stringify(pickDistractors(world, "DE", { count: 3 })).replace(/","/g, '", "')}: its neighbours first`,
     );
-    expect(readme).toContain(
+    expect(workingGuide).toContain(
       `// ${JSON.stringify(pickDistractors(world, "JP", { count: 3 })).replace(/","/g, '", "')}: nothing touches Japan`,
     );
     const [x, y] = projectPoint(world, 139.69, 35.69);
-    expect(readme).toContain(`is Tokyo on the world's canvas, \`[${x.toFixed(1)}, ${y.toFixed(1)}]\``);
+    expect(workingGuide).toContain(`is Tokyo on the world's canvas, \`[${x.toFixed(1)}, ${y.toFixed(1)}]\``);
     const [saoX, saoY] = projectPoint(world, -46.63, -23.55);
-    expect(readme).toContain(`[ ${saoX.toFixed(1)}, ${saoY.toFixed(1)} ]`);
+    expect(featuresGuide).toContain(`[ ${saoX.toFixed(1)}, ${saoY.toFixed(1)} ]`);
     const [first] = layoutCallouts(world, { codes: ["JP", "BR", "EG", "AU"], radiusRatio: 0.02 });
     const r1 = (n) => String(Math.round(n * 10) / 10);
     expect(readme).toContain(
@@ -255,7 +259,7 @@ describe("the README's promises", () => {
       codes: ["BR", "FR"],
       missing: ["Narnia"],
     });
-    expect(readme).toContain("{ codes: [ 'BR', 'FR' ], missing: [ 'Narnia' ] }");
+    expect(featuresGuide).toContain("{ codes: [ 'BR', 'FR' ], missing: [ 'Narnia' ] }");
   });
 
   it("credits the globe's label points and short Japanese names in NOTICE.md", () => {

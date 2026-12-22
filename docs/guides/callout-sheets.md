@@ -20,4 +20,4 @@ console.log(spots.map(spot=>[spot.code,spot.number]),calloutFaults(spots.map(spo
 
 The polishing pass searches for a better layout and can take longer than a live preview. Choose `polish:true` when preparing the final sheet. Circles can overlap or cover land when the map is crowded. Reduce the selected set or enlarge the window to give them more space.
 
-The [README examples](../../README.md#number-twenty-places-for-a-printed-sheet) and preserved [framing guide](../framing-a-map.md) explain the native geometry. The SVG output can carry its style for printing or saving.
+The [README examples](../../README.md#number-twenty-places-for-a-printed-sheet--印刷用に20か所へ番号を付ける) and preserved [framing guide](../framing-a-map.md) explain the native geometry. The SVG output can carry its style for printing or saving.
