@@ -19,6 +19,10 @@
         "largestGzip": 623727
       }
     },
+    "./tags": {
+      "minified": 14548,
+      "gzip": 4968
+    },
     "./names": {
       "minified": 56988,
       "gzip": 10761

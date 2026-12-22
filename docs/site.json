@@ -22,6 +22,10 @@
       "en": "Interactive maps",
       "ja": "操作できる地図"
     },
+    "./tags": {
+      "en": "Places by kind",
+      "ja": "種類で場所を探す"
+    },
     "./names": {
       "en": "Country names and groups",
       "ja": "国名とグループ"
