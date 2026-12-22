@@ -14,14 +14,14 @@
       "gzip": 10086,
       "chunks": {
         "count": 582,
-        "minified": 21926701,
-        "gzip": 8118890,
+        "minified": 21926967,
+        "gzip": 8118940,
         "largestGzip": 623727
       }
     },
     "./names": {
       "minified": 56988,
-      "gzip": 10762
+      "gzip": 10761
     },
     "./cities": {
       "minified": 611309,
@@ -50,8 +50,8 @@
       "gzip": 10090,
       "chunks": {
         "count": 579,
-        "minified": 21872580,
-        "gzip": 8096652,
+        "minified": 21872846,
+        "gzip": 8096702,
         "largestGzip": 623727
       }
     },
@@ -72,8 +72,8 @@
       "gzip": 10090,
       "chunks": {
         "count": 579,
-        "minified": 21847439,
-        "gzip": 8090197,
+        "minified": 21847705,
+        "gzip": 8090247,
         "largestGzip": 623727
       }
     },
@@ -91,7 +91,7 @@
       "chunks": {
         "count": 35,
         "minified": 4436682,
-        "gzip": 1076101,
+        "gzip": 1076096,
         "largestGzip": 174800
       }
     },
@@ -100,8 +100,8 @@
       "gzip": 10118,
       "chunks": {
         "count": 584,
-        "minified": 22170109,
-        "gzip": 8211717,
+        "minified": 22170375,
+        "gzip": 8211767,
         "largestGzip": 623766
       }
     },
@@ -110,8 +110,8 @@
       "gzip": 10118,
       "chunks": {
         "count": 584,
-        "minified": 22170124,
-        "gzip": 8211727,
+        "minified": 22170390,
+        "gzip": 8211776,
         "largestGzip": 623766
       }
     },
@@ -1269,7 +1269,7 @@
     },
     "./divisions/vn": {
       "minified": 146137,
-      "gzip": 52580
+      "gzip": 52577
     },
     "./divisions/vn-2025": {
       "minified": 120589,
@@ -2372,8 +2372,8 @@
       "gzip": 10954
     },
     "./features/divisions-nz": {
-      "minified": 56502,
-      "gzip": 20141
+      "minified": 56768,
+      "gzip": 20194
     },
     "./features/divisions-pe": {
       "minified": 47924,
