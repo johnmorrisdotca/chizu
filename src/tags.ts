@@ -91,7 +91,7 @@ const TYPE_TAGS: Readonly<Record<string, ChizuTagId>> = {
   territory: "territory",
   "union territory": "territory",
   "federal territory": "territory",
-  "national territory": "territory",
+  "national territory": "province",
 };
 
 /**
@@ -122,6 +122,15 @@ export type ChizuTaggable = {
   readonly reading?: string;
 };
 
+/** Regions Natural Earth's word misleads on, by the start of their ISO code and that word, with the word that is right. */
+const TYPE_FIXES: readonly (readonly [string, string, string])[] = [
+  ["ES-", "autonomous community", "province"],
+  ["KR-46", "metropolitan city", "province"],
+  ["KR-47", "metropolitan city", "province"],
+  ["RU-", "territory", ""],
+  ["VN-", "region", "province"],
+];
+
 const ALL: readonly ChizuTag[] = TAGS;
 const PARENTS = new Map(ALL.flatMap((tag) => (tag.parent === undefined ? [] : [[tag.id, tag.parent] as const])));
 
@@ -146,7 +155,8 @@ function ownTags(place: ChizuTaggable): readonly ChizuTagId[] {
   if (place.iso3 !== undefined && place.iso === undefined && place.type === undefined)
     return countryTags(place.code ?? "");
   const tags: ChizuTagId[] = ["subdivision"];
-  for (const word of place.type?.split("|") ?? []) {
+  const fix = TYPE_FIXES.find(([iso, type]) => place.type === type && place.iso?.startsWith(iso));
+  for (const word of (fix?.[2] ?? place.type)?.split("|") ?? []) {
     const tag = TYPE_TAGS[word];
     if (tag !== undefined) tags.push(tag);
   }
