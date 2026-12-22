@@ -18,7 +18,7 @@ test("the shared builder previews all three makers and writes every host format"
       await expect(page.locator('[data-testid="bld-embed"] [part="code"]')).not.toHaveText("");
     }
   }
-  await page.locator("header kazoku-menu.fam-menu button.opener").click();
+  await page.locator("kazoku-language-picker .opener").click();
   await page.locator('kazoku-language-picker button[data-v="ja"]').click();
   await page.keyboard.press("Escape");
   await expect(page.locator("#bld-maker-says")).toContainText("問題");

@@ -26,11 +26,11 @@ for (const path of ["/", "/builder.html"]) {
     const docs = page.locator('[data-say="pageDocs"]');
     await expect(docs).toHaveText("ドキュメント");
     await expect(docs).toHaveAttribute("href", "docs/ja/index.html");
-    await page.locator("header kazoku-menu.fam-menu button.opener").click();
+    await page.locator("kazoku-language-picker .opener").click();
     await page.locator('kazoku-language-picker button[data-v="en"]').click();
     await page.keyboard.press("Escape");
     await expect(docs).toHaveAttribute("href", "docs/index.html");
-    await page.locator("header kazoku-menu.fam-menu button.opener").click();
+    await page.locator("kazoku-language-picker .opener").click();
     await page.locator('kazoku-language-picker button[data-v="ja"]').click();
     await page.keyboard.press("Escape");
     await docs.click();
@@ -47,7 +47,7 @@ test("API anchors lead through a reference and back to the native table", async 
   await page.locator("#main-focusRegionFit h3 a").click();
   await expect(page.locator("h1")).toContainText("focusRegionFit");
   await expect(page.locator("main")).toContainText("map");
-  await page.locator("header kazoku-menu.fam-menu button.opener").click();
+  await page.locator("header .lang-opener").click();
   await page.locator('header .lang a[data-lang="ja"]').click();
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
   await page.getByRole("link", { name: "デモ", exact: true }).click();

@@ -51,7 +51,7 @@ describe("the family template", () => {
     for (const group of FAMILY_GROUPS) {
       expect(group.members).toEqual([...group.members].sort());
       expect(footer).toContain(`data-say="family_${group.id}"`);
-      expect(familyReadmeBlock(id)).toContain(`**${group.en}**`);
+      expect(familyReadmeBlock(id)).toContain(`**${group.en === group.ja ? group.en : `${group.en} / ${group.ja}`}**`);
       expect(group.ja).toMatch(/\S/);
     }
     expect(footer).toContain('href="https://spxis.github.io/rest-in-pieces/"');
