@@ -1,6 +1,6 @@
 /*
  * WRITTEN BY scripts/build-data.mjs, NEVER BY HAND: run `pnpm data` to make it again.
- * The named features of New Zealand (divisions-nz): 4 seas, 19 lakes, 51 rivers, 5 landforms, 5 peaks, 15 capitals and seats.
+ * The named features of New Zealand (divisions-nz): 4 seas, 19 lakes, 51 rivers, 5 landforms, 5 peaks, 16 capitals and seats.
  * Natural Earth is in the public domain (naturalearthdata.com); Wikidata's names are CC0. See NOTICE.md.
  */
 import type { ChizuFeatureLayer } from "../../types.ts";
@@ -13,7 +13,7 @@ import type { ChizuFeatureLayer } from "../../types.ts";
  * ```ts
  * import layer from "@johnmorrisdotca/chizu/features/divisions-nz";
  * console.log(layer.map, layer.features.length);
- * // divisions-nz 99
+ * // divisions-nz 100
  * ```
  */
 const layer: ChizuFeatureLayer = {
@@ -1262,6 +1262,19 @@ const layer: ChizuFeatureLayer = {
       path: "",
       bbox: [378.6, 684.5, 378.6, 684.5],
       centroid: [378.6, 684.5],
+      neighbors: [],
+    },
+    {
+      code: "seat-NZ-TKI",
+      kind: "seat",
+      group: "capitals",
+      name: "Stratford",
+      nameJa: "ストラトフォード",
+      reading: "ストラトフォード",
+      rank: 5,
+      path: "",
+      bbox: [447.6, 524.3, 447.6, 524.3],
+      centroid: [447.6, 524.3],
       neighbors: [],
     },
     {
