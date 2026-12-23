@@ -33,6 +33,7 @@ const STYLE = `${localStyle}
 .wrap{display:grid;gap:8px;min-width:0;background:Canvas;color:CanvasText;padding:12px;border-radius:12px;box-sizing:border-box}.wrap .map .czm-controls{display:flex;gap:6px}.map{min-width:0}.choose,button{min-height:44px;font:inherit;border:1px solid currentColor;border-radius:8px;background:Canvas;color:CanvasText;padding:8px;box-sizing:border-box;max-width:100%}.choose{width:100%}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}p{margin:0;line-height:1.4}.result{min-height:1.4em}button:focus-visible,select:focus-visible{outline:3px solid #b5452c;outline-offset:2px}
 .cz-tone-data-0 .cz-land{fill:#eff3ff}.cz-tone-data-1 .cz-land{fill:#bdd7e7}.cz-tone-data-2 .cz-land{fill:#6baed6}.cz-tone-data-3 .cz-land{fill:#3182bd}.cz-tone-data-4 .cz-land{fill:#08519c}.locator-pin{fill:#b5452c;stroke:#fff;stroke-width:2;vector-effect:non-scaling-stroke;pointer-events:none}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+:where(button,select,summary,label,input[type=range],input[type=checkbox],input[type=radio],[role=button],[role=tab]){-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 `;
 
 /** Options that require host code rather than an HTML attribute. The existing mounted-map options stay available.
