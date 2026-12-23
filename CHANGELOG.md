@@ -6,6 +6,13 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.4.1] - 2026-12-23
+
+### Fixed
+
+- Buttons, tabs and other controls are no longer selected as text when they are pressed or dragged.
+  ボタンやタブなどを押したりドラッグしたりしても、文字が選択されなくなりました。
+
 ## [2.4.0] - 2026-12-23
 
 ### Added

@@ -1,6 +1,6 @@
 {
   "name": "@johnmorrisdotca/chizu",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "description": "Chizu 地図 — SVG maps for JavaScript: world and country outlines, 33 countries' regions, English/Japanese names, pan and zoom, insets, geography quizzes and numbered callouts. Zero dependencies.",
   "keywords": [
     "airports",
@@ -3115,7 +3115,7 @@
     "@angular/platform-browser": "^22.2.4",
     "@axe-core/playwright": "4.14.1",
     "@biomejs/biome": "2.6.10",
-    "@johnmorrisdotca/kazoku-ui": "^1.10.1",
+    "@johnmorrisdotca/kazoku-ui": "^1.10.2",
     "@johnmorrisdotca/kuni": "1.23.0",
     "@playwright/test": "^1.63.0",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
