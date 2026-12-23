@@ -75,7 +75,7 @@ export const JOINED_OUTLINES = { SO: ["SOL"], CY: ["CYN", "CNM"] };
  * version: the package itself imports nothing of kuni's, and a newer kuni changes chizu's names only when this pin
  * and the data are moved together.
  */
-export const KUNI = { package: "@johnmorrisdotca/kuni", version: "1.22.0" };
+export const KUNI = { package: "@johnmorrisdotca/kuni", version: "1.23.0" };
 
 /**
  * How far the longitude-and-latitude files (`divisions-geo/<code>`, `world-geo-detail`) are simplified: the most, in

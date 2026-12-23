@@ -2,7 +2,7 @@
  * WRITTEN BY scripts/build-data.mjs, NEVER BY HAND: run `pnpm data` to make it again.
  * Every country Natural Earth 5.1.2 draws at 1:50m and 15 cut from its other files (253 in all): its
  * names in English and Japanese, which continent it is in, and which of the maps has it. The names, readings, continents
- * and three-letter codes are kuni's (@johnmorrisdotca/kuni 1.22.0), which are Unicode CLDR's and Wikidata's: see NOTICE.md.
+ * and three-letter codes are kuni's (@johnmorrisdotca/kuni 1.23.0), which are Unicode CLDR's and Wikidata's: see NOTICE.md.
  */
 import type { ChizuCountry, ChizuGroup } from "../types.ts";
 
@@ -3372,7 +3372,7 @@ export const CHIZU_SOURCE = {
   names: {
     name: "kuni",
     package: "@johnmorrisdotca/kuni",
-    version: "1.22.0",
+    version: "1.23.0",
     licence: "MIT; its names are Unicode CLDR's (Unicode-3.0) and Wikidata's (CC0)",
   },
   ons: {
