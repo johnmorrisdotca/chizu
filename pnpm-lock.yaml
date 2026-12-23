@@ -27,11 +27,11 @@ importers:
         specifier: 2.6.10
         version: 2.6.10
       '@johnmorrisdotca/kazoku-ui':
-        specifier: ^1.10.0
-        version: 1.10.0(esbuild@0.28.2)(marked@18.1.1)(pagefind@1.5.2)(typescript@5.9.3)
+        specifier: ^1.10.1
+        version: 1.10.1(esbuild@0.28.2)(marked@18.1.1)(pagefind@1.5.2)(typescript@5.9.3)
       '@johnmorrisdotca/kuni':
-        specifier: 1.22.0
-        version: 1.22.0
+        specifier: 1.23.0
+        version: 1.23.0
       '@playwright/test':
         specifier: ^1.63.0
         version: 1.63.0
@@ -389,8 +389,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@johnmorrisdotca/kazoku-ui@1.10.0':
-    resolution: {integrity: sha512-vPezTQfaE17PTzcv4m96e+2ENqJlGiCFbtthG/PwpSWZIyNLJrUBR75GSA2dSIEcaf/c+JaNZeLe5j9t2sY1wA==}
+  '@johnmorrisdotca/kazoku-ui@1.10.1':
+    resolution: {integrity: sha512-MRfI0C+yYnCuIdk37Dv3VEa5wabVXyi922Ngg7YpzwSbi+Hy6cJXMhoO4w3/ifq/WXF2V2lm0kWmcyedxGdmpw==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
@@ -411,8 +411,8 @@ packages:
       typescript:
         optional: true
 
-  '@johnmorrisdotca/kuni@1.22.0':
-    resolution: {integrity: sha512-AiVOLGgP9RlGWoK394Ka/+OBGz2/n1xfCK/iR5IUxz/Tc/NVByhmxsYqQu0o1esJywJBPPzpkMqbh/3nl60hwg==}
+  '@johnmorrisdotca/kuni@1.23.0':
+    resolution: {integrity: sha512-LIVCHHW4L8sUrZTSLY1XTSxNV/RR0XTk2y31s+NiTxA83MIbDNjmTckls2zjHgX4/+4CeJNeY+OgYISkDjRjNA==}
     engines: {node: '>=24'}
 
   '@jridgewell/gen-mapping@0.3.13':
@@ -1593,14 +1593,14 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@johnmorrisdotca/kazoku-ui@1.10.0(esbuild@0.28.2)(marked@18.1.1)(pagefind@1.5.2)(typescript@5.9.3)':
+  '@johnmorrisdotca/kazoku-ui@1.10.1(esbuild@0.28.2)(marked@18.1.1)(pagefind@1.5.2)(typescript@5.9.3)':
     optionalDependencies:
       esbuild: 0.28.2
       marked: 18.1.1
       pagefind: 1.5.2
       typescript: 5.9.3
 
-  '@johnmorrisdotca/kuni@1.22.0': {}
+  '@johnmorrisdotca/kuni@1.23.0': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
