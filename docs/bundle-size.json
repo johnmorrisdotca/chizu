@@ -28,13 +28,13 @@
       "gzip": 10761
     },
     "./cities": {
-      "minified": 611309,
-      "gzip": 210345,
+      "minified": 611457,
+      "gzip": 210404,
       "chunks": {
         "count": 249,
-        "minified": 5524811,
-        "gzip": 1960106,
-        "largestGzip": 188161
+        "minified": 5561367,
+        "gzip": 1969966,
+        "largestGzip": 188193
       }
     },
     "./airports": {
