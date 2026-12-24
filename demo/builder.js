@@ -38,7 +38,7 @@ const words = {
   ja: {
     ...FAMILY_EMBED_BUILDER_WORDS.ja,
     pageDocs: "ドキュメント",
-    pageApi: "API（英語）",
+    pageApi: "API",
     pitch: "地図、場所の表示、地理クイズを選んで、ページに埋め込むコードをコピーできます。",
     name: "「地図」は英語の map に当たる日本語です。",
     nameLink: "名前について",
