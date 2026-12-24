@@ -36,7 +36,7 @@ describe("the family template", () => {
 
   it("lists every package of the family, in order, each with its Japanese name and a line on it", () => {
     for (const one of FAMILY) {
-      expect(one.name, one.id).toBe(({ "address-plus": "Address Plus", "michroma-jp": "Microma JP", "rest-in-pieces": "REST in Pieces" })[one.id] ?? one.id.split("-").map((word) => word[0].toUpperCase() + word.slice(1)).join(" "));
+      expect(one.name, one.id).toBe(({ "address-plus": "Address Plus", "michroma-jp": "Microma JP", "rest-in-pieces": "REST in Pieces", "sumilabu-client": "SumiLabu Client" })[one.id] ?? one.id.split("-").map((word) => word[0].toUpperCase() + word.slice(1)).join(" "));
       expect(one.kana, one.id).toMatch(/\S/);
       expect(FAMILY_PITCH[one.id], one.id).toMatch(/^(?:Japanese |[^A-Z.]).*[^.]$/);
     }
