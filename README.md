@@ -463,6 +463,8 @@ The engine, generated resources and browser layers are explained in the [archite
 
 計算部分、生成したデータ、ブラウザー向けの層の仕組みは[構成の説明](docs/guides/architecture.md)にあります。ソース一覧とビルドの説明もそこにあります。
 
+<a name="the-name"></a>
+
 ## The name / 名前の由来
 
 *Chizu* (地図) is Japanese for "map": the everyday word, read ちず, as in 世界地図 (*sekai chizu*), a map of the world. It is written with 地, "ground", and 図, "diagram", and said in two beats, *chi-zu*. A map here is what it is in the word: a picture of the ground. ([Wiktionary: 地図](https://en.wiktionary.org/wiki/地図), which gives ちず as "map".)
