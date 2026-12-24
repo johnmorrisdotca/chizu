@@ -79,10 +79,12 @@ main {
 }
 
 /* Keep navigation width stable across languages. */
-header nav a[data-say="pageDocs"] {
-  inline-size: 8rem;
-  justify-content: center;
-  flex: none;
+@media (width < 1000px) {
+  header nav a[data-say="pageDocs"] {
+    inline-size: 8rem;
+    justify-content: center;
+    flex: none;
+  }
 }
 /* On a narrow window the links always take one row and the two buttons the next, so neither language wraps on its own. */
 @media (max-width: 599px) {
@@ -94,5 +96,11 @@ header nav a[data-say="pageDocs"] {
   header nav kazoku-language-picker,
   header nav kazoku-menu {
     order: 2;
+  }
+}
+/* The words get the room of the longer language, so the header is the same height in English and Japanese. */
+@media (min-width: 1000px) {
+  header .intro {
+    min-height: 6.75rem;
   }
 }
