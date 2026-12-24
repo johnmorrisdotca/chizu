@@ -437,3 +437,13 @@ header nav a[data-say="pageDocs"] {
     min-height: 9.5rem;
   }
 }
+@media (min-width: 1000px) {
+  header .intro {
+    min-height: 11rem;
+  }
+}
+@media (min-width: 1080px) {
+  header .intro {
+    min-height: 9.5rem;
+  }
+}

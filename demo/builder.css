@@ -96,3 +96,9 @@ header nav a[data-say="pageDocs"] {
     order: 2;
   }
 }
+/* The words get the room of the longer language, so the header is the same height in English and Japanese. */
+@media (min-width: 1000px) {
+  header .intro {
+    min-height: 6.75rem;
+  }
+}
