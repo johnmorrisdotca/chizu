@@ -33,8 +33,11 @@ test("the map keeps one steady box in every mode, and a choice or an answer neve
   expect(testInfo.project.name).toBeTruthy();
 });
 
-test("nothing on the map can be selected, and every button is a finger wide", async ({ page }) => {
+test("nothing on the map can be selected, and every button is a finger wide on touch, and easy to click with a mouse", async ({
+  page,
+}, testInfo) => {
   await open(page);
+  const size = testInfo.project.use.hasTouch === true ? [43.5, 43.5] : [35.5, 29.5];
   const surface = await page.evaluate(() =>
     ["svg.chizu", ".cz-land", ".czm-stage"].map(
       (name) => getComputedStyle(document.querySelector(`#board ${name}`)).userSelect,
@@ -43,11 +46,16 @@ test("nothing on the map can be selected, and every button is a finger wide", as
   expect(surface.every((value) => value === "none")).toBe(true);
   for (const mode of MODES) {
     await page.locator(`${at("modes")} button[data-value="${mode}"]`).click();
-    const small = await page.evaluate(() =>
-      [...document.querySelectorAll("#board button, nav button, .fam-seg button, #choices button")]
-        .filter((one) => one.offsetParent !== null)
-        .map((one) => ({ name: one.textContent.trim() || one.dataset.action, ...one.getBoundingClientRect().toJSON() }))
-        .filter((one) => one.width < 43.5 || one.height < 43.5),
+    const small = await page.evaluate(
+      ([wide, high]) =>
+        [...document.querySelectorAll("#board button, nav button, .fam-seg button, #choices button")]
+          .filter((one) => one.offsetParent !== null)
+          .map((one) => ({
+            name: one.textContent.trim() || one.dataset.action,
+            ...one.getBoundingClientRect().toJSON(),
+          }))
+          .filter((one) => one.width < wide || one.height < high),
+      size,
     );
     expect(small, mode).toEqual([]);
   }

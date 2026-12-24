@@ -421,3 +421,19 @@ header nav a[data-say="pageDocs"] {
 #city-status {
   min-height: 1.5em;
 }
+/* The words get the room of the longer language, so the header is the same height in English and Japanese. */
+@media (max-width: 429px) {
+  header .intro {
+    min-height: 15.5rem;
+  }
+}
+@media (max-width: 359px) {
+  header .intro {
+    min-height: 17rem;
+  }
+}
+@media (min-width: 700px) and (max-width: 999px) {
+  header .intro {
+    min-height: 9.5rem;
+  }
+}
