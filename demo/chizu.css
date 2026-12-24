@@ -397,10 +397,12 @@ select.fam-field {
 }
 
 /* Keep navigation width stable across languages. */
-header nav a[data-say="pageDocs"] {
-  inline-size: 8rem;
-  justify-content: center;
-  flex: none;
+@media (width < 1000px) {
+  header nav a[data-say="pageDocs"] {
+    inline-size: 8rem;
+    justify-content: center;
+    flex: none;
+  }
 }
 /* The city scale: a drawing on the family's felt, as the map is. */
 #city-board {
