@@ -86,6 +86,13 @@ header nav a[data-say="pageDocs"] {
 }
 /* On a narrow window the links always take one row and the two buttons the next, so neither language wraps on its own. */
 @media (max-width: 599px) {
-  header nav::after { content: ""; flex-basis: 100%; order: 1; }
-  header nav kazoku-language-picker, header nav kazoku-menu { order: 2; }
+  header nav::after {
+    content: "";
+    flex-basis: 100%;
+    order: 1;
+  }
+  header nav kazoku-language-picker,
+  header nav kazoku-menu {
+    order: 2;
+  }
 }
