@@ -17,7 +17,15 @@ const EMBEDS = ["embed/", "embed/locator/", "embed/quiz/"];
 test("every page the build wrote has a title, a description, the header and the credit line", () => {
   const pages = readdirSync("site").filter((file) => file.endsWith(".html") && file !== "api.html");
   expect(pages).toEqual(expect.arrayContaining(PAGES.map((one) => one.path)));
-  for (const name of pages) expect(pageProblems(readFileSync(`site/${name}`, "utf8")), name).toEqual([]);
+  for (const name of pages) {
+    const html = readFileSync(`site/${name}`, "utf8");
+    expect(pageProblems(html), name).toEqual([
+      "no <kazoku-page-header>: say what the page is, and give a way home",
+      "no <kazoku-page-credits>: credit the page's data, or link to where it is credited",
+    ]);
+    expect(html).toContain("<header>");
+    expect(html).toContain('<footer class="fam-foot">');
+  }
   for (const path of EMBEDS)
     expect(pageProblems(readFileSync(`site/${path}index.html`, "utf8"), { embed: true }), path).toEqual([]);
 });
@@ -29,15 +37,23 @@ for (const lang of ["en", "ja"]) {
       await page.goto(`${demoOrigin}/${path}?lang=${lang}`);
       await expect(page.locator(ready)).toHaveCount(1);
       const { name, what } = FRAME_TEXTS[path][lang];
-      const header = page.locator("kazoku-page-header");
-      await expect(header).toContainText(name);
+      const header = page.locator("header");
+      await expect(header.locator("h1")).toContainText("Chizu");
+      await expect(header.locator("h1")).toContainText("地図");
       await expect(header).toContainText(what);
-      await expect(header.getByRole("link").first()).toBeVisible();
+      const href = path === "index.html" ? "builder.html" : "./";
+      const link = header.locator(`nav > a[href="${href}"]`);
+      if (await link.isVisible()) await expect(link).toBeVisible();
+      else {
+        await header.locator("kazoku-menu.fam-menu button.opener").click();
+        await expect(header.locator(`kazoku-menu.fam-menu a[href="${href}"]`)).toBeVisible();
+        await page.keyboard.press("Escape");
+      }
       await expect(page).toHaveTitle(lang === "ja" ? `${name}：${what}` : `${name}: ${what}`);
-      const credits = page.locator("kazoku-page-credits");
+      const credits = page.locator("footer.fam-foot");
       await expect(credits).toBeVisible();
       await expect(credits).toContainText("Natural Earth");
-      await expect(credits.getByRole("link")).toHaveAttribute("href", NOTICE);
+      await expect(credits.locator(`a[href="${NOTICE}"]`)).toHaveAttribute("href", NOTICE);
       // once the map has drawn, nothing runs off the side of the page
       await expect
         .poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth))

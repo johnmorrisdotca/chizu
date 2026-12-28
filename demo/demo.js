@@ -294,9 +294,9 @@ if (state.mode === "explore" && regionOf(params.get("select"))) choosePlace(para
 host.dataset.ready = "true";
 
 function docsLink() {
-  document
-    .querySelector('[data-say="pageDocs"]')
-    ?.setAttribute("href", language.lang === "ja" ? "docs/ja/index.html" : "docs/index.html");
+  for (const link of document.querySelectorAll('header [data-say="pageDocs"]')) {
+    link.setAttribute("href", language.lang === "ja" ? "docs/ja/index.html" : "docs/index.html");
+  }
 }
 docsLink();
 live.refreshCity = initCity({ say, language, seg, remember, params });

@@ -1,4 +1,9 @@
 {
+  "credits": {
+    "en": "Outlines and feature names from Natural Earth (public domain); country names from kuni (Unicode CLDR) and Wikidata.",
+    "ja": "輪郭と地物の名前はNatural Earth（パブリックドメイン）、国名はkuni（Unicode CLDR）とWikidataのものです。",
+    "href": "https://github.com/johnmorrisdotca/chizu/blob/main/NOTICE.md"
+  },
   "job": "SVG maps for JavaScript",
   "pitch": {
     "en": "Draw SVG maps of the world, its 253 countries and the regions of 33 of them, frame them, place numbered callouts and build geography quizzes, with names in English and Japanese today (Spanish, German and Chinese are planned).",

@@ -14,6 +14,7 @@ test("the code loads the map in view and mounts it, and follows the part and the
   await expect(code).toContainText("mount.show(part)");
   await page.locator(`${at("modes")} button[data-value="callouts"]`).click();
   await expect(code).toContainText("callouts:");
+  await page.locator("#tab-use").click();
   await page.locator(`${at("code-kind")} button[data-value="draw"]`).click();
   await expect(code).toContainText("drawChizu(map, {");
   await expect(code).toContainText("box: groupBox(map, part, 4 / 3)");
@@ -24,6 +25,7 @@ test("the code loads the map in view and mounts it, and follows the part and the
 
 test("the code runs: drawn with the package it names, it makes the map", async ({ page }) => {
   await open(page, "?part=Shikoku");
+  await page.locator("#tab-use").click();
   await page.locator(`${at("code-kind")} button[data-value="draw"]`).click();
   const code = await page.locator(at("code")).textContent();
   const svg = await page.evaluate(async (source) => {
@@ -47,6 +49,7 @@ test("the code runs: drawn with the package it names, it makes the map", async (
 
 test("the copy button copies the code, and says so", async ({ page }) => {
   await open(page);
+  await page.locator("#tab-use").click();
   await page.locator(at("copy-code")).click();
   await expect(page.locator(at("copy-code"))).toHaveText("Copied");
 });

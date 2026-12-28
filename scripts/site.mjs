@@ -10,8 +10,9 @@ import {
   familyHead,
   familyHeader,
   familyUnreviewed,
+  withFamilyTabs,
 } from "@johnmorrisdotca/kazoku-ui/family-template";
-import { pageCreditsHtml, pageHeaderHtml, pageTitle } from "@johnmorrisdotca/kazoku-ui/page-frame";
+import { pageCreditsHtml, pageTitle } from "@johnmorrisdotca/kazoku-ui/page-frame";
 import { build } from "esbuild";
 import { API_CSS, apiPage } from "./api.mjs";
 import { publishThumbnails, thumbnailHead } from "./family-thumbnail.mjs";
@@ -48,20 +49,34 @@ const escapeHtml = (text) => text.replace(/&/g, "&amp;").replace(/</g, "&lt;").r
 const row = (testid, label, help) =>
   `<div class="setup fam-row" data-help-en="${escapeHtml(help[0])}" data-help-ja="${escapeHtml(help[1])}"><span class="fam-label" data-say="${label}"></span><div class="fam-seg" role="group" data-say-label="${label}" id="${testid}" data-testid="${testid}"></div></div>`;
 
-// The family's page frame on each page (kazoku-ui's page-frame): one line saying what the page is, with a way home, and the
-// data's credit line above the footer; its words are scripts/page-frame.mjs.
-const FRAME_CREDITS_HTML = pageCreditsHtml(FRAME_CREDITS, { href: NOTICE });
-/** A page's <!--frame:header--> and <!--frame:credits--> filled with its frame. */
-const framed = (html, file) =>
-  html
-    .replace("<!--frame:header-->", pageHeaderHtml(FRAME_TEXTS[file], { meta: true }))
-    .replace("<!--frame:credits-->", FRAME_CREDITS_HTML);
+const footer = familyFooter({ id, credits: FRAME_CREDITS.en, creditsJa: FRAME_CREDITS.ja, creditsHref: NOTICE });
+const docs = "docs/index.html";
+const api = "api.html";
+const links = [
+  { href: docs, say: "pageDocs" },
+  { href: api, say: "pageApi" },
+];
+
+function pageHead(file, options) {
+  const { en, ja } = FRAME_TEXTS[file];
+  const title = pageTitle(en);
+  return familyHead({ id, title, ...options }).replace(
+    "<title>",
+    `<title data-text-en="${escapeHtml(title)}" data-text-ja="${escapeHtml(pageTitle(ja, "ja"))}">`,
+  );
+}
+
+function pageHeader(file, link) {
+  const { en, ja } = FRAME_TEXTS[file];
+  return familyHeader({ id, links: [link, ...links] }).replace(
+    '<p data-say="pitch">',
+    `<p data-text-en="${escapeHtml(en.what)}" data-text-ja="${escapeHtml(ja.what)}">${escapeHtml(en.what)}</p><p data-say="pitch">`,
+  );
+}
 
 // The page is demo/index.html; each <!-- family:key --> in it is replaced by the text below.
 const pageParts = {
-  head: familyHead({
-    id,
-    title: pageTitle(FRAME_TEXTS["index.html"].en),
+  head: pageHead("index.html", {
     description: INDEX_DESCRIPTION,
     ogTitle: "Chizu maps",
     ogDescription:
@@ -69,13 +84,7 @@ const pageParts = {
   }),
   thumbnail: thumbnailHead(JSON.parse(readFileSync("package.json", "utf8")), { alt: ALT }),
   icon: ICON,
-  header: familyHeader({
-    id,
-    links: [
-      { href: "docs/index.html", say: "pageDocs" },
-      { href: "api.html", say: "pageApi" },
-    ],
-  }),
+  header: pageHeader("index.html", { href: "builder.html", say: "pageBuilder" }),
   rowFeatures: row("features", "features", [
     "Draw the map's named water (its seas, bays and straits, lakes and rivers), its capitals (a country's capital, and on a map of its regions each region's seat), or everything named on it, deserts, mountain ranges and peaks too. Off, the map is as it always was. Each map's features are a file of their own, fetched the first time you turn them on.",
     "地図に、名前のある水（海、湾、海峡、湖、川）を重ねて描きます。「首都」にすると、国の首都と、地方の地図では各地方の中心地（日本では県庁所在地）を描きます。「すべて」にすると、砂漠、山脈、山など、名前のあるものをすべて描きます。「なし」なら、いつもの地図のままです。描くものは地図ごとに別のファイルで、はじめて表示するときに読み込みます。",
@@ -126,12 +135,15 @@ const pageParts = {
   ]),
   unreviewed: familyUnreviewed({ id }),
   uses: uses.map((line) => `<li><code>${escapeHtml(line)}</code></li>`).join("\n          "),
-  footer: familyFooter({ id }),
+  footer,
   script: `<script>${FAMILY_SCRIPT}</script>\n    <script type="module" src="kazoku-parts.js"></script>`,
 };
-const page = framed(
-  readFileSync("demo/index.html", "utf8").replace(/<!-- ?family:([A-Za-z]+) ?-->/g, (_match, key) => pageParts[key]),
-  "index.html",
+const page = withFamilyTabs(
+  readFileSync("demo/index.html", "utf8").replace(
+    /<!-- ?family:([A-Za-z]+) ?-->/g,
+    (match, key) => pageParts[key] ?? match,
+  ),
+  { id, docs, api },
 );
 
 rmSync("site", { recursive: true, force: true });
@@ -176,7 +188,7 @@ await build({
 });
 // The API reference, made from the source: every export of every entry point.
 writeFileSync("site/api.css", API_CSS);
-writeFileSync("site/api.html", apiPage({ id, name: "Chizu", icon: ICON }));
+writeFileSync("site/api.html", apiPage({ id, name: "Chizu", icon: ICON, footer }));
 console.log("site/ is ready: serve it, or let the Pages workflow publish it.");
 
 for (const file of ["builder.js", "builder.css", "embed-options.js"]) cpSync(`demo/${file}`, `site/${file}`);
@@ -203,30 +215,16 @@ writeFileSync(
   `export const FAMILY_EMBED_BUILDER_WORDS = ${JSON.stringify(FAMILY_EMBED_BUILDER_WORDS)};\nexport ${familyEmbedBuilder.toString()};\n`,
 );
 const builderParts = {
-  head: familyHead({
-    id,
-    title: pageTitle(FRAME_TEXTS["builder.html"].en),
-    description: BUILDER_DESCRIPTION,
-  }),
-  builderHeader: familyHeader({
-    id,
-    links: [
-      { href: "./", say: "toGallery" },
-      { href: "docs/index.html", say: "pageDocs" },
-      { href: "api.html", say: "pageApi" },
-    ],
-  }),
+  head: pageHead("builder.html", { description: BUILDER_DESCRIPTION }),
+  builderHeader: pageHeader("builder.html", { href: "./", say: "toGallery" }),
   unreviewed: familyUnreviewed({ id }),
-  footer: familyFooter({ id }),
+  footer,
   script: `<script>${FAMILY_SCRIPT}</script>\n    <script type="module" src="kazoku-parts.js"></script>`,
 };
 writeFileSync(
   "site/builder.html",
-  framed(
-    readFileSync("demo/builder.html", "utf8").replace(
-      /<!-- ?family:([A-Za-z]+) ?-->/g,
-      (_match, key) => builderParts[key],
-    ),
-    "builder.html",
-  ),
+  readFileSync("demo/builder.html", "utf8")
+    .replace("<!--frame:header-->", builderParts.builderHeader)
+    .replace("<!--frame:credits-->", footer)
+    .replace(/<!-- ?family:([A-Za-z]+) ?-->/g, (_match, key) => builderParts[key]),
 );
