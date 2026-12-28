@@ -1,8 +1,4 @@
 /* Chizu's own look, after family.css: the map on its table, the quiz's choices and the list of names. */
-:root {
-  --intro-room: 14rem;
-  --intro-room-wide: 7rem;
-}
 .setup {
   margin-top: 10px;
 }
@@ -11,6 +7,56 @@
 }
 select.fam-field {
   min-width: min(100%, 22rem);
+}
+
+@media (min-width: 1000px) {
+  .map-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: start;
+    gap: 20px;
+  }
+  .map-settings .fam-field {
+    flex: 1;
+    min-width: 0;
+  }
+  .map-settings .setup {
+    margin-top: 6px;
+  }
+  .map-settings .fam-seg {
+    max-width: 100%;
+  }
+  .map-settings .setup:first-child {
+    margin-top: 0;
+  }
+  .map-layout #board {
+    width: 100%;
+    margin: 0;
+  }
+  .map-layout #board .czm-stage {
+    margin-inline: auto;
+    max-height: max(300px, calc(100svh - 455px));
+  }
+}
+
+@media (min-width: 1000px) and (max-width: 1100px) {
+  .map-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  }
+  .map-layout #board .czm-stage {
+    max-height: max(300px, calc(100svh - 470px));
+  }
+}
+
+@media (max-width: 699px) {
+  .map-layout {
+    display: flex;
+    flex-direction: column;
+  }
+  .map-layout #board {
+    order: -1;
+    width: 100%;
+  }
 }
 
 /* The map on its table: the mounted map on the family's felt. */
@@ -100,9 +146,6 @@ select.fam-field {
   color: inherit;
   flex: none;
   min-height: 44px;
-}
-.info .fam-chip[aria-pressed="true"] {
-  background: color-mix(in srgb, var(--accent) 20%, transparent);
 }
 
 #filter {
@@ -396,14 +439,6 @@ select.fam-field {
   outline-offset: -3px;
 }
 
-/* Keep navigation width stable across languages. */
-@media (width < 1000px) {
-  header nav a[data-say="pageDocs"] {
-    inline-size: 8rem;
-    justify-content: center;
-    flex: none;
-  }
-}
 /* The city scale: a drawing on the family's felt, as the map is. */
 #city-board {
   margin: 10px auto 0;
@@ -422,30 +457,4 @@ select.fam-field {
 }
 #city-status {
   min-height: 1.5em;
-}
-/* The words get the room of the longer language, so the header is the same height in English and Japanese. */
-@media (max-width: 429px) {
-  header .intro {
-    min-height: 15.5rem;
-  }
-}
-@media (max-width: 359px) {
-  header .intro {
-    min-height: 17rem;
-  }
-}
-@media (min-width: 700px) and (max-width: 999px) {
-  header .intro {
-    min-height: 9.5rem;
-  }
-}
-@media (min-width: 1000px) {
-  header .intro {
-    min-height: 11rem;
-  }
-}
-@media (min-width: 1080px) {
-  header .intro {
-    min-height: 9.5rem;
-  }
 }

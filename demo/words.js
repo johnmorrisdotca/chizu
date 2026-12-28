@@ -2,6 +2,7 @@
 // is filled in when it is said.
 export const WORDS = {
   en: {
+    pageBuilder: "Embed builder",
     pageDocs: "Docs",
     pageApi: "API",
     pitch:
@@ -169,6 +170,7 @@ export const WORDS = {
     foot: "The outlines are Natural Earth's (public domain) and the names are kuni's (Unicode CLDR and Wikidata). Both are fetched from this page's own folder: nothing leaves your browser.",
   },
   ja: {
+    pageBuilder: "埋め込みコードを作る",
     pageDocs: "ドキュメント",
     pageApi: "API",
     pitch:

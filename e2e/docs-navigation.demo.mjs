@@ -23,17 +23,25 @@ for (const path of ["/", "/builder.html"]) {
   test(`Docs follows the selected language on ${path}`, async ({ page }) => {
     const errors = await serve(page);
     await page.goto(`${demoOrigin}${path}?lang=ja&seed=42`);
-    const docs = page.locator('[data-say="pageDocs"]');
-    await expect(docs).toHaveText("ドキュメント");
+    const links = page.locator('header [data-say="pageDocs"]');
+    const docs = page.locator('header nav > a[data-say="pageDocs"]');
+    const mobile = page.locator('header kazoku-menu.fam-menu a[data-say="pageDocs"]');
+    await expect(links).toHaveText(["ドキュメント", "ドキュメント"]);
+    await expect(mobile).toHaveAttribute("href", "docs/ja/index.html");
     await expect(docs).toHaveAttribute("href", "docs/ja/index.html");
     await page.locator("kazoku-language-picker .opener").click();
     await page.locator('kazoku-language-picker button[data-v="en"]').click();
     await page.keyboard.press("Escape");
     await expect(docs).toHaveAttribute("href", "docs/index.html");
+    await expect(mobile).toHaveAttribute("href", "docs/index.html");
     await page.locator("kazoku-language-picker .opener").click();
     await page.locator('kazoku-language-picker button[data-v="ja"]').click();
     await page.keyboard.press("Escape");
-    await docs.click();
+    if (await docs.isVisible()) await docs.click();
+    else {
+      await page.locator("header kazoku-menu.fam-menu button.opener").click();
+      await mobile.click();
+    }
     await expect(page).toHaveURL(`${demoOrigin}/docs/ja/index.html`);
     await expect(page.locator("html")).toHaveAttribute("lang", "ja");
     expect(errors).toEqual([]);
@@ -50,7 +58,12 @@ test("API anchors lead through a reference and back to the native table", async 
   await page.locator("header .lang-opener").click();
   await page.locator('header .lang a[data-lang="ja"]').click();
   await expect(page.locator("html")).toHaveAttribute("lang", "ja");
-  await page.getByRole("link", { name: "デモ", exact: true }).click();
+  const direct = page.locator("header nav > a").filter({ hasText: "デモ" });
+  if (await direct.isVisible()) await direct.click();
+  else {
+    await page.locator("header kazoku-menu.fam-menu button.opener").click();
+    await page.locator("header kazoku-menu.fam-menu").getByRole("link", { name: "デモ", exact: true }).click();
+  }
   await expect(page.locator(".chizu-map svg")).toBeVisible();
   expect(errors).toEqual([]);
 });

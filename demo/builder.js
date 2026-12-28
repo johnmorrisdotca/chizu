@@ -421,9 +421,9 @@ function cityCode({ format, attrs, spec, packageName, quote, tagOf }) {
 }
 
 function docsLink() {
-  document
-    .querySelector('[data-say="pageDocs"]')
-    ?.setAttribute("href", page.lang === "ja" ? "docs/ja/index.html" : "docs/index.html");
+  for (const link of document.querySelectorAll('header [data-say="pageDocs"]')) {
+    link.setAttribute("href", page.lang === "ja" ? "docs/ja/index.html" : "docs/index.html");
+  }
   // the panel's docs link, the embed guide in the page's language
   document
     .getElementById("bld-embed")

@@ -10,22 +10,27 @@
   <body>
     <main>
       <!-- family:header -->
-      <!--frame:header-->
-      <div class="setup fam-row" data-help-en="Choose the map: the whole world, the regions of one country (its provinces, states or départements), or one country on its own. Each country is a file of its own, fetched when you ask for it." data-help-ja="地図を選びます。世界全体、一つの国の地方（州や県など）、または一つの国だけ、のどれかです。国ごとに別のファイルで、選んだときに読み込みます。">
-        <span class="fam-label" data-say="map"></span>
-        <select class="fam-field" id="map" data-testid="map" data-say-label="map"></select>
+      <!--family:tabs-->
+      <!--tab:browse-->
+      <div class="map-layout">
+        <div class="map-settings">
+          <div class="setup fam-row" data-help-en="Choose the map: the whole world, the regions of one country (its provinces, states or départements), or one country on its own. Each country is a file of its own, fetched when you ask for it." data-help-ja="地図を選びます。世界全体、一つの国の地方（州や県など）、または一つの国だけ、のどれかです。国ごとに別のファイルで、選んだときに読み込みます。">
+            <span class="fam-label" data-say="map"></span>
+            <select class="fam-field" id="map" data-testid="map" data-say-label="map"></select>
+          </div>
+          <div class="setup fam-row" id="part-row" data-help-en="Look at one part of the map: a continent or a subregion of the world, or one of a country's own regions, such as Japan's Kanto. The quiz, the numbers and the colours keep to it." data-help-ja="地図の一部だけを見ます。世界なら大陸や地域、国なら日本の関東地方のような地方です。クイズ、番号、色分けもその範囲だけになります。">
+            <span class="fam-label" data-say="part"></span>
+            <select class="fam-field" id="part" data-testid="part" data-say-label="part"></select>
+          </div>
+          <!-- family:rowFeatures -->
+          <!-- family:rowCities -->
+          <!-- family:rowOverlays -->
+          <!-- family:rowView -->
+          <p class="fam-muted" id="view-note" data-testid="view-note" hidden></p>
+          <!-- family:rowModes -->
+        </div>
+        <div class="table fam-felt" id="board" data-testid="board"></div>
       </div>
-      <div class="setup fam-row" id="part-row" data-help-en="Look at one part of the map: a continent or a subregion of the world, or one of a country's own regions, such as Japan's Kanto. The quiz, the numbers and the colours keep to it." data-help-ja="地図の一部だけを見ます。世界なら大陸や地域、国なら日本の関東地方のような地方です。クイズ、番号、色分けもその範囲だけになります。">
-        <span class="fam-label" data-say="part"></span>
-        <select class="fam-field" id="part" data-testid="part" data-say-label="part"></select>
-      </div>
-      <!-- family:rowFeatures -->
-      <!-- family:rowCities -->
-      <!-- family:rowOverlays -->
-      <!-- family:rowView -->
-      <p class="fam-muted" id="view-note" data-testid="view-note" hidden></p>
-      <!-- family:rowModes -->
-      <div class="table fam-felt" id="board" data-testid="board"></div>
       <p class="fam-muted" id="pointing" data-testid="pointing" aria-live="off"></p>
       <p id="disputed-note" data-testid="info-disputed" hidden></p>
       <section class="settings" id="panel-explore" data-testid="panel-explore" aria-labelledby="explore-title">
@@ -116,6 +121,7 @@
         <p class="fam-muted" id="city-status" data-testid="city-status" aria-live="polite"></p>
         <div class="table fam-felt" id="city-board" data-testid="city-board"></div>
       </section>
+      <!--tab:use-->
       <section class="settings code" aria-labelledby="code-title">
         <h2 id="code-title" data-say="codeTitle"></h2>
         <p data-say="codeText"></p>
@@ -124,7 +130,6 @@
         <pre class="snippet" tabindex="0"><code id="code" data-testid="code"></code></pre>
         <div class="fam-row"><button type="button" class="fam-button" id="copy-code" data-testid="copy-code" data-copy data-say="copy"></button></div>
       </section>
-      <!-- family:unreviewed -->
       <section class="more" aria-labelledby="more-title">
         <h2 id="more-title" data-say="moreTitle"></h2>
         <p data-say="moreText"></p>
@@ -132,7 +137,8 @@
           <!-- family:uses -->
         </ul>
       </section>
-      <!--frame:credits-->
+      <!--/family:tabs-->
+      <!-- family:unreviewed -->
       <!-- family:footer -->
     </main>
     <!-- family:script -->
