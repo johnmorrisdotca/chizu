@@ -64,9 +64,12 @@ describe("a mounted map's optional layers", () => {
     await vi.dynamicImportSettled();
     expect(source.dotted(russia).regions[0]!.path).toBe(expected);
 
+    // One redraw when the choice changed, one when its outlines arrived.
+    expect(redraw).toHaveBeenCalledTimes(2);
+
     finishUkraine(ukr);
     await vi.dynamicImportSettled();
-    expect(redraw).toHaveBeenCalledTimes(1);
+    expect(redraw).toHaveBeenCalledTimes(2);
     expect(source.dotted(russia).regions[0]!.path).toBe(expected);
   });
 
