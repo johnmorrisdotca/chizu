@@ -10,8 +10,8 @@
       "gzip": 22126
     },
     "./mount": {
-      "minified": 63961,
-      "gzip": 23407,
+      "minified": 63965,
+      "gzip": 23412,
       "chunks": {
         "count": 582,
         "minified": 21891613,
@@ -100,8 +100,8 @@
       }
     },
     "./element": {
-      "minified": 262750,
-      "gzip": 91575,
+      "minified": 262754,
+      "gzip": 91578,
       "chunks": {
         "count": 584,
         "minified": 21936458,
@@ -110,8 +110,8 @@
       }
     },
     "./element/define": {
-      "minified": 262765,
-      "gzip": 91584,
+      "minified": 262769,
+      "gzip": 91586,
       "chunks": {
         "count": 584,
         "minified": 21936458,
