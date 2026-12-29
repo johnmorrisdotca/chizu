@@ -6,6 +6,8 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.4.3] - 2026-12-29
+
 ### Fixed
 
 - When you switch points of view while the map is loading, the map keeps your latest choice on the next redraw even if the earlier view finishes loading last.
