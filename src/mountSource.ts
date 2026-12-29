@@ -31,8 +31,9 @@ export function mapSource(
       .then(
         (data) => {
           if (asking === id) asking = null;
+          if (gone || wanted() !== id) return;
           seen = data;
-          if (!gone && wanted() === id) redraw();
+          redraw();
         },
         () => {
           if (asking === id) asking = null;

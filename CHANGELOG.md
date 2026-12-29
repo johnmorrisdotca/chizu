@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- When you switch points of view while the map is loading, the map keeps your latest choice on the next redraw even if the earlier view finishes loading last.
+  地図の読み込み中に立場を切り替えたとき、前の立場の読み込みが後で終わっても、地図を描き直すと最後に選んだ立場のままになります。
+
 ## [2.4.2] - 2026-12-28
 
 - The demo and the docs site have the family's new header, tabs, buttons and footer, from Kazoku UI 2.1. / デモとドキュメントサイトのヘッダー、タブ、ボタン、フッターを、Kazoku UI 2.1 の新しいものにしました。
