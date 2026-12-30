@@ -6,6 +6,26 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+## [2.5.0] - 2026-12-30
+
+### Added
+
+- The demo has a Places row: airports, harbours, volcanoes, bridges or plate edges on the map, with where each list comes from.
+  デモに「場所」の行を追加しました。空港、港、火山、橋、プレートの境界を地図に表示でき、データの出典も示します。
+- Volcanoes and bridges as marks, in two new entries: `/volcanoes`, the 312 best known volcanoes with their height, and `/bridges`, 109 famous or very long bridges with their span and length. Hand them to `ports` beside the airports and harbours; a volcano is a triangle and a bridge an arch. Every one has an English and a Japanese name.
+  火山と橋の印を追加しました。`/volcanoes` はよく知られた 312 の火山（標高付き）、`/bridges` は有名な橋や特に長い橋 109 本（最大スパンと全長付き）です。空港や港と同じように `ports` に渡すと、火山は三角、橋はアーチの印で表示されます。どれにも英語名と日本語名があります。
+- The edges of the Earth's plates, in a new entry, `/plates`: the lines where two plates meet, which of them goes under, and the 52 plates' names (Peter Bird's PB2002, ODC-By 1.0: show `PLATES_CREDIT` with them).
+  地球のプレートの境界を `/plates` に追加しました。2 つのプレートが接する線と、どちらが沈み込むかの情報、52 のプレートの名前が入っています（Peter Bird の PB2002、ODC-By 1.0。表示するときは `PLATES_CREDIT` も一緒に示してください）。
+- `/tags` knows volcanoes and bridges as kinds.
+  `/tags` の種類に火山と橋を追加しました。
+
+### Fixed
+
+- Marks for places are at least 9 pixels wide on a mounted map: on a phone they were too small to see. `portOptions` takes `shownWidth` for the same in `drawChizu`.
+  ページに置いた地図では、場所の印の幅が 9 ピクセル以上になりました。これまでは、スマートフォンでは小さすぎて見えませんでした。`drawChizu` では、`portOptions` の `shownWidth` で同じようにできます。
+- A tiny islet off Alaska in `divisions-geo` was inside out, so a globe took it for the whole Earth. It is left out, and a test looks for others.
+  `divisions-geo` にあるアラスカ沖の小さな島は、形の内側と外側が逆になっていたため、地球儀では地球全体を覆う形として扱われていました。この島はデータから外し、ほかに同じ問題がないかをテストで確かめるようにしました。
+
 ## [2.4.3] - 2026-12-29
 
 ### Fixed

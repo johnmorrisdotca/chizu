@@ -78,14 +78,14 @@ export type ChizuDrawOptions = {
   /** How the cities are drawn: a population floor, and whether their names are printed. */
   cityOptions?: ChizuCityOptions;
   /**
-   * Airports and harbours to mark: `@johnmorrisdotca/chizu/airports` and `/harbours` have them, or any list of the same
-   * shape, most important first. More are marked as the window shows less ground, an airport as a diamond and a harbour
-   * as a ring, each with its name as its title and none printed; a mark is left out where it would sit on one already
+   * Airports, harbours, volcanoes and bridges to mark: `@johnmorrisdotca/chizu/airports`, `/harbours`, `/volcanoes` and
+   * `/bridges` have them, or any list of the same shape, most important first. More are marked as the window shows less
+   * ground, an airport as a diamond, a harbour as a ring, a volcano as a triangle and a bridge as an arch, each with its name as its title and none printed; a mark is left out where it would sit on one already
    * drawn. Drawn on a map that can place a point (the world, a country alone, a local map), never on a country's regions.
    * Default none.
    */
   ports?: readonly ChizuPort[] | null;
-  /** How the airports and harbours are chosen: a tier, and the kinds. */
+  /** How those places are chosen: a tier, and the kinds. */
   portOptions?: ChizuPortOptions;
   /**
    * The runways of the airports in `ports`, by airport id (`@johnmorrisdotca/chizu/runways`): each drawn from its two

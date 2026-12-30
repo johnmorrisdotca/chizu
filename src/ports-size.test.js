@@ -7,11 +7,22 @@ describe("the airports' and harbours' data files", () => {
     expect(statSync("src/ports-data/airports.data.ts").size).toBeLessThan(200_000);
     expect(statSync("src/ports-data/harbours.data.ts").size).toBeLessThan(200_000);
     expect(statSync("src/ports-data/runways.data.ts").size).toBeLessThan(100_000);
+    expect(statSync("src/ports-data/volcanoes.data.ts").size).toBeLessThan(70_000);
+    expect(statSync("src/ports-data/bridges.data.ts").size).toBeLessThan(30_000);
+    expect(statSync("src/ports-data/plates.data.ts").size).toBeLessThan(120_000);
   });
   it("are written by the build script and say what they were made from", () => {
-    for (const file of ["airports", "harbours", "runways"]) {
+    const scripts = {
+      airports: "ports",
+      harbours: "ports",
+      runways: "ports",
+      volcanoes: "sights",
+      bridges: "sights",
+      plates: "sights",
+    };
+    for (const [file, script] of Object.entries(scripts)) {
       const text = readFileSync(`src/ports-data/${file}.data.ts`, "utf8");
-      expect(text).toContain("WRITTEN BY scripts/build-ports.mjs");
+      expect(text).toContain(`WRITTEN BY scripts/build-${script}.mjs`);
       expect(text).toMatch(/retrieved \d{4}-\d{2}-\d{2}/);
     }
   });

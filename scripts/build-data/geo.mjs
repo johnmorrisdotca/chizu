@@ -15,6 +15,12 @@ const sameXY = (a, b) => a[0] === b[0] && a[1] === b[1];
 const compare = (a, b) => a[0] - b[0] || a[1] - b[1];
 const keyOf = (p) => `${p[0]},${p[1]}`;
 
+/** Which way round a ring runs: 1 anticlockwise, -1 clockwise, 0 with no area. */
+const turnOf = (ring) =>
+  Math.sign(
+    ring.reduce((sum, [x, y], i) => sum + x * ring[(i + 1) % ring.length][1] - ring[(i + 1) % ring.length][0] * y, 0),
+  );
+
 /** The distance in km from `p` to the segment `a`-`b`, on the plane tangent at the chain's mean latitude. */
 function distanceToSegment(p, a, b, scaleX) {
   const ax = a[0] * scaleX;
@@ -290,6 +296,11 @@ export function simplifyShared(features, { toleranceKm, precision = 2, minRingKm
         .filter((ring, i) => i === 0 || ring.length >= 3)
         .filter((ring) => ring.length >= 3);
       if (simple.length === 0 || polygon[0].length < 3) continue;
+      // an island so thin that rounding turned it inside out would be the whole Earth but itself on a sphere
+      if (turnOf(simple[0]) !== turnOf(biggest.polygon[0])) {
+        stats.droppedRings += 1;
+        continue;
+      }
       kept.push(simple.map((ring) => [...ring, ring[0]]));
     }
     return kept.length === 1 ? { type: "Polygon", coordinates: kept[0] } : { type: "MultiPolygon", coordinates: kept };

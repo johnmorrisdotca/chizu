@@ -1,7 +1,7 @@
 /** The light palette of a drawing, as the custom properties `.chizu` sets. */
-export const PALETTE_LIGHT = `--cz-sea: #cfe3ee; --cz-land: #e9e1c8; --cz-line: #5d5a50; --cz-inset: #7a766a; --cz-ink: #1f2320; --cz-selected: #ffd23f; --cz-correct: #9bd6a8; --cz-wrong: #f0a99b; --cz-hint: #b7dcf4; --cz-muted: #d9d5c6; --cz-faint: #f3efe4; --cz-callout: #ffffff; --cz-callout-ink: #1f2320; --cz-leader: #3a3d38; --cz-halo: #f7f3e8; --cz-marine: #cfe3ee; --cz-water: #a6cde6; --cz-water-ink: #2b5d84; --cz-feature-line: #6b5d45; --cz-feature-selected: #4f9bd6; --cz-airport: #2f78b5; --cz-harbour: #1f8a6a; --cz-runway: #4b4f58;`;
+export const PALETTE_LIGHT = `--cz-sea: #cfe3ee; --cz-land: #e9e1c8; --cz-line: #5d5a50; --cz-inset: #7a766a; --cz-ink: #1f2320; --cz-selected: #ffd23f; --cz-correct: #9bd6a8; --cz-wrong: #f0a99b; --cz-hint: #b7dcf4; --cz-muted: #d9d5c6; --cz-faint: #f3efe4; --cz-callout: #ffffff; --cz-callout-ink: #1f2320; --cz-leader: #3a3d38; --cz-halo: #f7f3e8; --cz-marine: #cfe3ee; --cz-water: #a6cde6; --cz-water-ink: #2b5d84; --cz-feature-line: #6b5d45; --cz-feature-selected: #4f9bd6; --cz-airport: #2f78b5; --cz-harbour: #1f8a6a; --cz-volcano: #c4472b; --cz-bridge: #7a4fa3; --cz-runway: #4b4f58;`;
 /** The dark palette of a drawing, as the custom properties `.chizu` sets. */
-export const PALETTE_DARK = `--cz-sea: #18303d; --cz-land: #4a4a3d; --cz-line: #aaa592; --cz-inset: #8f8b7a; --cz-ink: #ece8dc; --cz-selected: #a8841a; --cz-correct: #2f6b45; --cz-wrong: #8a3a2c; --cz-hint: #2d5a78; --cz-muted: #3a3a30; --cz-faint: #55554a; --cz-callout: #ece8dc; --cz-callout-ink: #1f2320; --cz-leader: #ece8dc; --cz-halo: #1d201e; --cz-marine: #18303d; --cz-water: #2f6283; --cz-water-ink: #9fcbe8; --cz-feature-line: #cdbd97; --cz-feature-selected: #3f8cc6; --cz-airport: #7cc4ff; --cz-harbour: #5fd3a6; --cz-runway: #b9bdc7;`;
+export const PALETTE_DARK = `--cz-sea: #18303d; --cz-land: #4a4a3d; --cz-line: #aaa592; --cz-inset: #8f8b7a; --cz-ink: #ece8dc; --cz-selected: #a8841a; --cz-correct: #2f6b45; --cz-wrong: #8a3a2c; --cz-hint: #2d5a78; --cz-muted: #3a3a30; --cz-faint: #55554a; --cz-callout: #ece8dc; --cz-callout-ink: #1f2320; --cz-leader: #ece8dc; --cz-halo: #1d201e; --cz-marine: #18303d; --cz-water: #2f6283; --cz-water-ink: #9fcbe8; --cz-feature-line: #cdbd97; --cz-feature-selected: #3f8cc6; --cz-airport: #7cc4ff; --cz-harbour: #5fd3a6; --cz-volcano: #ff8a66; --cz-bridge: #c9a2f2; --cz-runway: #b9bdc7;`;
 
 /**
  * THE STYLE a chizu drawing wears: the colours of its land and sea as custom properties, and the one rule that matters
@@ -98,6 +98,8 @@ export const CHIZU_STYLE = `
 .chizu .cz-runway { stroke: var(--cz-runway); stroke-linecap: butt; }
 .chizu .cz-airport path { fill: var(--cz-airport); stroke: var(--cz-halo); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .chizu .cz-harbour circle { fill: var(--cz-halo); stroke: var(--cz-harbour); stroke-width: 1.8px; vector-effect: non-scaling-stroke; }
+.chizu .cz-volcano path { fill: var(--cz-volcano); stroke: var(--cz-halo); stroke-width: 1px; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.chizu .cz-bridge path { fill: none; stroke: var(--cz-bridge); stroke-width: 1.8px; stroke-linecap: round; vector-effect: non-scaling-stroke; }
 .chizu .cz-overlay-area { fill: var(--cz-overlay, #0d1b2a); fill-opacity: var(--cz-overlay-opacity, 0.35); stroke: none; pointer-events: none; }
 .chizu .cz-overlay-line { fill: none; stroke: var(--cz-overlay, var(--cz-ink)); stroke-linecap: round; stroke-linejoin: round; pointer-events: none; }
 .chizu .cz-overlay-mark path { stroke: var(--cz-overlay, var(--cz-ink)); }

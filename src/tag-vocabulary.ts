@@ -156,6 +156,20 @@ export const TAGS = [
     },
   },
   {
+    id: "volcano",
+    en: "Volcano",
+    ja: "火山",
+    reading: "かざん",
+    search: { en: ["volcanoes", "volcanos"], ja: ["活火山", "かっかざん"] },
+  },
+  {
+    id: "bridge",
+    en: "Bridge",
+    ja: "橋",
+    reading: "はし",
+    search: { en: ["bridges"], ja: ["橋梁", "きょうりょう"] },
+  },
+  {
     id: "water",
     en: "Water",
     ja: "水域",

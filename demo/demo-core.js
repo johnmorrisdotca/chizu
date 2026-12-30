@@ -89,6 +89,10 @@ export const state = {
   /** The point of view on disputed places: `default` (Natural Earth's lines), `ukr` or `jpn`. */
   view: ["ukr", "jpn"].includes(params.get("view")) ? params.get("view") : "default",
   overlays: params.get("overlays") === "on",
+  /** What Places marks: `off`, `airports`, `harbours`, `volcanoes`, `bridges` or `plates`, and the plates' lines once fetched. */
+  places:
+    ["airports", "harbours", "volcanoes", "bridges", "plates"].find((one) => one === params.get("places")) ?? "off",
+  placeLines: [],
   /** The named features of the map shown, once fetched: null before, and for a map with none. */
   layer: null,
   /** The map as loaded: the world has 173 countries drawn as outlines. */

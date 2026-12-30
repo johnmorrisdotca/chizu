@@ -5,16 +5,17 @@ import { escapeXml, num } from "./svgText.ts";
 import type { ChizuMap, MapBox } from "./types.ts";
 
 /**
- * AIRPORTS AND HARBOURS: marks for the world's busiest airports and its largest harbours, from lists the page hands over
- * (`@johnmorrisdotca/chizu/airports` and `@johnmorrisdotca/chizu/harbours` have them, and any list of the same shape
- * will do). Each place has a tier, 1 the largest; a window showing less ground draws more tiers, in the order the list
+ * AIRPORTS, HARBOURS, VOLCANOES AND BRIDGES: marks for the world's busiest airports, its largest harbours and its best
+ * known volcanoes and bridges, from lists the page hands over (`@johnmorrisdotca/chizu/airports`, `/harbours`,
+ * `/volcanoes` and `/bridges` have them, and any list of the same shape will do). Each place has a tier, 1 the largest; a window showing less ground draws more tiers, in the order the list
  * gives, and a mark is left out where it would sit on one already drawn. A place has no name on the map until you ask
  * for it, so the names stay the cities'.
  */
 
 /**
- * One airport or harbour: the fields a map needs, with its names in English and Japanese. A list is ordered by
- * importance (an airport by passengers a year, a harbour by Natural Earth's size), the order marks win a crowded place in.
+ * One airport, harbour, volcano or bridge: the fields a map needs, with its names in English and Japanese. A list is
+ * ordered by importance (an airport by passengers a year, a harbour by Natural Earth's size, a volcano or a bridge by how
+ * many Wikipedias write of it), the order marks win a crowded place in.
  *
  * @example
  * ```ts
@@ -26,24 +27,30 @@ import type { ChizuMap, MapBox } from "./types.ts";
  * ```
  */
 export type ChizuPort = {
-  /** Stable and unique within its kind: an airport's lower-case IATA code (`hnd`), else its ICAO code; a harbour's name as a slug (`yokohama`). The drawing's `data-port`. */
+  /** Stable and unique within its kind: an airport's lower-case IATA code (`hnd`), else its ICAO code; any other place's name as a slug (`yokohama`, `mount-fuji`). The drawing's `data-port`. */
   id: string;
-  kind: "airport" | "harbour";
-  /** An airport's IATA code (`HND`), else its ICAO code; none for a harbour. */
+  kind: "airport" | "harbour" | "volcano" | "bridge";
+  /** An airport's IATA code (`HND`), else its ICAO code; none for any other place. */
   code?: string;
   /** English, and Japanese where Wikidata has a label; a Japanese page prints the English name where there is none. */
   name: { en: string; ja?: string };
-  /** Its country's ISO 3166-1 alpha-2 code, or Natural Earth's `SOL` (Somaliland) or `CYN` (Northern Cyprus), which have none. */
+  /** Its country's ISO 3166-1 alpha-2 code, or Natural Earth's `SOL` (Somaliland) or `CYN` (Northern Cyprus), which have none; "" where states disagree (the Crimean Bridge). */
   country: string;
   /** Latitude in degrees, north positive. */
   lat: number;
   /** Longitude in degrees, east positive. */
   lon: number;
-  /** 1 the largest. An airport's tiers end at its 150th, 300th and 600th by passengers; a harbour's at Natural Earth's size 4, 5 and the rest. */
+  /** 1 the largest. An airport's tiers end at its 150th, 300th and 600th by passengers; a harbour's at Natural Earth's size 4, 5 and the rest; a volcano's at the 50th and 150th, a bridge's at the 40th and 90th. */
   tier: 1 | 2 | 3;
   /** An airport's passengers a year in `year`, where Wikidata has it. */
   passengers?: number;
   year?: number;
+  /** A volcano's height above the sea in metres, less than 0 where its top is under the sea. */
+  elevation?: number;
+  /** A bridge's longest span in metres, where Wikidata has it. */
+  span?: number;
+  /** A bridge's whole length in metres, where Wikidata has it. */
+  length?: number;
 };
 
 /**
@@ -61,8 +68,10 @@ export type ChizuPort = {
 export type ChizuPortOptions = {
   /** Draw the places of this tier and the tiers above it, at every zoom. Default: chosen from how much ground the window shows. */
   tier?: 1 | 2 | 3;
-  /** Draw only these kinds. Default both. */
+  /** Draw only these kinds. Default all. */
   kinds?: readonly ChizuPort["kind"][];
+  /** How many CSS pixels wide the map is shown, so that a mark on a small one is still big enough to see: at least 9 across. `mountChizu` gives its own width. Default: a mark is only a share of the window, 0.84% across. */
+  shownWidth?: number;
 };
 
 /**
@@ -83,8 +92,23 @@ export type ChizuPortPlaced = { port: ChizuPort; x: number; y: number };
 
 /** A window this many kilometres across or wider draws tier 1 only; this or wider, tiers 1 and 2; less, all three. */
 const TIER_KM = [3000, 1000] as const;
+/** The outline of each kind's mark about its place, `r` its half-width; a harbour's is a ring. */
+const MARKS: Readonly<Record<ChizuPort["kind"], (x: number, y: number, r: number) => string>> = {
+  airport: (x, y, r) =>
+    `<path d="M${num(x)},${num(y - r)} L${num(x + r)},${num(y)} L${num(x)},${num(y + r)} L${num(x - r)},${num(y)} Z"/>`,
+  harbour: (x, y, r) => `<circle cx="${num(x)}" cy="${num(y)}" r="${num(r)}"/>`,
+  volcano: (x, y, r) =>
+    `<path d="M${num(x)},${num(y - r)} L${num(x + r)},${num(y + r * 0.8)} L${num(x - r)},${num(y + r * 0.8)} Z"/>`,
+  bridge: (x, y, r) =>
+    `<path d="M${num(x - r * 1.2)},${num(y + r * 0.6)} H${num(x + r * 1.2)} M${num(x - r)},${num(y + r * 0.6)} Q${num(x)},${num(y - r * 1.8)} ${num(x + r)},${num(y + r * 0.6)}"/>`,
+};
 /** A mark's half-width, as a share of the window's width. */
 const PORT_MARK_RATIO = 0.0042;
+/** The least half-width of a mark in CSS pixels, where the width the map is shown at is known. */
+const LEAST_MARK = 4.5;
+
+const markRadius = (box: MapBox, shownWidth?: number): number =>
+  box.width * Math.max(PORT_MARK_RATIO, shownWidth ? LEAST_MARK / shownWidth : 0);
 
 /**
  * The tier a window shows: 1 across more than 3,000 km, 2 across more than 1,000 km, else 3.
@@ -156,7 +180,7 @@ export function placePorts(
   const kilometres = windowKilometres(map, box);
   if (kilometres === null) return [];
   const tier = options.tier ?? portTierFor(kilometres);
-  const reach = box.width * PORT_MARK_RATIO * 2;
+  const reach = markRadius(box, options.shownWidth) * 2;
   const countries = countriesNamed(map);
   const placed: ChizuPortPlaced[] = [];
   for (const port of ports) {
@@ -196,8 +220,9 @@ export function portName(port: Pick<ChizuPort, "name">, language: ChizuLanguage)
 }
 
 /**
- * The places as SVG, for `drawChizu`: a `<g class="cz-ports">` holding a `<g class="cz-port cz-airport|cz-harbour" data-port="…">`
- * for each mark, a diamond for an airport and a ring for a harbour, each with its `<title>`. Empty when none fits.
+ * The places as SVG, for `drawChizu`: a `<g class="cz-ports">` holding a `<g class="cz-port cz-airport" data-port="…">`
+ * for each mark (or `cz-harbour`, `cz-volcano`, `cz-bridge`): a diamond for an airport, a ring for a harbour, a triangle
+ * for a volcano and an arch on its deck for a bridge, each with its `<title>`. Empty when none fits.
  *
  * @param map - The map the places go on.
  * @param ports - The places to choose from.
@@ -215,13 +240,9 @@ export function portsSvg(
 ): string {
   const placed = placePorts(map, ports, box, offsets, options);
   if (placed.length === 0) return "";
-  const r = box.width * PORT_MARK_RATIO;
+  const r = markRadius(box, options.shownWidth);
   const marks = placed.map(({ port, x, y }) => {
-    const shape =
-      port.kind === "airport"
-        ? `<path d="M${num(x)},${num(y - r)} L${num(x + r)},${num(y)} L${num(x)},${num(y + r)} L${num(x - r)},${num(y)} Z"/>`
-        : `<circle cx="${num(x)}" cy="${num(y)}" r="${num(r)}"/>`;
-    return `<g class="cz-port cz-${port.kind}" data-port="${escapeXml(port.id)}" data-kind="${port.kind}"><title>${escapeXml(portName(port, options.language))}</title>${shape}</g>`;
+    return `<g class="cz-port cz-${port.kind}" data-port="${escapeXml(port.id)}" data-kind="${port.kind}"><title>${escapeXml(portName(port, options.language))}</title>${MARKS[port.kind](x, y, r)}</g>`;
   });
   return `<g class="cz-ports">${marks.join("")}</g>`;
 }

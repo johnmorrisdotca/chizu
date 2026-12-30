@@ -43,6 +43,7 @@ import {
   showPart,
 } from "./demo-maps.js";
 import { chooseOverlays, overlayOptions } from "./demo-overlays.js";
+import { choosePlaces, PLACES, showPlaces, showPlacesNote } from "./demo-places.js";
 import {
   answer,
   checkTyped,
@@ -121,6 +122,13 @@ function settings() {
   );
   seg($("features"), FEATURE_MODES, state.features, chooseFeatures, (value) => say("featureModes")[value]);
   seg($("cities"), [false, true], state.cities, chooseCities, (value) => say(value ? "on" : "off"));
+  seg(
+    $("places"),
+    PLACES,
+    state.places,
+    (value) => choosePlaces(value, settings),
+    (value) => say("placeKinds")[value],
+  );
   seg($("overlays"), [false, true], state.overlays, chooseOverlays, (value) => say(value ? "on" : "off"));
   seg(
     $("view"),
@@ -130,6 +138,7 @@ function settings() {
     (value) => say("viewChoices")[value],
   );
   showViewNote();
+  showPlacesNote();
   seg(
     $("polish"),
     [false, true],
@@ -289,6 +298,7 @@ host.dataset.map = state.map.id;
 refreshAll();
 showPart();
 chooseMode(state.mode);
+if (state.places !== "off") void showPlaces();
 // An address may name the place to start on: ?select=13.
 if (state.mode === "explore" && regionOf(params.get("select"))) choosePlace(params.get("select"));
 host.dataset.ready = "true";

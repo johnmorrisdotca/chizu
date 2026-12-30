@@ -2,6 +2,7 @@ import { country } from "@johnmorrisdotca/kuni";
 import { loadCities } from "@johnmorrisdotca/kuni/cities";
 import { beforeAll, describe, expect, it } from "vitest";
 import { AIRPORTS } from "./airports-entry.ts";
+import { BRIDGES } from "./bridges-entry.ts";
 import { CHIZU_COUNTRIES } from "./data/countries.data.ts";
 import WORLD from "./data/world.data.ts";
 import { HARBOURS } from "./harbours-entry.ts";
@@ -15,6 +16,7 @@ import {
 } from "./load-entry.ts";
 import { type ChizuTag, type ChizuTaggable, findPlaces, placeTags, TAGS } from "./tags-entry.ts";
 import type { ChizuFeature, ChizuRegion } from "./types.ts";
+import { VOLCANOES } from "./volcanoes-entry.ts";
 
 const tags: readonly ChizuTag[] = TAGS;
 const byId = new Map(tags.map((tag) => [tag.id, tag]));
@@ -37,6 +39,8 @@ const everything = (): ChizuTaggable[] => [
   ...CHIZU_COUNTRIES,
   ...AIRPORTS,
   ...HARBOURS,
+  ...VOLCANOES,
+  ...BRIDGES,
   ...cities,
 ];
 
@@ -96,6 +100,8 @@ describe("the kinds of place", () => {
     expect(inland.length).toBeGreaterThan(900);
     expect(new Set(inland.map((one) => one.group))).toEqual(new Set(["lakes", "rivers"]));
     expect(findPlaces(HARBOURS, "port cities")).toHaveLength(HARBOURS.length);
+    expect(findPlaces(VOLCANOES, "火山")).toHaveLength(VOLCANOES.length);
+    expect(findPlaces(BRIDGES, "bridges")).toHaveLength(BRIDGES.length);
     expect(findPlaces(AIRPORTS, "port cities")).toEqual([]);
     expect(new Set(findPlaces(features, "sea passages").map((one) => one.kind))).toEqual(
       new Set(["strait", "channel"]),

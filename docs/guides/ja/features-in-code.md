@@ -42,6 +42,23 @@ const svg = drawChizu(WORLD, { ports: [...AIRPORTS, ...HARBOURS], language: "ja"
 console.log(AIRPORTS.length, HARBOURS.length, svg.includes('data-port="hnd"'));   // 600 1081 true
 ```
 
+- **火山、橋、プレートの境界**。よく知られた 312 の火山（標高付き）と、有名な橋や特に長い橋 109 本（最大スパンと全長付き）も `ports` に渡せます。`PLATE_EDGES` は地球のプレートが接する線で、どちらのプレートが沈み込むかも分かります。[docs/volcanoes-bridges-plates.md](../../volcanoes-bridges-plates.md)。
+
+```ts
+import WORLD from "@johnmorrisdotca/chizu/world";
+import { type ChizuOverlay } from "@johnmorrisdotca/chizu";
+import { drawChizu } from "@johnmorrisdotca/chizu/draw";
+import { VOLCANOES } from "@johnmorrisdotca/chizu/volcanoes";
+import { BRIDGES } from "@johnmorrisdotca/chizu/bridges";
+import { PLATE_EDGES } from "@johnmorrisdotca/chizu/plates";
+
+const overlays: ChizuOverlay[] = PLATE_EDGES.flatMap((edge) =>
+  edge.lines.map((line) => ({ kind: "line", points: line.map(([lon, lat]) => [lat, lon] as const) })),
+);
+const svg = drawChizu(WORLD, { ports: [...VOLCANOES, ...BRIDGES], overlays });
+console.log(VOLCANOES.length, BRIDGES.length, svg.includes('data-port="mount-fuji"'));   // 312 109 true
+```
+
 - **名前は今、英語と日本語**です。すべての国に両方の名前、日常の短い呼び名（アメリカ合衆国なら アメリカ）、かなの読みがあり、1,378 のうち 1,377 の地域に日本語名があります（ビルド時に [kuni 国](https://github.com/johnmorrisdotca/kuni) から読みます）。**スペイン語、ドイツ語、中国語の名前は予定していますが、まだ始めていません**。ほかの言語は、自分の表を渡します（[言語](access.md#言語)）。
 
 ```ts

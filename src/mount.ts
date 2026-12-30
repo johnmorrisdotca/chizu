@@ -220,7 +220,7 @@ export function mountChizu(host: HTMLElement, initial: ChizuMountOptions): Chizu
           }
         : {}),
       ...(named ? { cities: named, ...(options.cityOptions ? { cityOptions: options.cityOptions } : {}) } : {}),
-      ...drawnOver(options),
+      ...drawnOver(options, stage.clientWidth),
     });
     stage.dataset.detail = String(drawing !== map);
     stage.style.aspectRatio = `${map.width} / ${map.height}`;

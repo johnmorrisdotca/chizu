@@ -95,7 +95,7 @@ const TYPE_TAGS: Readonly<Record<string, ChizuTagId>> = {
 };
 
 /**
- * What can be given to `placeTags` and searched by `findPlaces`: a feature of a layer, an airport or harbour, a country,
+ * What can be given to `placeTags` and searched by `findPlaces`: a feature of a layer, an airport, harbour, volcano or bridge, a country,
  * a region of a map or a city, as this package gives them.
  *
  * @example
@@ -145,7 +145,8 @@ function countryTags(code: string): ChizuTagId[] {
 function ownTags(place: ChizuTaggable): readonly ChizuTagId[] {
   if (place.group !== undefined && FEATURE_GROUPS.has(place.group))
     return FEATURE_TAGS[place.kind as ChizuFeatureKind] ?? [];
-  if (place.kind === "airport" || place.kind === "harbour") return [place.kind];
+  if (place.kind === "airport" || place.kind === "harbour" || place.kind === "volcano" || place.kind === "bridge")
+    return [place.kind];
   if (place.lat !== undefined) {
     if (place.capital === "national") return ["national-capital"];
     return place.capital === "subdivision" ? ["regional-capital"] : ["city"];
@@ -176,7 +177,7 @@ function ownTags(place: ChizuTaggable): readonly ChizuTagId[] {
  * // [ 'inland-water', 'lake', 'water' ]
  * ```
  *
- * @param place - A feature, airport, harbour, country, map region or city from this package.
+ * @param place - A feature, airport, harbour, volcano, bridge, country, map region or city from this package.
  * @returns Its tag IDs, sorted.
  */
 export function placeTags(place: ChizuTaggable): ChizuTagId[] {
@@ -255,7 +256,7 @@ export type FindPlacesOptions = {
  * // Lake Biwa, Ishikari River, Tone River, Mogami River
  * ```
  *
- * @param places - Features, airports, harbours, countries, map regions or cities.
+ * @param places - Features, airports, harbours, volcanoes, bridges, countries, map regions or cities.
  * @param text - What to look for. An empty text keeps every place that passes the filter.
  * @param options - Kinds to keep.
  * @returns The matching places, best first, in the order given within a rank.

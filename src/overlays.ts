@@ -246,15 +246,14 @@ export function redrawOverlays(stage: Element, map: ChizuMap, overlays: readonly
   return true;
 }
 
-/** What a mounted map hands `drawChizu` to draw over the land: its overlays, runways, airports and harbours. */
+/** What a mounted map, shown `shownWidth` pixels wide, hands `drawChizu` to draw over the land: its overlays, runways and places. */
 export function drawnOver(
   options: ChizuMountOptions,
+  shownWidth: number,
 ): Pick<ChizuDrawOptions, "overlays" | "runways" | "ports" | "portOptions"> {
   return {
     ...(options.overlays ? { overlays: options.overlays } : {}),
     ...(options.runways ? { runways: options.runways } : {}),
-    ...(options.ports
-      ? { ports: options.ports, ...(options.portOptions ? { portOptions: options.portOptions } : {}) }
-      : {}),
+    ...(options.ports ? { ports: options.ports, portOptions: { shownWidth, ...options.portOptions } } : {}),
   };
 }

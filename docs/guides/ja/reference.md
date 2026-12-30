@@ -19,6 +19,9 @@ description: すべての入口、色のプロパティ、制限です。
 | `@johnmorrisdotca/chizu/cities` | `drawChizu` の `cities` 用の kuni の都市（任意の peer `@johnmorrisdotca/kuni` 1.6.0 以降が必要。サイズは kuni 込み） |
 | `@johnmorrisdotca/chizu/airports` | `drawChizu` の `ports` 用の空港 |
 | `@johnmorrisdotca/chizu/harbours` | `ports` 用の港 |
+| `@johnmorrisdotca/chizu/volcanoes` | `ports` 用の火山 |
+| `@johnmorrisdotca/chizu/bridges` | `ports` 用の橋 |
+| `@johnmorrisdotca/chizu/plates` | `overlays` 用のプレートの境界：`PLATE_EDGES`、`PLATE_NAMES`、`PLATES_CREDIT` |
 | `@johnmorrisdotca/chizu/runways` | `drawChizu` の `runways` 用の滑走路 |
 | `@johnmorrisdotca/chizu/load` | 必要なファイルを読み込みます：`loadCountry`、`loadDivisions`、`loadFeatures`、`loadWorldDetail`、`COUNTRY_CODES`、`DIVISIONS_CODES`、`FEATURE_MAPS` |
 | `@johnmorrisdotca/chizu/world` | 世界地図（既定のエクスポートと `WORLD`） |
@@ -66,6 +69,8 @@ description: すべての入口、色のプロパティ、制限です。
 | `--cz-feature-selected` | 選んだ地物 | `#4f9bd6` | `#3f8cc6` |
 | `--cz-airport` | 空港の印 | `#2f78b5` | `#7cc4ff` |
 | `--cz-harbour` | 港の輪 | `#1f8a6a` | `#5fd3a6` |
+| `--cz-volcano` | 火山の印 | `#c4472b` | `#ff8a66` |
+| `--cz-bridge` | 橋の印 | `#7a4fa3` | `#c9a2f2` |
 | `--cz-runway` | 滑走路 | `#4b4f58` | `#b9bdc7` |
 | `--cz-font` | 名前と番号のフォント | システムのフォント（日本語は Hiragino と Noto Sans JP） | 同じ |
 

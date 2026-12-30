@@ -1,6 +1,6 @@
 {
   "name": "@johnmorrisdotca/chizu",
-  "version": "2.4.3",
+  "version": "2.5.0",
   "description": "Chizu 地図 — SVG maps for JavaScript: world and country outlines, 33 countries' regions, English/Japanese names, pan and zoom, insets, geography quizzes and numbered callouts. Zero dependencies.",
   "keywords": [
     "airports",
@@ -100,6 +100,21 @@
       "types": "./dist/harbours-entry.d.ts",
       "import": "./dist/harbours-entry.js",
       "default": "./dist/harbours-entry.js"
+    },
+    "./volcanoes": {
+      "types": "./dist/volcanoes-entry.d.ts",
+      "import": "./dist/volcanoes-entry.js",
+      "default": "./dist/volcanoes-entry.js"
+    },
+    "./bridges": {
+      "types": "./dist/bridges-entry.d.ts",
+      "import": "./dist/bridges-entry.js",
+      "default": "./dist/bridges-entry.js"
+    },
+    "./plates": {
+      "types": "./dist/plates-entry.d.ts",
+      "import": "./dist/plates-entry.js",
+      "default": "./dist/plates-entry.js"
     },
     "./runways": {
       "types": "./dist/runways-entry.d.ts",
@@ -3094,6 +3109,8 @@
     "data:wikidata": "node scripts/wikidata.mjs",
     "data:ports": "node scripts/build-ports.mjs",
     "data:ports-wikidata": "node scripts/wikidata-ports.mjs",
+    "data:sights": "node scripts/build-sights.mjs",
+    "data:sights-wikidata": "node scripts/wikidata-sights.mjs",
     "docs:site": "pnpm build && kazoku-docs-site build",
     "docs:check": "pnpm build && kazoku-docs-site check",
     "size": "kazoku-docs-site size",
