@@ -27,6 +27,8 @@ what it was made from.
 | `runways`: the open runways of those airports, each from its two measured ends, with its width | OurAirports' `airports.csv` and `runways.csv` (https://github.com/davidmegginson/ourairports-data) at commit `13c732d99cd8a0147f3a42533bff671bcb8000cf`, read 2026-11-18, kept to the airports shipped; the airport is matched by its ICAO code (else IATA) and a point within 15 km of Wikidata's | The Unlicense (public domain) |
 | `harbours`: the 1,081 harbours, their tiers and places | Natural Earth 5.1.2 ports at 1:10m (`ne_10m_ports`), whose size rank (`scalerank`) gives the tier; the country is the Natural Earth 1:50m country that holds the point | Public domain |
 | `harbours`: the Japanese names | Wikidata, asked by `scripts/wikidata-ports.mjs` and kept in `scripts/data-wikidata-ports.json`; see [docs/ports.md](docs/ports.md) for the port IDs and place matches used in the label update | CC0 |
+| `volcanoes` and `bridges`: 312 volcanoes and 109 bridges, their order, points, heights, spans, lengths and names | Wikidata, asked by `scripts/wikidata-sights.mjs` on 2026-12-30 and kept in `scripts/data-wikidata-sights.json`; the country is the Natural Earth 1:50m country that holds the point; the few names and figures put right are in `scripts/sights-config.mjs` | CC0 (Wikidata), public domain (Natural Earth) |
+| `plates`: the edges of the Earth's plates | PB2002, Peter Bird (2003), as GeoJSON by Hugo Ahlenius, Nordpil (https://github.com/fraxen/tectonicplates) at commit `339b0c56563c118307b1f4542703047f5f698fae` | Open Data Commons Attribution License 1.0 (ODC-By), see below |
 | The readings of the three places kuni does not have, the names that tell two regions of one map apart (Cork City), and the table of which ISO code a region has when Natural Earth's is out of date; the short Japanese name of Northern Cyprus (北キプロス) in `world-geo` | Written for this package, in `scripts/data-config.mjs` | MIT |
 
 ## kuni and Unicode CLDR
@@ -278,6 +280,26 @@ The ends are rounded to five places of a degree (about a metre) and the width to
 - **The NGA World Port Index** (https://msi.nga.mil/Publications/WPI): the page answered 503 on 2026-11-18, so its
   terms were not read and no file of it is used. The harbours' size is Natural Earth's own rank, not the Index's classes.
 - **OpenStreetMap** and any share-alike or non-commercial list: left out, whatever its quality.
+
+## Volcanoes, bridges and plate edges
+
+The volcanoes (`@johnmorrisdotca/chizu/volcanoes`), the bridges (`/bridges`) and the plate edges (`/plates`) are made by
+`scripts/build-sights.mjs` (`pnpm data:sights`) from two sources, and nothing else. The terms were read on 2026-12-30.
+
+**Wikidata**, for the volcanoes and the bridges: CC0, as quoted above. Each item's point, English and Japanese labels,
+height (P2044) or longest span (P2787) and length (P2043), and the number of Wikipedias that write of it, which gives the
+order. Where Wikidata has no Japanese label, the name was written for this package. Three spans it lacks are the bridges'
+own published figures (`FIGURES` in `scripts/sights-config.mjs`).
+
+**The plate edges** contain information from "World tectonic plates and boundaries" by Hugo Ahlenius, Nordpil
+(https://github.com/fraxen/tectonicplates), which is made available under the Open Data Commons Attribution License 1.0
+(https://opendatacommons.org/licenses/by/1-0/). It is a conversion of PB2002: Peter Bird, "An updated digital model of plate
+boundaries", Geochemistry Geophysics Geosystems, 4(3), 1027, 2003 (https://doi.org/10.1029/2001GC000252). This package
+rounds the lines to two places of a degree, puts the lines of each two plates together and adds the plates' names. The
+licence lets anyone copy, change and sell the data as long as this notice is kept with it and anything made from it and
+shown says where it came from: show `PLATES_CREDIT`.
+
+**Not used.** The Smithsonian's Global Volcanism Program: its terms page could not be read, so nothing of it is used.
 
 ## Not carried
 

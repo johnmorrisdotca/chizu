@@ -93,6 +93,10 @@ const pageParts = {
     "Name the cities on the world and on a country's own map: the biggest on the whole world, more as you zoom in, each name beside its dot where it covers no other. Off, the map is as it always was. The cities are kuni's, fetched the first time you turn them on. A map of a country's regions has no cities.",
     "世界地図と国の地図に、都市の名前を表示します。世界全体では大きな都市だけを表示し、拡大するほど多くの都市を表示します。名前は点の横の、ほかの名前に重ならない位置に置きます。「なし」なら、いつもの地図のままです。都市のデータはkuniのもので、はじめて「あり」にしたときに読み込みます。地方に分けた地図には都市を表示しません。",
   ]),
+  rowPlaces: row("places", "places", [
+    "Mark the world's busiest airports, its largest harbours, its best known volcanoes or its famous bridges, more of them as you zoom in, or draw the edges of the Earth's plates: thick where one plate goes under another. Shown on the world and on a country's own map; a map of a country's regions has none. Each list is fetched the first time you choose it.",
+    "利用の多い空港、大きな港、よく知られた火山、有名な橋に印を付けます。拡大するほど印が増えます。「プレートの境界」では地球のプレートの境目を描き、一方が沈み込む所は太い線になります。世界地図と国の地図に表示します。地方に分けた地図には表示しません。データは、はじめて選んだときに読み込みます。",
+  ]),
   rowOverlays: row("overlays", "overlays", [
     "Draw lines, a mark and a shaded area over the map from numbers: the night side as it is now, a sample satellite's last half orbit and its next one (unbroken across the date line), and where it is. The page works the numbers out; the map only draws them, and draws only them again when they change.",
     "数値から、線、点、塗りつぶした範囲を地図に重ねて描きます。いまの夜の側、例として人工衛星のさっきの半周と次の1周（日付変更線をまたいでも途切れません）、いまの位置です。数値はページが計算し、地図は描くだけです。数値が変わったときは、それだけを描き直します。",

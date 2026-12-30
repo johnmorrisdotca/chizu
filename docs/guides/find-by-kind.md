@@ -2,7 +2,7 @@
 title: Find places by kind
 section: how-to
 order: 18
-description: Search features, airports, harbours, countries, regions and cities by what they are, in English or Japanese.
+description: Search features, airports, harbours, volcanoes, bridges, countries, regions and cities by what they are, in English or Japanese.
 ---
 
 ## Search a list by kind
@@ -24,4 +24,4 @@ console.log(placeTags(japan.features.find((one) => one.name === "Lake Biwa")!));
 
 ## What the kinds are
 
-A feature has a kind from its Natural Earth class, an airport or harbour from its layer, a city from whether it is a capital, a country from whether kuni counts it a territory, and a region of a country from Natural Earth's word for it (province, state, prefecture and so on). Where that word misleads, as for Spain's provinces or Russia's krais, the kind is put right. A word with no kind of its own, such as canton, stays a subdivision, and a plateau or plain is a landform that its own name finds. Islands and coasts have no kind, because the data does not say which places are either.
+A feature has a kind from its Natural Earth class, an airport, harbour, volcano or bridge from its layer, a city from whether it is a capital, a country from whether kuni counts it a territory, and a region of a country from Natural Earth's word for it (province, state, prefecture and so on). Where that word misleads, as for Spain's provinces or Russia's krais, the kind is put right. A word with no kind of its own, such as canton, stays a subdivision, and a plateau or plain is a landform that its own name finds. Islands and coasts have no kind, because the data does not say which places are either.

@@ -42,8 +42,8 @@ export function sampleOverlays(date = new Date()) {
   ];
 }
 
-/** The overlays of the demo's present setting: none unless they are on. */
-export const overlayOptions = (on) => ({ overlays: on ? sampleOverlays() : [] });
+/** The overlays of the demo's present setting: the plates' edges when Places asks for them, and the sample when it is on. */
+export const overlayOptions = (on) => ({ overlays: [...state.placeLines, ...(on ? sampleOverlays() : [])] });
 
 export function chooseOverlays(value) {
   state.overlays = value;

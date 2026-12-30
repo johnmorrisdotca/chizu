@@ -42,6 +42,23 @@ const svg = drawChizu(WORLD, { ports: [...AIRPORTS, ...HARBOURS], language: "ja"
 console.log(AIRPORTS.length, HARBOURS.length, svg.includes('data-port="hnd"'));   // 600 1081 true
 ```
 
+- **Volcanoes, bridges and plate edges**. The 312 best known volcanoes, each with its height, and 109 famous or very long bridges, each with its span and length, go in `ports` too. `PLATE_EDGES` holds the lines where the Earth's plates meet and says which plate goes under. [docs/volcanoes-bridges-plates.md](../volcanoes-bridges-plates.md).
+
+```ts
+import WORLD from "@johnmorrisdotca/chizu/world";
+import { type ChizuOverlay } from "@johnmorrisdotca/chizu";
+import { drawChizu } from "@johnmorrisdotca/chizu/draw";
+import { VOLCANOES } from "@johnmorrisdotca/chizu/volcanoes";
+import { BRIDGES } from "@johnmorrisdotca/chizu/bridges";
+import { PLATE_EDGES } from "@johnmorrisdotca/chizu/plates";
+
+const overlays: ChizuOverlay[] = PLATE_EDGES.flatMap((edge) =>
+  edge.lines.map((line) => ({ kind: "line", points: line.map(([lon, lat]) => [lat, lon] as const) })),
+);
+const svg = drawChizu(WORLD, { ports: [...VOLCANOES, ...BRIDGES], overlays });
+console.log(VOLCANOES.length, BRIDGES.length, svg.includes('data-port="mount-fuji"'));   // 312 109 true
+```
+
 - **Names in English and Japanese today.** Every country is named in both, with the everyday short name (アメリカ for アメリカ合衆国) and the reading in kana, and 1,377 of the 1,378 regions have a Japanese name, read from [kuni 国](https://github.com/johnmorrisdotca/kuni) at build time. **Spanish, German and Chinese names are planned and not started**; any other language is a table of your own ([Languages](access.md#languages)).
 
 ```ts

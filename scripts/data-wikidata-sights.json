@@ -1,0 +1,7290 @@
+{
+  "retrieved": "2026-12-30",
+  "volcanoes": [
+    {
+      "q": "Q7296",
+      "links": 188,
+      "en": "Mount Kilimanjaro",
+      "ja": "キリマンジャロ",
+      "point": "Point(37.359166666 -3.066666666)",
+      "countries": ["TZ"],
+      "elevation": 5895
+    },
+    {
+      "q": "Q39231",
+      "links": 148,
+      "en": "Mount Fuji",
+      "ja": "富士山",
+      "point": "Point(138.7275 35.360555555)",
+      "countries": ["JP"],
+      "elevation": 3777.24
+    },
+    {
+      "q": "Q524",
+      "links": 136,
+      "en": "Mount Vesuvius",
+      "ja": "ヴェスヴィオ",
+      "point": "Point(14.42919 40.82261)",
+      "countries": ["IT"],
+      "elevation": 1297
+    },
+    {
+      "q": "Q16990",
+      "links": 125,
+      "en": "Mount Etna",
+      "ja": "エトナ火山",
+      "point": "Point(14.993220288 37.750834514)",
+      "countries": ["IT"],
+      "elevation": 3403
+    },
+    {
+      "q": "Q43105",
+      "links": 113,
+      "en": "Mount Elbrus",
+      "ja": "エルブルス山",
+      "point": "Point(42.437875 43.35254)",
+      "countries": ["RU"],
+      "elevation": 5642
+    },
+    {
+      "q": "Q72303",
+      "links": 112,
+      "en": "Mount Ararat",
+      "ja": "アララト山",
+      "point": "Point(44.298333333 39.701944444)",
+      "countries": ["TR"],
+      "elevation": 5137
+    },
+    {
+      "q": "Q38954",
+      "links": 105,
+      "en": "Teide",
+      "ja": "テイデ山",
+      "point": "Point(-16.643611111 28.272638888)",
+      "countries": ["ES"],
+      "elevation": 3715
+    },
+    {
+      "q": "Q82613",
+      "links": 94,
+      "en": "Krakatoa",
+      "ja": "クラカタウ",
+      "point": "Point(105.423 -6.102)",
+      "countries": ["ID"],
+      "elevation": 813
+    },
+    {
+      "q": "Q172070",
+      "links": 89,
+      "en": "Mount Kenya",
+      "ja": "ケニア山",
+      "point": "Point(37.2 -0.1)",
+      "countries": ["KE"],
+      "elevation": 5199
+    },
+    {
+      "q": "Q131230",
+      "links": 87,
+      "en": "Mauna Kea",
+      "ja": "マウナ・ケア山",
+      "point": "Point(-155.468055555 19.820555555)",
+      "countries": ["US"],
+      "elevation": 4207.3
+    },
+    {
+      "q": "Q131148",
+      "links": 85,
+      "en": "Stromboli",
+      "ja": "ストロンボリ島",
+      "point": "Point(15.2233 38.804)",
+      "countries": ["IT"],
+      "elevation": 926
+    },
+    {
+      "q": "Q14081",
+      "links": 84,
+      "en": "Chimborazo",
+      "ja": "チンボラソ",
+      "point": "Point(-78.8175 -1.469166666)",
+      "countries": ["EC"],
+      "elevation": 6263.47
+    },
+    {
+      "q": "Q4675",
+      "links": 82,
+      "en": "Mount St. Helens",
+      "ja": "セント・ヘレンズ山",
+      "point": "Point(-122.189444444 46.200277777)",
+      "countries": ["US"],
+      "elevation": 2549
+    },
+    {
+      "q": "Q134108",
+      "links": 80,
+      "en": "Mount Merapi",
+      "ja": "ムラピ山",
+      "point": "Point(110.446111111 -7.541388888)",
+      "countries": ["ID"],
+      "elevation": 2968
+    },
+    {
+      "q": "Q40758",
+      "links": 80,
+      "en": "Mount Damavand",
+      "ja": "ダマーヴァンド山",
+      "point": "Point(52.109166666 35.955277777)",
+      "countries": ["IR"],
+      "elevation": 5628
+    },
+    {
+      "q": "Q159762",
+      "links": 78,
+      "en": "Mauna Loa",
+      "ja": "マウナ・ロア山",
+      "point": "Point(-155.6 19.483333333)",
+      "countries": ["US"],
+      "elevation": 4169.4
+    },
+    {
+      "q": "Q183360",
+      "links": 78,
+      "en": "Lake Toba",
+      "ja": "トバ湖",
+      "point": "Point(98.8875 2.67)",
+      "countries": ["ID"],
+      "elevation": 905
+    },
+    {
+      "q": "Q107635",
+      "links": 77,
+      "en": "Mount Paektu",
+      "ja": "白頭山",
+      "point": "Point(126.83 40.94)",
+      "countries": ["CN", "KP"],
+      "elevation": 2744
+    },
+    {
+      "q": "Q39651",
+      "links": 76,
+      "en": "Eyjafjallajökull",
+      "ja": "エイヤフィヤトラヨークトル",
+      "point": "Point(-19.6 63.633333333)",
+      "countries": ["IS"],
+      "elevation": 1651
+    },
+    {
+      "q": "Q168714",
+      "links": 73,
+      "en": "Mount Tambora",
+      "ja": "タンボラ山",
+      "point": "Point(117.992777777 -8.245277777)",
+      "countries": ["ID"],
+      "elevation": 2850
+    },
+    {
+      "q": "Q233836",
+      "links": 73,
+      "en": "Ojos del Salado",
+      "ja": "オホス・デル・サラード",
+      "point": "Point(-68.541388888 -27.109722222)",
+      "countries": ["AR", "CL"],
+      "elevation": 6893
+    },
+    {
+      "q": "Q181157",
+      "links": 72,
+      "en": "Popocatépetl",
+      "ja": "ポポカテペトル山",
+      "point": "Point(-98.623434 19.023386)",
+      "countries": ["MX"],
+      "elevation": 5454
+    },
+    {
+      "q": "Q1484",
+      "links": 71,
+      "en": "Mayon",
+      "ja": "マヨン山",
+      "point": "Point(123.685 13.256666666)",
+      "countries": ["PH"],
+      "elevation": 2462
+    },
+    {
+      "q": "Q1451",
+      "links": 70,
+      "en": "Mount Pinatubo",
+      "ja": "ピナトゥボ山",
+      "point": "Point(120.35 15.13)",
+      "countries": ["PH"],
+      "elevation": 1486
+    },
+    {
+      "q": "Q188982",
+      "links": 69,
+      "en": "Mount Erebus",
+      "ja": "エレバス山",
+      "point": "Point(167.283333333 -77.533333333)",
+      "elevation": 3794
+    },
+    {
+      "q": "Q194057",
+      "links": 69,
+      "en": "Mount Rainier",
+      "ja": "レーニア山",
+      "point": "Point(-121.760277777 46.851666666)",
+      "countries": ["US"],
+      "elevation": 4389
+    },
+    {
+      "q": "Q181476",
+      "links": 66,
+      "en": "Cotopaxi",
+      "ja": "コトパクシ山",
+      "point": "Point(-78.42889 -0.68917)",
+      "countries": ["EC"],
+      "elevation": 5897
+    },
+    {
+      "q": "Q238147",
+      "links": 66,
+      "en": "Pico de Orizaba",
+      "ja": "オリサバ山",
+      "point": "Point(-97.27 19.03)",
+      "countries": ["MX"],
+      "elevation": 5636
+    },
+    {
+      "q": "Q188698",
+      "links": 65,
+      "en": "Kīlauea",
+      "ja": "キラウエア火山",
+      "point": "Point(-155.286762 19.421097)",
+      "countries": ["US"],
+      "elevation": 1247
+    },
+    {
+      "q": "Q194215",
+      "links": 65,
+      "en": "Île Amsterdam",
+      "ja": "アムステルダム島",
+      "point": "Point(77.554722222 -37.825833333)",
+      "countries": ["FR"],
+      "elevation": 867
+    },
+    {
+      "q": "Q178124",
+      "links": 63,
+      "en": "Surtsey",
+      "ja": "スルツェイ島",
+      "point": "Point(-20.604713791 63.30402566)",
+      "countries": ["IS"],
+      "elevation": 155
+    },
+    {
+      "q": "Q207680",
+      "links": 63,
+      "en": "Mount Kazbek",
+      "ja": "カズベキ山",
+      "point": "Point(44.518888888 42.696944444)",
+      "countries": ["RU"],
+      "elevation": 5033
+    },
+    {
+      "q": "Q184975",
+      "links": 62,
+      "en": "Hekla",
+      "ja": "ヘクラ山",
+      "point": "Point(-19.665833333 63.992222222)",
+      "countries": ["IS"],
+      "elevation": 1491
+    },
+    {
+      "q": "Q210252",
+      "links": 62,
+      "en": "Klyuchevskaya Sopka",
+      "ja": "クリュチェフスカヤ山",
+      "point": "Point(160.633333333 56.066666666)",
+      "countries": ["RU"],
+      "elevation": 4800
+    },
+    {
+      "q": "Q76309",
+      "links": 62,
+      "en": "Mount Pelée",
+      "ja": "プレー山",
+      "point": "Point(-61.165555555 14.813055555)",
+      "countries": ["FR"],
+      "elevation": 1397
+    },
+    {
+      "q": "Q190562",
+      "links": 60,
+      "en": "Mount Cameroon",
+      "ja": "カメルーン山",
+      "point": "Point(9.1725 4.216666666)",
+      "countries": ["CM"],
+      "elevation": 4095
+    },
+    {
+      "q": "Q207323",
+      "links": 59,
+      "en": "Vulcano",
+      "ja": "ヴルカーノ島",
+      "point": "Point(14.9658 38.4042)",
+      "countries": ["IT"],
+      "elevation": 500
+    },
+    {
+      "q": "Q214696",
+      "links": 59,
+      "en": "Mount Nyiragongo",
+      "ja": "ニーラゴンゴ山",
+      "point": "Point(29.25 -1.516666666)",
+      "countries": ["CD"],
+      "elevation": 3470
+    },
+    {
+      "q": "Q158470",
+      "links": 58,
+      "en": "Mount Agung",
+      "ja": "アグン山",
+      "point": "Point(115.507777777 -8.341944444)",
+      "countries": ["ID"],
+      "elevation": 3142
+    },
+    {
+      "q": "Q270158",
+      "links": 58,
+      "en": "Semeru",
+      "ja": "スメル山",
+      "point": "Point(112.916666666 -8.1)",
+      "countries": ["ID"],
+      "elevation": 3676
+    },
+    {
+      "q": "Q199903",
+      "links": 57,
+      "en": "Lake Taupō",
+      "ja": "タウポ湖",
+      "point": "Point(175.916666666 -38.816666666)",
+      "countries": ["NZ"],
+      "elevation": 356
+    },
+    {
+      "q": "Q204821",
+      "links": 57,
+      "en": "Île Saint-Paul",
+      "ja": "サンポール島",
+      "point": "Point(77.522222222 -38.73)",
+      "countries": ["FR"],
+      "elevation": 270
+    },
+    {
+      "q": "Q231620",
+      "links": 57,
+      "en": "Parícutin",
+      "ja": "パリクティン山",
+      "point": "Point(-102.251 19.493)",
+      "countries": ["MX"],
+      "elevation": 2800
+    },
+    {
+      "q": "Q455963",
+      "links": 57,
+      "en": "Mount Apo",
+      "ja": "アポ山",
+      "point": "Point(125.270833333 6.9875)",
+      "countries": ["PH"],
+      "elevation": 2954
+    },
+    {
+      "q": "Q214916",
+      "links": 56,
+      "en": "Llullaillaco",
+      "ja": "ユーヤイヤコ",
+      "point": "Point(-68.536666666 -24.719722222)",
+      "countries": ["AR", "CL"],
+      "elevation": 6723
+    },
+    {
+      "q": "Q233351",
+      "links": 54,
+      "en": "Nevado del Ruiz",
+      "ja": "ネバドデルルイス火山",
+      "point": "Point(-75.3225 4.895277777)",
+      "countries": ["CO"],
+      "elevation": 5389
+    },
+    {
+      "q": "Q242730",
+      "links": 53,
+      "en": "Mount Asama",
+      "ja": "浅間山",
+      "point": "Point(138.516666666 36.4)",
+      "countries": ["JP"],
+      "elevation": 2568
+    },
+    {
+      "q": "Q128841",
+      "links": 52,
+      "en": "Sakurajima",
+      "ja": "桜島",
+      "point": "Point(130.658055555 31.580555555)",
+      "countries": ["JP"],
+      "elevation": 1117
+    },
+    {
+      "q": "Q203726",
+      "links": 52,
+      "en": "Laki",
+      "ja": "ラキ火山",
+      "point": "Point(-18.23 64.0675)",
+      "countries": ["IS"],
+      "elevation": 812
+    },
+    {
+      "q": "Q207284",
+      "links": 52,
+      "en": "Mount Ruapehu",
+      "ja": "ルアペフ山",
+      "point": "Point(175.568611111 -39.281666666)",
+      "countries": ["NZ"],
+      "elevation": 2797
+    },
+    {
+      "q": "Q818475",
+      "links": 52,
+      "en": "Taal Volcano",
+      "ja": "タール火山",
+      "point": "Point(120.9975 14.01)",
+      "countries": ["PH"],
+      "elevation": 311
+    },
+    {
+      "q": "Q182913",
+      "links": 51,
+      "en": "Grímsvötn",
+      "ja": "グリムスヴォトン",
+      "point": "Point(-17.33 64.42)",
+      "countries": ["IS"],
+      "elevation": 1725
+    },
+    {
+      "q": "Q207678",
+      "links": 51,
+      "en": "Mount Sinabung",
+      "ja": "シナブン山",
+      "point": "Point(98.391944444 3.17)",
+      "countries": ["ID"],
+      "elevation": 2460
+    },
+    {
+      "q": "Q272593",
+      "links": 51,
+      "en": "Nevado Sajama",
+      "ja": "サハマ山",
+      "point": "Point(-68.883055555 -18.108055555)",
+      "countries": ["BO"],
+      "elevation": 6542
+    },
+    {
+      "q": "Q126804",
+      "links": 50,
+      "en": "Mount Erciyes",
+      "ja": "エルジェス山",
+      "point": "Point(35.45 38.531666666)",
+      "countries": ["TR"],
+      "elevation": 3916
+    },
+    {
+      "q": "Q733710",
+      "links": 50,
+      "en": "Mount Aso",
+      "ja": "阿蘇山",
+      "point": "Point(131.104166666 32.885)",
+      "countries": ["JP"]
+    },
+    {
+      "q": "Q152872",
+      "links": 49,
+      "en": "Ball's Pyramid",
+      "ja": "ボールズ・ピラミッド",
+      "point": "Point(159.251666666 -31.754166666)",
+      "countries": ["AU"],
+      "elevation": 572
+    },
+    {
+      "q": "Q494645",
+      "links": 49,
+      "en": "Hallasan",
+      "ja": "漢拏山",
+      "point": "Point(126.516666666 33.35)",
+      "countries": ["KR"],
+      "elevation": 1947.06
+    },
+    {
+      "q": "Q859376",
+      "links": 49,
+      "en": "Volcán de Fuego",
+      "ja": "フエゴ山",
+      "point": "Point(-90.880833333 14.474722222)",
+      "countries": ["GT"],
+      "elevation": 3765
+    },
+    {
+      "q": "Q201914",
+      "links": 48,
+      "en": "Katla",
+      "ja": "カトラ火山",
+      "point": "Point(-19.05 63.633333333)",
+      "countries": ["IS"],
+      "elevation": 1450
+    },
+    {
+      "q": "Q679590",
+      "links": 48,
+      "en": "Mount Bromo",
+      "ja": "ブロモ山",
+      "point": "Point(112.953888888 -7.943055555)",
+      "countries": ["ID"],
+      "elevation": 2329
+    },
+    {
+      "q": "Q847323",
+      "links": 48,
+      "en": "Rinjani",
+      "ja": "リンジャニ山",
+      "point": "Point(116.466666666 -8.416666666)",
+      "countries": ["ID"],
+      "elevation": 3726
+    },
+    {
+      "q": "Q903",
+      "links": 48,
+      "en": "Erta Ale",
+      "ja": "エルタ・アレ",
+      "point": "Point(40.6634 13.603)",
+      "countries": ["ET"],
+      "elevation": 613
+    },
+    {
+      "q": "Q1315012",
+      "links": 47,
+      "en": "Snæfellsjökull",
+      "ja": "スナイフェルスヨークトル",
+      "point": "Point(-23.77622792 64.807120486)",
+      "countries": ["IS"],
+      "elevation": 1446
+    },
+    {
+      "q": "Q207421",
+      "links": 47,
+      "en": "Tungurahua",
+      "ja": "トゥングラワ",
+      "point": "Point(-78.441666666 -1.466944444)",
+      "countries": ["EC"],
+      "elevation": 5016
+    },
+    {
+      "q": "Q235062",
+      "links": 47,
+      "en": "Galeras",
+      "ja": "ガレラス山",
+      "point": "Point(-77.366666666 1.216666666)",
+      "countries": ["CO"],
+      "elevation": 4276
+    },
+    {
+      "q": "Q664059",
+      "links": 47,
+      "en": "Iztaccihuatl",
+      "ja": "イスタクシワトル山",
+      "point": "Point(-98.64183 19.177995)",
+      "countries": ["MX"],
+      "elevation": 5230
+    },
+    {
+      "q": "Q746787",
+      "links": 47,
+      "en": "Ol Doinyo Lengai",
+      "ja": "オルドイニョ・レンガイ",
+      "point": "Point(35.913333333 -2.761666666)",
+      "countries": ["TZ"],
+      "elevation": 2960
+    },
+    {
+      "q": "Q791652",
+      "links": 47,
+      "en": "Avachinsky",
+      "ja": "アバチャ山",
+      "point": "Point(158.832777777 53.255)",
+      "countries": ["RU"],
+      "elevation": 2741
+    },
+    {
+      "q": "Q827728",
+      "links": 47,
+      "en": "Mount Kerinci",
+      "ja": "クリンチ山",
+      "point": "Point(101.264444 -1.696944)",
+      "countries": ["ID"],
+      "elevation": 3805
+    },
+    {
+      "q": "Q825347",
+      "links": 46,
+      "en": "Volcán de Colima",
+      "ja": "コリマ山",
+      "point": "Point(-103.618055555 19.511388888)",
+      "countries": ["MX"],
+      "elevation": 3850
+    },
+    {
+      "q": "Q309098",
+      "links": 45,
+      "en": "Mount Meru",
+      "ja": "メルー山",
+      "point": "Point(36.76025 -3.246780555)",
+      "countries": ["TZ"],
+      "elevation": 4562.13
+    },
+    {
+      "q": "Q499108",
+      "links": 45,
+      "en": "Pico do Fogo",
+      "ja": "フォゴ山",
+      "point": "Point(-24.340369444 14.949269444)",
+      "countries": ["CV"],
+      "elevation": 2829
+    },
+    {
+      "q": "Q620860",
+      "links": 45,
+      "en": "Mount Unzen",
+      "ja": "雲仙岳",
+      "point": "Point(130.298694 32.761342)",
+      "countries": ["JP"],
+      "elevation": 1486
+    },
+    {
+      "q": "Q695846",
+      "links": 45,
+      "en": "Nyamuragira",
+      "ja": "ニアムラギラ山",
+      "point": "Point(29.2 -1.408333333)",
+      "countries": ["CD"],
+      "elevation": 3058
+    },
+    {
+      "q": "Q814113",
+      "links": 45,
+      "en": "Beerenberg",
+      "ja": "ベーレンベルク山",
+      "point": "Point(-8.155880555 71.079666666)",
+      "countries": ["NO"],
+      "elevation": 2277
+    },
+    {
+      "q": "Q914225",
+      "links": 45,
+      "en": "Inaccessible Island",
+      "ja": "イナクセシブル島",
+      "point": "Point(-12.674444444 -37.3025)",
+      "countries": ["GB"],
+      "elevation": 511
+    },
+    {
+      "q": "Q732838",
+      "links": 44,
+      "en": "Mount Elgon",
+      "ja": "エルゴン山",
+      "point": "Point(34.5265 1.1185)",
+      "countries": ["KE", "UG"],
+      "elevation": 4321
+    },
+    {
+      "q": "Q1754806",
+      "links": 43,
+      "en": "Mount Ontake",
+      "ja": "御嶽山",
+      "point": "Point(137.480555555 35.893055555)",
+      "countries": ["JP"],
+      "elevation": 3067
+    },
+    {
+      "q": "Q255010",
+      "links": 43,
+      "en": "Parinacota",
+      "ja": "パリナコータ山",
+      "point": "Point(-69.145775 -18.162922)",
+      "countries": ["BO", "CL"],
+      "elevation": 6348
+    },
+    {
+      "q": "Q257441",
+      "links": 43,
+      "en": "Emi Koussi",
+      "ja": "エミクーシ山",
+      "point": "Point(18.551111111 19.789444444)",
+      "countries": ["TD"],
+      "elevation": 3445
+    },
+    {
+      "q": "Q275662",
+      "links": 43,
+      "en": "Mount Hood",
+      "ja": "フッド山",
+      "point": "Point(-121.695833333 45.373611111)",
+      "countries": ["US"],
+      "elevation": 3425.0443422
+    },
+    {
+      "q": "Q312930",
+      "links": 43,
+      "en": "Copahue",
+      "ja": "コパウエ山",
+      "point": "Point(-71.182763 -37.858635)",
+      "countries": ["AR", "CL"],
+      "elevation": 2997
+    },
+    {
+      "q": "Q748355",
+      "links": 43,
+      "en": "Mount Shasta",
+      "ja": "シャスタ山",
+      "point": "Point(-122.194888888 41.409197222)",
+      "countries": ["US"],
+      "elevation": 4322
+    },
+    {
+      "q": "Q839630",
+      "links": 43,
+      "en": "Koryaksky",
+      "ja": "コリャーク山",
+      "point": "Point(158.683333333 53.316666666)",
+      "countries": ["RU"],
+      "elevation": 3456
+    },
+    {
+      "q": "Q48877",
+      "links": 42,
+      "en": "Shiveluch",
+      "ja": "シベルチ山",
+      "point": "Point(161.362966666 56.653633333)",
+      "countries": ["RU"],
+      "elevation": 3283
+    },
+    {
+      "q": "Q515719",
+      "links": 42,
+      "en": "Haleakalā",
+      "ja": "ハレアカラ山",
+      "point": "Point(-156.25 20.718)",
+      "countries": ["US"],
+      "elevation": 3055
+    },
+    {
+      "q": "Q607372",
+      "links": 42,
+      "en": "Puy de Dôme",
+      "ja": "ピュイ・ド・ドーム",
+      "point": "Point(2.9624 45.772)",
+      "countries": ["FR"],
+      "elevation": 1465
+    },
+    {
+      "q": "Q737859",
+      "links": 42,
+      "en": "Mount Karisimbi",
+      "ja": "カリシンビ山",
+      "point": "Point(29.45 -1.5)",
+      "countries": ["CD", "RW"],
+      "elevation": 4507
+    },
+    {
+      "q": "Q928681",
+      "links": 42,
+      "en": "Mount Pico",
+      "ja": "ピコ山",
+      "point": "Point(-28.399166666 38.468611111)",
+      "countries": ["PT"],
+      "elevation": 2351
+    },
+    {
+      "q": "Q14052",
+      "links": 41,
+      "en": "Sangay",
+      "ja": "サンガイ山",
+      "point": "Point(-78.340833333 -2.0025)",
+      "countries": ["EC"],
+      "elevation": 5286
+    },
+    {
+      "q": "Q1018862",
+      "links": 40,
+      "en": "Bárðarbunga",
+      "ja": "バルダルブンガ山",
+      "point": "Point(-17.527777777 64.640833333)",
+      "countries": ["IS"],
+      "elevation": 2010
+    },
+    {
+      "q": "Q211665",
+      "links": 40,
+      "en": "Askja",
+      "ja": "アスキャ",
+      "point": "Point(-16.75 65.03)",
+      "countries": ["IS"],
+      "elevation": 1516
+    },
+    {
+      "q": "Q3143318",
+      "links": 40,
+      "en": "Hunga Tonga–Hunga Haʻapai",
+      "ja": "フンガ・トンガ",
+      "point": "Point(-175.3925 -20.545)",
+      "countries": ["TO"],
+      "elevation": 149
+    },
+    {
+      "q": "Q557077",
+      "links": 40,
+      "en": "Whakaari / White Island",
+      "ja": "ホワイト島",
+      "point": "Point(177.1825 -37.52)",
+      "countries": ["NZ"],
+      "elevation": 321
+    },
+    {
+      "q": "Q586212",
+      "links": 40,
+      "en": "Monte Pissis",
+      "ja": "ピシス山",
+      "point": "Point(-68.799166666 -27.755277777)",
+      "countries": ["AR"],
+      "elevation": 6795
+    },
+    {
+      "q": "Q594387",
+      "links": 40,
+      "en": "Mount Baker",
+      "ja": "ベーカー山",
+      "point": "Point(-121.8132008 48.7773426)",
+      "countries": ["US"],
+      "elevation": 3286
+    },
+    {
+      "q": "Q692922",
+      "links": 40,
+      "en": "Novarupta",
+      "ja": "ノバルプタ",
+      "point": "Point(-155.156666666 58.266666666)",
+      "countries": ["US"],
+      "elevation": 841
+    },
+    {
+      "q": "Q850051",
+      "links": 40,
+      "en": "Taranaki Maunga",
+      "ja": "タラナキ山",
+      "point": "Point(174.064722222 -39.296388888)",
+      "countries": ["NZ"],
+      "elevation": 2518
+    },
+    {
+      "q": "Q1048225",
+      "links": 39,
+      "en": "Villarrica",
+      "ja": "ビジャリカ山",
+      "point": "Point(-71.939166666 -39.42)",
+      "countries": ["CL"],
+      "elevation": 2850
+    },
+    {
+      "q": "Q26544",
+      "links": 39,
+      "en": "La Soufrière",
+      "ja": "スフリエール山",
+      "point": "Point(-61.183333333 13.333333333)",
+      "countries": ["VC"],
+      "elevation": 1235
+    },
+    {
+      "q": "Q818467",
+      "links": 39,
+      "en": "Volcán Tajumulco",
+      "ja": "タフムルコ山",
+      "point": "Point(-91.9 15.033333333)",
+      "countries": ["GT"],
+      "elevation": 4220
+    },
+    {
+      "q": "Q858808",
+      "links": 39,
+      "en": "Osorno",
+      "ja": "オソルノ山",
+      "point": "Point(-72.495844 -41.104528)",
+      "countries": ["CL"],
+      "elevation": 2652
+    },
+    {
+      "q": "Q1049644",
+      "links": 38,
+      "en": "Piton de la Fournaise",
+      "ja": "ピトン・ドゥ・ラ・フルネーズ",
+      "point": "Point(55.707236 -21.243116)",
+      "countries": ["FR"],
+      "elevation": 2632
+    },
+    {
+      "q": "Q117822",
+      "links": 38,
+      "en": "Acotango",
+      "point": "Point(-69.047979 -18.382856)",
+      "countries": ["BO", "CL"],
+      "elevation": 6052
+    },
+    {
+      "q": "Q122795",
+      "links": 38,
+      "en": "Mount Tongariro",
+      "ja": "トンガリロ山",
+      "point": "Point(175.635833333 -39.129722222)",
+      "countries": ["NZ"],
+      "elevation": 1978
+    },
+    {
+      "q": "Q1302768",
+      "links": 38,
+      "en": "Mount Hasan",
+      "ja": "ハッサン山",
+      "point": "Point(34.16511 38.12652)",
+      "countries": ["TR"],
+      "elevation": 3268
+    },
+    {
+      "q": "Q1672472",
+      "links": 38,
+      "en": "Irazú Volcano",
+      "ja": "イラス火山",
+      "point": "Point(-83.8525 9.979166666)",
+      "countries": ["CR"],
+      "elevation": 3432
+    },
+    {
+      "q": "Q204657",
+      "links": 38,
+      "en": "Santa María",
+      "ja": "サンタマリア山",
+      "point": "Point(-91.551944444 14.755833333)",
+      "countries": ["GT"],
+      "elevation": 3772
+    },
+    {
+      "q": "Q217274",
+      "links": 38,
+      "en": "Eldfell",
+      "ja": "エルトフェットル",
+      "point": "Point(-20.248769288 63.433300863)",
+      "countries": ["IS"],
+      "elevation": 279
+    },
+    {
+      "q": "Q317074",
+      "links": 38,
+      "en": "Vogelsberg",
+      "ja": "フォーゲルスベルク山地",
+      "point": "Point(9.233333333 50.533333333)",
+      "countries": ["DE"],
+      "elevation": 773
+    },
+    {
+      "q": "Q422713",
+      "links": 38,
+      "en": "Licancabur",
+      "ja": "リカンカブール山",
+      "point": "Point(-67.882777777 -22.833611111)",
+      "countries": ["BO", "CL"],
+      "elevation": 5920
+    },
+    {
+      "q": "Q594726",
+      "links": 38,
+      "en": "Volcán Barú",
+      "ja": "バル火山",
+      "point": "Point(-82.543 8.808)",
+      "countries": ["PA"],
+      "elevation": 3475
+    },
+    {
+      "q": "Q650836",
+      "links": 38,
+      "en": "Yellowstone volcano",
+      "ja": "イエローストーン・カルデラ",
+      "point": "Point(-110.7 44.4)",
+      "countries": ["US"],
+      "elevation": 2805.0799218
+    },
+    {
+      "q": "Q754734",
+      "links": 38,
+      "en": "Cayambe",
+      "ja": "カヤンベ山",
+      "point": "Point(-77.9888 0.0239)",
+      "countries": ["EC"],
+      "elevation": 5790
+    },
+    {
+      "q": "Q756244",
+      "links": 38,
+      "en": "Tupungato",
+      "ja": "トゥプンガート山",
+      "point": "Point(-69.770416666 -33.358555555)",
+      "countries": ["AR"],
+      "elevation": 6635
+    },
+    {
+      "q": "Q757314",
+      "links": 38,
+      "en": "Atlasov Island",
+      "ja": "阿頼度島",
+      "point": "Point(155.559444444 50.859722222)",
+      "countries": ["RU"],
+      "elevation": 2339
+    },
+    {
+      "q": "Q1056741",
+      "links": 37,
+      "en": "Mount Terror",
+      "ja": "テラー山",
+      "point": "Point(168.533333333 -77.516666666)",
+      "elevation": 3288
+    },
+    {
+      "q": "Q298119",
+      "links": 37,
+      "en": "Öræfajökull",
+      "ja": "エーライヴァヨークトル",
+      "point": "Point(-16.642063888 64.025436111)",
+      "countries": ["IS"],
+      "elevation": 2110
+    },
+    {
+      "q": "Q527548",
+      "links": 37,
+      "en": "Mount Karthala",
+      "ja": "カーサラ山",
+      "point": "Point(43.35306 -11.76028)",
+      "countries": ["KM"],
+      "elevation": 2361
+    },
+    {
+      "q": "Q572865",
+      "links": 37,
+      "en": "Misti",
+      "ja": "エル・ミスティ山",
+      "point": "Point(-71.410555555 -16.296388888)",
+      "countries": ["PE"],
+      "elevation": 5825
+    },
+    {
+      "q": "Q845239",
+      "links": 37,
+      "en": "Soufrière Hills",
+      "ja": "スーフリエール・ヒルズ",
+      "point": "Point(-62.183333333 16.716666666)",
+      "countries": ["GB"],
+      "elevation": 1050
+    },
+    {
+      "q": "Q946750",
+      "links": 37,
+      "en": "Huaynaputina",
+      "ja": "ワイナプチナ",
+      "point": "Point(-70.849722222 -16.615555555)",
+      "countries": ["PE"],
+      "elevation": 4850
+    },
+    {
+      "q": "Q1417843",
+      "links": 36,
+      "en": "Hanish Islands",
+      "ja": "ハニシュ諸島",
+      "point": "Point(42.75 13.75)",
+      "countries": ["YE"],
+      "elevation": 78
+    },
+    {
+      "q": "Q14831565",
+      "links": 36,
+      "en": "Tamu Massif",
+      "ja": "タム山塊",
+      "point": "Point(158.0 33.0)",
+      "elevation": -1980
+    },
+    {
+      "q": "Q152380",
+      "links": 36,
+      "en": "Chaitén",
+      "ja": "チャイテン山",
+      "point": "Point(-72.645833333 -42.832777777)",
+      "countries": ["CL"],
+      "elevation": 1122
+    },
+    {
+      "q": "Q1738211",
+      "links": 36,
+      "en": "Keli Mutubuurai",
+      "ja": "クリムトゥ山",
+      "point": "Point(121.82 -8.77)",
+      "countries": ["ID"],
+      "elevation": 1639
+    },
+    {
+      "q": "Q548489",
+      "links": 36,
+      "en": "Ijen",
+      "ja": "イジェン火山",
+      "point": "Point(114.242 -8.058)",
+      "countries": ["ID"],
+      "elevation": 2769
+    },
+    {
+      "q": "Q577700",
+      "links": 36,
+      "en": "Puyehue-Cordón Caulle",
+      "ja": "プジェウエ＝コルドン・カウジェ火山群",
+      "point": "Point(-72.117222222 -40.590277777)",
+      "countries": ["CL"],
+      "elevation": 2236
+    },
+    {
+      "q": "Q753924",
+      "links": 36,
+      "en": "Pacaya",
+      "ja": "パカヤ",
+      "point": "Point(-90.601111111 14.380833333)",
+      "countries": ["GT"],
+      "elevation": 2552
+    },
+    {
+      "q": "Q1340711",
+      "links": 35,
+      "en": "Mehetia",
+      "ja": "メヘティア島",
+      "point": "Point(-148.066666666 -17.866666666)",
+      "countries": ["FR"],
+      "elevation": 435
+    },
+    {
+      "q": "Q1478849",
+      "links": 35,
+      "en": "Incahuasi",
+      "ja": "インカワシ山",
+      "point": "Point(-68.295984 -27.03372)",
+      "countries": ["AR", "CL"],
+      "elevation": 6621
+    },
+    {
+      "q": "Q1960702",
+      "links": 35,
+      "en": "Marapi",
+      "ja": "マラピ山",
+      "point": "Point(100.473333333 -0.380555555)",
+      "countries": ["ID"],
+      "elevation": 2891
+    },
+    {
+      "q": "Q575891",
+      "links": 35,
+      "en": "Momotombo",
+      "ja": "モモトンボ",
+      "point": "Point(-86.5384954 12.4247007)",
+      "countries": ["NI"],
+      "elevation": 1297
+    },
+    {
+      "q": "Q742216",
+      "links": 35,
+      "en": "Pichincha Volcano",
+      "point": "Point(-78.598888888 -0.177222222)",
+      "countries": ["EC"],
+      "elevation": 4776
+    },
+    {
+      "q": "Q778597",
+      "links": 35,
+      "en": "Puy de Sancy",
+      "ja": "ピュイ＝ド＝サンスィ山",
+      "point": "Point(2.814166666 45.528333333)",
+      "countries": ["FR"],
+      "elevation": 1885
+    },
+    {
+      "q": "Q841189",
+      "links": 35,
+      "en": "El Chichón",
+      "ja": "エルチチョン",
+      "point": "Point(-93.227777777 17.36)",
+      "countries": ["MX"],
+      "elevation": 1060
+    },
+    {
+      "q": "Q1026302",
+      "links": 34,
+      "en": "Calbuco",
+      "ja": "カルブコ山",
+      "point": "Point(-72.608409 -41.330088)",
+      "countries": ["CL"],
+      "elevation": 2003
+    },
+    {
+      "q": "Q1143757",
+      "links": 34,
+      "en": "Cumbre Vieja",
+      "ja": "クンブレ・ビエハ",
+      "point": "Point(-17.833333333 28.566666666)",
+      "countries": ["ES"],
+      "elevation": 1944
+    },
+    {
+      "q": "Q164121",
+      "links": 34,
+      "en": "Llaima",
+      "ja": "ジャイマ山",
+      "point": "Point(-71.730445 -38.697407)",
+      "countries": ["CL"],
+      "elevation": 3125
+    },
+    {
+      "q": "Q2114101",
+      "links": 34,
+      "en": "Mawson Peak",
+      "ja": "モーソン・ピーク",
+      "point": "Point(73.517777777 -53.104444444)",
+      "countries": ["AU"],
+      "elevation": 2745
+    },
+    {
+      "q": "Q714605",
+      "links": 34,
+      "en": "Mount Bandai",
+      "ja": "磐梯山",
+      "point": "Point(140.072222222 37.600833333)",
+      "countries": ["JP"],
+      "elevation": 1819
+    },
+    {
+      "q": "Q752994",
+      "links": 34,
+      "en": "Krafla",
+      "ja": "クラプラ",
+      "point": "Point(-16.783333333 65.733333333)",
+      "countries": ["IS"],
+      "elevation": 818
+    },
+    {
+      "q": "Q830766",
+      "links": 34,
+      "en": "Bezymianny",
+      "ja": "ベズイミアニ山",
+      "point": "Point(160.6 55.966666666)",
+      "countries": ["RU"],
+      "elevation": 2882
+    },
+    {
+      "q": "Q833975",
+      "links": 34,
+      "en": "Ferdinandea",
+      "ja": "フェルディナンデア",
+      "point": "Point(12.718611 37.163611)",
+      "countries": ["IT"],
+      "elevation": -8
+    },
+    {
+      "q": "Q840735",
+      "links": 34,
+      "en": "Mount Redoubt",
+      "ja": "リダウト山",
+      "point": "Point(-152.743055555 60.485277777)",
+      "countries": ["US"],
+      "elevation": 3108
+    },
+    {
+      "q": "Q1048209",
+      "links": 33,
+      "en": "Floreana Island",
+      "ja": "フロレアナ島",
+      "point": "Point(-90.434166666 -1.2975)",
+      "countries": ["EC"],
+      "elevation": 444
+    },
+    {
+      "q": "Q1361324",
+      "links": 33,
+      "en": "Socorro Island",
+      "ja": "ソコロ島",
+      "point": "Point(-110.975 18.784444444)",
+      "countries": ["MX"],
+      "elevation": 1150
+    },
+    {
+      "q": "Q2639098",
+      "links": 33,
+      "en": "Mount Haku",
+      "ja": "白山",
+      "point": "Point(136.5 36.1)",
+      "countries": ["JP"],
+      "elevation": 2702
+    },
+    {
+      "q": "Q267646",
+      "links": 33,
+      "en": "Mount Adams",
+      "ja": "アダムズ山",
+      "point": "Point(-121.490894444 46.202411111)",
+      "countries": ["US"],
+      "elevation": 3743.4
+    },
+    {
+      "q": "Q422835",
+      "links": 33,
+      "en": "Tronador",
+      "point": "Point(-71.888191 -41.161043)",
+      "countries": ["AR", "CL"],
+      "elevation": 3491
+    },
+    {
+      "q": "Q859354",
+      "links": 33,
+      "en": "Lassen Peak",
+      "ja": "ラッセン山",
+      "point": "Point(-121.505 40.488055555)",
+      "countries": ["US"],
+      "elevation": 3189
+    },
+    {
+      "q": "Q911748",
+      "links": 33,
+      "en": "Gunung Galunggung",
+      "ja": "ガルングン山",
+      "point": "Point(108.0770588 -7.2567315)",
+      "countries": ["ID"],
+      "elevation": 2168
+    },
+    {
+      "q": "Q948747",
+      "links": 33,
+      "en": "Nemrut",
+      "ja": "ネムルト山",
+      "point": "Point(42.24668 38.62257)",
+      "countries": ["TR"],
+      "elevation": 3050
+    },
+    {
+      "q": "Q1064098",
+      "links": 32,
+      "en": "Pinta Island",
+      "ja": "ピンタ島",
+      "point": "Point(-90.753588888 0.5833)",
+      "countries": ["EC"],
+      "elevation": 780
+    },
+    {
+      "q": "Q1192560",
+      "links": 32,
+      "en": "Mount Tarawera",
+      "ja": "タラウェラ山",
+      "point": "Point(176.506666666 -38.226944444)",
+      "countries": ["NZ"],
+      "elevation": 1111
+    },
+    {
+      "q": "Q1301834",
+      "links": 32,
+      "en": "Mount Scenery",
+      "ja": "シーナリー山",
+      "point": "Point(-63.239166666 17.635)",
+      "elevation": 887
+    },
+    {
+      "q": "Q1376373",
+      "links": 32,
+      "en": "Volcán Wolf",
+      "ja": "ウォルフ火山",
+      "point": "Point(-91.333333333 0.033333333)",
+      "countries": ["EC"],
+      "elevation": 1707
+    },
+    {
+      "q": "Q1969482",
+      "links": 32,
+      "en": "Poás Volcano",
+      "ja": "ポアス山",
+      "point": "Point(-84.2302979 10.1978153)",
+      "countries": ["CR"],
+      "elevation": 2708
+    },
+    {
+      "q": "Q248212",
+      "links": 32,
+      "en": "Barren Island",
+      "ja": "バレン島",
+      "point": "Point(93.858333333 12.277777777)",
+      "countries": ["IN"],
+      "elevation": 353
+    },
+    {
+      "q": "Q408217",
+      "links": 32,
+      "en": "Santiago Island",
+      "ja": "サンチャゴ島",
+      "point": "Point(-90.7 -0.25)",
+      "countries": ["EC"],
+      "elevation": 920
+    },
+    {
+      "q": "Q580131",
+      "links": 32,
+      "en": "Mountain Slamet",
+      "ja": "スラメット山",
+      "point": "Point(109.22 -7.239)",
+      "countries": ["ID"],
+      "elevation": 3432
+    },
+    {
+      "q": "Q614531",
+      "links": 32,
+      "en": "Antsiferov Island",
+      "ja": "志林規島",
+      "point": "Point(154.981388888 50.200555555)",
+      "countries": ["RU"],
+      "elevation": 761
+    },
+    {
+      "q": "Q673994",
+      "links": 32,
+      "en": "Nevado de Toluca",
+      "ja": "トルカ山",
+      "point": "Point(-99.755608 19.108761)",
+      "countries": ["MX"],
+      "elevation": 4680
+    },
+    {
+      "q": "Q1067452",
+      "links": 31,
+      "en": "Concepción",
+      "ja": "コンセプシオン山",
+      "point": "Point(-85.616666666 11.533333333)",
+      "countries": ["NI"],
+      "elevation": 1700
+    },
+    {
+      "q": "Q1149310",
+      "links": 31,
+      "en": "Soufrière",
+      "ja": "スフリエール山",
+      "point": "Point(-61.6634 16.0438)",
+      "countries": ["FR"],
+      "elevation": 1467
+    },
+    {
+      "q": "Q14082",
+      "links": 31,
+      "en": "Antisana volcano",
+      "ja": "アンティサナ山",
+      "point": "Point(-78.140833333 -0.481388888)",
+      "countries": ["EC"],
+      "elevation": 5758
+    },
+    {
+      "q": "Q1520750",
+      "links": 31,
+      "en": "Mount Longonot",
+      "ja": "ロンゴノット山",
+      "point": "Point(36.456944444 -0.915277777)",
+      "countries": ["KE"],
+      "elevation": 2776
+    },
+    {
+      "q": "Q1545452",
+      "links": 31,
+      "en": "Piton des Neiges",
+      "ja": "ピトン・デ・ネージュ",
+      "point": "Point(55.478888888 -21.098888888)",
+      "countries": ["FR"],
+      "elevation": 3070
+    },
+    {
+      "q": "Q166972",
+      "links": 31,
+      "en": "Zavodovski Island",
+      "ja": "ザボドフスキー島",
+      "point": "Point(-27.58 -56.3)",
+      "countries": ["GB"],
+      "elevation": 551
+    },
+    {
+      "q": "Q1723814",
+      "links": 31,
+      "en": "Kanlaon Volcano",
+      "ja": "カンラオン山",
+      "point": "Point(123.131944444 10.411944444)",
+      "countries": ["PH"],
+      "elevation": 2435
+    },
+    {
+      "q": "Q1752870",
+      "links": 31,
+      "en": "Volcán Tacaná",
+      "ja": "タカナ山",
+      "point": "Point(-92.1058 15.1334)",
+      "countries": ["GT"],
+      "elevation": 4064
+    },
+    {
+      "q": "Q2033748",
+      "links": 31,
+      "en": "Gunung Raung",
+      "ja": "ラウン山",
+      "point": "Point(114.041666666 -8.125)",
+      "countries": ["ID"],
+      "elevation": 3260
+    },
+    {
+      "q": "Q2071883",
+      "links": 31,
+      "en": "Santorini caldera",
+      "ja": "サントリーニ・カルデラ",
+      "point": "Point(25.396389 36.403611)",
+      "countries": ["GR"],
+      "elevation": 367
+    },
+    {
+      "q": "Q312866",
+      "links": 31,
+      "en": "Antofalla",
+      "ja": "アントファジャ山",
+      "point": "Point(-67.880833333 -25.5625)",
+      "countries": ["AR"],
+      "elevation": 6409
+    },
+    {
+      "q": "Q338192",
+      "links": 31,
+      "en": "Acatenango",
+      "ja": "アカテナンゴ山",
+      "point": "Point(-90.875833333 14.500833333)",
+      "countries": ["GT"],
+      "elevation": 3976
+    },
+    {
+      "q": "Q389121",
+      "links": 31,
+      "en": "Lanín",
+      "ja": "ラニン山",
+      "point": "Point(-71.50305748 -39.637178)",
+      "countries": ["AR", "CL"],
+      "elevation": 3776
+    },
+    {
+      "q": "Q43876",
+      "links": 31,
+      "en": "Mount Batur",
+      "ja": "バトゥール山",
+      "point": "Point(115.375 -8.241944444)",
+      "countries": ["ID"],
+      "elevation": 1717
+    },
+    {
+      "q": "Q524954",
+      "links": 31,
+      "en": "Mount Taftan",
+      "ja": "タフターン山",
+      "point": "Point(61.133333333 28.6)",
+      "countries": ["IR"],
+      "elevation": 3941
+    },
+    {
+      "q": "Q578777",
+      "links": 31,
+      "en": "Nevado Mismi",
+      "ja": "ミスミ山",
+      "point": "Point(-71.690833333 -15.525277777)",
+      "countries": ["PE"],
+      "elevation": 5597
+    },
+    {
+      "q": "Q783798",
+      "links": 31,
+      "en": "Mount Cleveland",
+      "ja": "クリーブランド山",
+      "point": "Point(-169.945 52.822222222)",
+      "countries": ["US"],
+      "elevation": 1730
+    },
+    {
+      "q": "Q946035",
+      "links": 31,
+      "en": "Coropuna",
+      "ja": "コロプナ山",
+      "point": "Point(-72.657222222 -15.520277777)",
+      "countries": ["PE"],
+      "elevation": 6425
+    },
+    {
+      "q": "Q1049619",
+      "links": 30,
+      "en": "Izalco",
+      "ja": "イサルコ山",
+      "point": "Point(-89.633333333 13.813055555)",
+      "countries": ["SV"],
+      "elevation": 1952
+    },
+    {
+      "q": "Q1053435",
+      "links": 30,
+      "en": "Mount Katmai",
+      "ja": "カトマイ山",
+      "point": "Point(-154.9533 58.279)",
+      "countries": ["US"],
+      "elevation": 2047
+    },
+    {
+      "q": "Q1133111",
+      "links": 30,
+      "en": "Kama‘ehuakanaloa Seamount",
+      "ja": "ロイヒ",
+      "point": "Point(-155.27 18.92)",
+      "countries": ["US"],
+      "elevation": -975
+    },
+    {
+      "q": "Q1327687",
+      "links": 30,
+      "en": "Volcán de Agua",
+      "ja": "アグア山",
+      "point": "Point(-90.742777777 14.465)",
+      "countries": ["GT"],
+      "elevation": 3760
+    },
+    {
+      "q": "Q1373738",
+      "links": 30,
+      "en": "Mount Suribachi",
+      "ja": "摺鉢山",
+      "point": "Point(141.287783333 24.749030555)",
+      "countries": ["JP"],
+      "elevation": 169
+    },
+    {
+      "q": "Q1433508",
+      "links": 30,
+      "en": "Mount Süphan",
+      "ja": "シュプハン山",
+      "point": "Point(42.82959 38.92983)",
+      "countries": ["TR"],
+      "elevation": 4058
+    },
+    {
+      "q": "Q1641276",
+      "links": 30,
+      "en": "Quilotoa",
+      "ja": "キロトア",
+      "point": "Point(-78.897286111 -0.861194444)",
+      "countries": ["EC"],
+      "elevation": 3800
+    },
+    {
+      "q": "Q252081",
+      "links": 30,
+      "en": "Guallatiri, Chile",
+      "ja": "グアジャティリ",
+      "point": "Point(-69.09059 -18.420552)",
+      "countries": ["CL"],
+      "elevation": 6071
+    },
+    {
+      "q": "Q598893",
+      "links": 30,
+      "en": "Mountain Merbabu",
+      "ja": "メルバブ山",
+      "point": "Point(110.44 -7.455)",
+      "countries": ["ID"],
+      "elevation": 3142
+    },
+    {
+      "q": "Q682455",
+      "links": 30,
+      "en": "Mount Shishaldin",
+      "ja": "シショルディン山",
+      "point": "Point(-163.966666666 54.75)",
+      "countries": ["US"],
+      "elevation": 2857
+    },
+    {
+      "q": "Q713619",
+      "links": 30,
+      "en": "Mount Yōtei",
+      "ja": "羊蹄山",
+      "point": "Point(140.806388888 42.827222222)",
+      "countries": ["JP"],
+      "elevation": 1898
+    },
+    {
+      "q": "Q734280",
+      "links": 30,
+      "en": "Illinizas",
+      "ja": "イリニーザ南峰",
+      "point": "Point(-78.713611111 -0.659444444)",
+      "countries": ["EC"]
+    },
+    {
+      "q": "Q1049338",
+      "links": 29,
+      "en": "Santa Ana Volcano",
+      "ja": "サンタアナ山",
+      "point": "Point(-89.63 13.852777777)",
+      "countries": ["SV"],
+      "elevation": 2381
+    },
+    {
+      "q": "Q1055899",
+      "links": 29,
+      "en": "Mount Hudson",
+      "ja": "ハドソン山",
+      "point": "Point(-72.947829 -45.929234)",
+      "countries": ["CL"],
+      "elevation": 1905
+    },
+    {
+      "q": "Q1058401",
+      "links": 29,
+      "en": "Hayli Gubbi",
+      "ja": "ハイリ・グッビ山",
+      "point": "Point(40.716388888 13.51)",
+      "countries": ["ET"],
+      "elevation": 521
+    },
+    {
+      "q": "Q1156943",
+      "links": 29,
+      "en": "Maderas",
+      "ja": "マデラス山",
+      "point": "Point(-85.5119723 11.4445172)",
+      "countries": ["NI"],
+      "elevation": 1394
+    },
+    {
+      "q": "Q1186618",
+      "links": 29,
+      "en": "Dempo",
+      "ja": "デンポ山",
+      "point": "Point(103.13 -4.03)",
+      "countries": ["ID"],
+      "elevation": 3173
+    },
+    {
+      "q": "Q1269774",
+      "links": 29,
+      "en": "Mount Liamuiga",
+      "ja": "リアムイガ山",
+      "point": "Point(-62.8 17.366666666)",
+      "countries": ["KN"],
+      "elevation": 1156
+    },
+    {
+      "q": "Q1413846",
+      "links": 29,
+      "en": "Hengill",
+      "ja": "ヘインギットル",
+      "point": "Point(-21.313611111 64.085555555)",
+      "countries": ["IS"],
+      "elevation": 803
+    },
+    {
+      "q": "Q1471391",
+      "links": 29,
+      "en": "Pico de São Tomé",
+      "ja": "サントメ山",
+      "point": "Point(6.533333333 0.266666666)",
+      "countries": ["ST"],
+      "elevation": 2024
+    },
+    {
+      "q": "Q1518286",
+      "links": 29,
+      "en": "Pico Basilé",
+      "ja": "バジーレ山",
+      "point": "Point(8.766666666 3.583333333)",
+      "countries": ["GQ"],
+      "elevation": 3011
+    },
+    {
+      "q": "Q1638549",
+      "links": 29,
+      "en": "Morne Diablotins",
+      "ja": "ディアブロティン山",
+      "point": "Point(-61.397222222 15.503333333)",
+      "countries": ["DM"],
+      "elevation": 1447
+    },
+    {
+      "q": "Q248770",
+      "links": 29,
+      "en": "Reventador",
+      "point": "Point(-77.656111111 -0.076944444)",
+      "countries": ["EC"],
+      "elevation": 3562
+    },
+    {
+      "q": "Q388641",
+      "links": 29,
+      "en": "Eldgjá",
+      "ja": "エルトギャゥ",
+      "point": "Point(-18.60912691 63.96662397)",
+      "countries": ["IS"]
+    },
+    {
+      "q": "Q392766",
+      "links": 29,
+      "en": "Mount Yasur",
+      "ja": "ヤスール山",
+      "point": "Point(169.441666666 -19.533333333)",
+      "countries": ["VU"],
+      "elevation": 361
+    },
+    {
+      "q": "Q422737",
+      "links": 29,
+      "en": "Pomerape",
+      "ja": "ポメラペ山",
+      "point": "Point(-69.12908 -18.128164)",
+      "countries": ["BO", "CL"],
+      "elevation": 6282
+    },
+    {
+      "q": "Q639727",
+      "links": 29,
+      "en": "Uturuncu",
+      "ja": "ウトゥルンク",
+      "point": "Point(-67.186919444 -22.264488888)",
+      "countries": ["BO"],
+      "elevation": 6008
+    },
+    {
+      "q": "Q669559",
+      "links": 29,
+      "en": "Mount Salak",
+      "ja": "サラク山",
+      "point": "Point(106.733611111 -6.715833333)",
+      "countries": ["ID"],
+      "elevation": 2211
+    },
+    {
+      "q": "Q862760",
+      "links": 29,
+      "en": "Kronotsky",
+      "ja": "クロノツキー山",
+      "point": "Point(160.516666666 54.75)",
+      "countries": ["RU"],
+      "elevation": 3482
+    },
+    {
+      "q": "Q906358",
+      "links": 29,
+      "en": "Volcán Maipo",
+      "ja": "マイポ山",
+      "point": "Point(-69.832166666 -34.163916666)",
+      "countries": ["CL"],
+      "elevation": 5264
+    },
+    {
+      "q": "Q961546",
+      "links": 29,
+      "en": "Herðubreið",
+      "ja": "ヘルズブレイズ",
+      "point": "Point(-16.35 65.183333333)",
+      "countries": ["IS"],
+      "elevation": 1682
+    },
+    {
+      "q": "Q1062516",
+      "links": 28,
+      "en": "Española Island",
+      "ja": "エスパニョラ島",
+      "point": "Point(-89.683333333 -1.366666666)",
+      "countries": ["EC"],
+      "elevation": 206
+    },
+    {
+      "q": "Q1075162",
+      "links": 28,
+      "en": "Ubinas",
+      "ja": "ウビナス",
+      "point": "Point(-70.902222222 -16.348611111)",
+      "countries": ["PE"],
+      "elevation": 5672
+    },
+    {
+      "q": "Q2205302",
+      "links": 28,
+      "en": "Anak Krakatau Island",
+      "ja": "アナク・クラカタウ島",
+      "point": "Point(105.426364 -6.097919)",
+      "countries": ["ID"],
+      "elevation": 288
+    },
+    {
+      "q": "Q2271725",
+      "links": 28,
+      "en": "Asahi-dake",
+      "ja": "旭岳",
+      "point": "Point(142.854722222 43.663888888)",
+      "countries": ["JP"],
+      "elevation": 2291
+    },
+    {
+      "q": "Q2360985",
+      "links": 28,
+      "en": "Porak",
+      "point": "Point(45.78 40.02)",
+      "countries": ["AM", "AZ"],
+      "elevation": 2800
+    },
+    {
+      "q": "Q2386185",
+      "links": 28,
+      "en": "Krasheninnikov",
+      "ja": "クラシェニンニコフ山",
+      "point": "Point(160.273333333 54.593333333)",
+      "countries": ["RU"],
+      "elevation": 1856
+    },
+    {
+      "q": "Q27015522",
+      "links": 28,
+      "en": "Fagradalsfjall",
+      "ja": "ファグラダルスフィヤル",
+      "point": "Point(-22.2725 63.905)",
+      "countries": ["IS"],
+      "elevation": 385
+    },
+    {
+      "q": "Q2729991",
+      "links": 28,
+      "en": "Lewotobi",
+      "ja": "レウォトビ山",
+      "point": "Point(122.766666666 -8.533333333)",
+      "countries": ["ID"],
+      "elevation": 1703
+    },
+    {
+      "q": "Q422765",
+      "links": 28,
+      "en": "Socompa",
+      "ja": "ソコンパ山",
+      "point": "Point(-68.245514 -24.396185)",
+      "countries": ["AR", "CL"],
+      "elevation": 6051
+    },
+    {
+      "q": "Q48784",
+      "links": 28,
+      "en": "Tolbachik",
+      "ja": "トルバチク山",
+      "point": "Point(160.33 55.83)",
+      "countries": ["RU"],
+      "elevation": 3682
+    },
+    {
+      "q": "Q511779",
+      "links": 28,
+      "en": "Mount Sabyinyo",
+      "ja": "サビニョ山",
+      "point": "Point(29.6 -1.4)",
+      "countries": ["CD", "RW", "UG"],
+      "elevation": 3645
+    },
+    {
+      "q": "Q514392",
+      "links": 28,
+      "en": "Shinmoedake",
+      "ja": "新燃岳",
+      "point": "Point(130.88642 31.9096)",
+      "countries": ["JP"],
+      "elevation": 1420.8
+    },
+    {
+      "q": "Q546876",
+      "links": 28,
+      "en": "Turrialba",
+      "ja": "トゥリアルバ",
+      "point": "Point(-83.766666666 10.033333333)",
+      "countries": ["CR"],
+      "elevation": 3325
+    },
+    {
+      "q": "Q584570",
+      "links": 28,
+      "en": "Nevado Tres Cruces",
+      "ja": "ネバド・トレス・クルセス山",
+      "point": "Point(-68.778055555 -27.098055555)",
+      "countries": ["AR", "CL"],
+      "elevation": 6749
+    },
+    {
+      "q": "Q607196",
+      "links": 28,
+      "en": "Volcán San Cristóbal",
+      "ja": "サンクリストバル山",
+      "point": "Point(-87.0062172 12.7035174)",
+      "countries": ["NI"],
+      "elevation": 1745
+    },
+    {
+      "q": "Q1422715",
+      "links": 27,
+      "en": "Rangitoto Island",
+      "ja": "ランギトト島",
+      "point": "Point(174.860115 -36.786742)",
+      "countries": ["NZ"],
+      "elevation": 260
+    },
+    {
+      "q": "Q1467910",
+      "links": 27,
+      "en": "Gamalama",
+      "ja": "ガマラマ山",
+      "point": "Point(127.333888888 0.807222222)",
+      "countries": ["ID"],
+      "elevation": 1715
+    },
+    {
+      "q": "Q1514873",
+      "links": 27,
+      "en": "Tata Sabaya",
+      "point": "Point(-68.523575 -19.13569)",
+      "countries": ["BO"],
+      "elevation": 5385
+    },
+    {
+      "q": "Q1520405",
+      "links": 27,
+      "en": "Kao",
+      "ja": "カオ島",
+      "point": "Point(-175.016666666 -19.666666666)",
+      "countries": ["TO"],
+      "elevation": 1030
+    },
+    {
+      "q": "Q1631727",
+      "links": 27,
+      "en": "Ofu-Olosega",
+      "ja": "オフ＝オロセガ島",
+      "point": "Point(-169.616666666 -14.166666666)",
+      "countries": ["US"],
+      "elevation": 639
+    },
+    {
+      "q": "Q1675325",
+      "links": 27,
+      "en": "Ichinsky",
+      "ja": "イチンスキー",
+      "point": "Point(157.718 55.6786)",
+      "countries": ["RU"],
+      "elevation": 3621
+    },
+    {
+      "q": "Q288403",
+      "links": 27,
+      "en": "Sarychev Peak",
+      "ja": "芙蓉山",
+      "point": "Point(153.201388888 48.090555555)",
+      "countries": ["RU"],
+      "elevation": 1496
+    },
+    {
+      "q": "Q337644",
+      "links": 27,
+      "en": "Acamarachi",
+      "ja": "アカマラチ火山",
+      "point": "Point(-67.617942 -23.292659)",
+      "countries": ["CL"],
+      "elevation": 6046
+    },
+    {
+      "q": "Q474428",
+      "links": 27,
+      "en": "Ampato",
+      "ja": "アンパト山",
+      "point": "Point(-71.88 -15.820555555)",
+      "countries": ["PE"],
+      "elevation": 6288
+    },
+    {
+      "q": "Q937167",
+      "links": 27,
+      "en": "Rano Raraku",
+      "ja": "ラノ・ララク",
+      "point": "Point(-109.288888888 -27.121944444)",
+      "countries": ["CL"],
+      "elevation": 180
+    },
+    {
+      "q": "Q1053880",
+      "links": 26,
+      "en": "Central Island",
+      "ja": "セントラル・アイランド",
+      "point": "Point(36.05 3.5)",
+      "countries": ["KE"]
+    },
+    {
+      "q": "Q1073134",
+      "links": 26,
+      "en": "Mount Papandayan",
+      "ja": "パパンダヤン山",
+      "point": "Point(107.715702777 -7.328969444)",
+      "countries": ["ID"],
+      "elevation": 2665
+    },
+    {
+      "q": "Q1157658",
+      "links": 26,
+      "en": "Daisetsuzan Volcanic Group",
+      "ja": "大雪山",
+      "point": "Point(142.85 43.65)",
+      "countries": ["JP"],
+      "elevation": 2290
+    },
+    {
+      "q": "Q1193964",
+      "links": 26,
+      "en": "Augustine Volcano",
+      "ja": "オーガスティン山",
+      "point": "Point(-153.433333333 59.363333333)",
+      "countries": ["US"],
+      "elevation": 1260
+    },
+    {
+      "q": "Q1330927",
+      "links": 26,
+      "en": "Puracé",
+      "ja": "プラセ山",
+      "point": "Point(-76.394166666 2.314166666)",
+      "countries": ["CO"],
+      "elevation": 4756
+    },
+    {
+      "q": "Q1374401",
+      "links": 26,
+      "en": "Uzon",
+      "ja": "ウゾン",
+      "point": "Point(159.916666666 54.5)",
+      "countries": ["RU"],
+      "elevation": 1617
+    },
+    {
+      "q": "Q1420297",
+      "links": 26,
+      "en": "Ollagüe",
+      "ja": "オジャグエ山",
+      "point": "Point(-68.179166666 -21.3025)",
+      "countries": ["BO", "CL"],
+      "elevation": 5870
+    },
+    {
+      "q": "Q1432927",
+      "links": 26,
+      "en": "Tindfjallajökull",
+      "ja": "ティンダフィヤトラヨークトル",
+      "point": "Point(-19.580555555 63.792777777)",
+      "countries": ["IS"],
+      "elevation": 1462
+    },
+    {
+      "q": "Q1964765",
+      "links": 26,
+      "en": "Mount Nantai",
+      "ja": "男体山",
+      "point": "Point(139.493888888 36.761944444)",
+      "countries": ["JP"],
+      "elevation": 2484
+    },
+    {
+      "q": "Q2620173",
+      "links": 26,
+      "en": "Mount Tokachi",
+      "ja": "十勝岳",
+      "point": "Point(142.686216666 43.417827777)",
+      "countries": ["JP"],
+      "elevation": 2077
+    },
+    {
+      "q": "Q265585",
+      "links": 26,
+      "en": "Kentur Lokon",
+      "ja": "ロコン山",
+      "point": "Point(124.791944444 1.358055555)",
+      "countries": ["ID"],
+      "elevation": 1580
+    },
+    {
+      "q": "Q352675",
+      "links": 26,
+      "en": "Mount Adatara",
+      "ja": "安達太良山",
+      "point": "Point(140.283333333 37.633333333)",
+      "countries": ["JP"],
+      "elevation": 1728
+    },
+    {
+      "q": "Q422879",
+      "links": 26,
+      "en": "Sierra Nevada de Lagunas Bravas",
+      "point": "Point(-68.559444444 -26.491944444)",
+      "countries": ["AR", "CL"],
+      "elevation": 6127
+    },
+    {
+      "q": "Q74158",
+      "links": 26,
+      "en": "Ulawun",
+      "ja": "ウラウン山",
+      "point": "Point(151.333333333 -5.05)",
+      "countries": ["PG"],
+      "elevation": 2334
+    },
+    {
+      "q": "Q794264",
+      "links": 26,
+      "en": "Volcán Azufral",
+      "point": "Point(-77.718758333 1.085263888)",
+      "countries": ["CO"],
+      "elevation": 4070
+    },
+    {
+      "q": "Q991004",
+      "links": 26,
+      "en": "Broutona",
+      "ja": "武魯頓島",
+      "point": "Point(150.733333333 46.716666666)",
+      "countries": ["RU"],
+      "elevation": 801
+    },
+    {
+      "q": "Q1122340",
+      "links": 25,
+      "en": "Rincón de la Vieja Volcano",
+      "ja": "リンコン・デ・ラ・ビエハ山",
+      "point": "Point(-85.323888888 10.83)",
+      "countries": ["CR"],
+      "elevation": 1916
+    },
+    {
+      "q": "Q1147502",
+      "links": 25,
+      "en": "Marchena Island",
+      "ja": "マルチェナ島",
+      "point": "Point(-90.5 0.35)",
+      "countries": ["EC"],
+      "elevation": 343
+    },
+    {
+      "q": "Q1190569",
+      "links": 25,
+      "en": "Tangkuban Perahu",
+      "ja": "タンクバン・プラフ山",
+      "point": "Point(107.6 -6.77)",
+      "countries": ["ID"],
+      "elevation": 2084
+    },
+    {
+      "q": "Q119656",
+      "links": 25,
+      "en": "Cofre de Peru en tanga",
+      "ja": "コフレ・デ・ペロテ",
+      "point": "Point(-97.15 19.491944444)",
+      "countries": ["MX"],
+      "elevation": 4282
+    },
+    {
+      "q": "Q1435038",
+      "links": 25,
+      "en": "Kverkfjöll",
+      "ja": "クヴェルクフィヨットル",
+      "point": "Point(-16.665428258 64.661112247)",
+      "countries": ["IS"],
+      "elevation": 1933
+    },
+    {
+      "q": "Q147206",
+      "links": 25,
+      "en": "Zapaleri",
+      "ja": "サパレリ山",
+      "point": "Point(-67.1807 -22.813805555)",
+      "countries": ["AR", "BO", "CL"],
+      "elevation": 5607
+    },
+    {
+      "q": "Q1474799",
+      "links": 25,
+      "en": "Torfajökull",
+      "ja": "トルヴァヨークトル",
+      "point": "Point(-19.010277777 63.894166666)",
+      "countries": ["IS"],
+      "elevation": 1190
+    },
+    {
+      "q": "Q1547142",
+      "links": 25,
+      "en": "Nea Kameni",
+      "ja": "ネア・カメニ島",
+      "point": "Point(25.4 36.4)",
+      "countries": ["GR"],
+      "elevation": 114
+    },
+    {
+      "q": "Q1790072",
+      "links": 25,
+      "en": "Mount Okmok",
+      "ja": "オクモク山",
+      "point": "Point(-168.13 53.43)",
+      "countries": ["US"],
+      "elevation": 1073
+    },
+    {
+      "q": "Q312862",
+      "links": 25,
+      "en": "Aracar",
+      "point": "Point(-67.7833 -24.29)",
+      "countries": ["AR"],
+      "elevation": 6082
+    },
+    {
+      "q": "Q375398",
+      "links": 25,
+      "en": "Irruputuncu",
+      "point": "Point(-68.557609 -20.734251)",
+      "countries": ["BO", "CL"],
+      "elevation": 5163
+    },
+    {
+      "q": "Q414577",
+      "links": 25,
+      "en": "Akademia Nauk",
+      "ja": "アカデミアナウク山",
+      "point": "Point(159.45 53.966666666)",
+      "countries": ["RU"],
+      "elevation": 1180
+    },
+    {
+      "q": "Q48783",
+      "links": 25,
+      "en": "Lascar",
+      "ja": "ラスカー山",
+      "point": "Point(-67.737333 -23.367285)",
+      "countries": ["CL"],
+      "elevation": 5592
+    },
+    {
+      "q": "Q538601",
+      "links": 25,
+      "en": "Terevaka",
+      "ja": "テレバカ山",
+      "point": "Point(-109.379444444 -27.084444444)",
+      "countries": ["CL"],
+      "elevation": 507
+    },
+    {
+      "q": "Q988603",
+      "links": 25,
+      "en": "El Altar volcano",
+      "ja": "アルタール山",
+      "point": "Point(-78.411111111 -1.664166666)",
+      "countries": ["EC"],
+      "elevation": 5319
+    },
+    {
+      "q": "Q995888",
+      "links": 25,
+      "en": "Falso Azufre",
+      "point": "Point(-68.350419 -26.814029)",
+      "countries": ["AR", "CL"],
+      "elevation": 5906
+    },
+    {
+      "q": "Q1053413",
+      "links": 24,
+      "en": "Karangetang",
+      "ja": "カランゲタン山",
+      "point": "Point(125.4075 2.777777777)",
+      "countries": ["ID"],
+      "elevation": 1827
+    },
+    {
+      "q": "Q1055787",
+      "links": 24,
+      "en": "Cerro Azul",
+      "point": "Point(-70.760833333 -35.653333333)",
+      "countries": ["CL"],
+      "elevation": 3788
+    },
+    {
+      "q": "Q1145123",
+      "links": 24,
+      "en": "Mount Gede",
+      "ja": "ゲデ山",
+      "point": "Point(106.981666666 -6.788333333)",
+      "countries": ["ID"],
+      "elevation": 2958
+    },
+    {
+      "q": "Q1324394",
+      "links": 24,
+      "en": "Cerro El Muerto",
+      "point": "Point(-68.483888888 -27.0575)",
+      "countries": ["AR", "CL"],
+      "elevation": 6542
+    },
+    {
+      "q": "Q1493157",
+      "links": 24,
+      "en": "Mount Gamkonora",
+      "ja": "ガムコノラ山",
+      "point": "Point(127.53 1.38)",
+      "countries": ["ID"],
+      "elevation": 1635
+    },
+    {
+      "q": "Q1552026",
+      "links": 24,
+      "en": "Tacora",
+      "ja": "タコラ山",
+      "point": "Point(-69.773041 -17.720611)",
+      "countries": ["CL"],
+      "elevation": 5988
+    },
+    {
+      "q": "Q1761242",
+      "links": 24,
+      "en": "Myōjin-shō",
+      "ja": "明神礁",
+      "point": "Point(139.916666666 31.883333333)",
+      "countries": ["JP"],
+      "elevation": -50
+    },
+    {
+      "q": "Q176762",
+      "links": 24,
+      "en": "Hualālai",
+      "ja": "フアラライ山",
+      "point": "Point(-155.867222222 19.692222222)",
+      "countries": ["US"],
+      "elevation": 2521
+    },
+    {
+      "q": "Q185847",
+      "links": 24,
+      "en": "Mount Wrangell",
+      "ja": "ランゲル山",
+      "point": "Point(-144.015833333 62.006944444)",
+      "countries": ["US"],
+      "elevation": 4317
+    },
+    {
+      "q": "Q2019666",
+      "links": 24,
+      "en": "Cumbal",
+      "ja": "クンバル火山",
+      "point": "Point(-77.883333333 0.955833333)",
+      "countries": ["CO"],
+      "elevation": 4764
+    },
+    {
+      "q": "Q2302908",
+      "links": 24,
+      "en": "Mount Sibayak",
+      "ja": "シバヤク山",
+      "point": "Point(98.505555555 3.239166666)",
+      "countries": ["ID"],
+      "elevation": 2212
+    },
+    {
+      "q": "Q2340739",
+      "links": 24,
+      "en": "Dukono",
+      "ja": "ドゥコノ山",
+      "point": "Point(127.878333333 1.699166666)",
+      "countries": ["ID"],
+      "elevation": 1335
+    },
+    {
+      "q": "Q2742687",
+      "links": 24,
+      "en": "San Pedro",
+      "ja": "サン・ペドロ火山",
+      "point": "Point(-68.391388888 -21.887777777)",
+      "countries": ["CL"],
+      "elevation": 6145
+    },
+    {
+      "q": "Q280822",
+      "links": 24,
+      "en": "Brennisteinsalda",
+      "ja": "ブレニステインサルダ",
+      "point": "Point(-19.145833 63.980833)",
+      "countries": ["IS"],
+      "elevation": 881
+    },
+    {
+      "q": "Q312921",
+      "links": 24,
+      "en": "Cerro El Cóndor",
+      "ja": "コンドル山",
+      "point": "Point(-68.35696 -26.634968)",
+      "countries": ["AR"],
+      "elevation": 6373
+    },
+    {
+      "q": "Q313635",
+      "links": 24,
+      "en": "Cordón del Azufre",
+      "point": "Point(-68.5238 -25.334671)",
+      "countries": ["AR", "CL"],
+      "elevation": 5481
+    },
+    {
+      "q": "Q48691",
+      "links": 24,
+      "en": "Mount Bona",
+      "ja": "ボナ山",
+      "point": "Point(-141.749 61.3856)",
+      "countries": ["US"],
+      "elevation": 5045
+    },
+    {
+      "q": "Q589825",
+      "links": 24,
+      "en": "Mount Usu",
+      "ja": "有珠山",
+      "point": "Point(140.838969444 42.543375)",
+      "countries": ["JP"],
+      "elevation": 733
+    },
+    {
+      "q": "Q609982",
+      "links": 24,
+      "en": "Antuco",
+      "point": "Point(-71.351111111 -37.41)",
+      "countries": ["CL"],
+      "elevation": 2969
+    },
+    {
+      "q": "Q624994",
+      "links": 24,
+      "en": "La Garita Caldera",
+      "ja": "ラ・ガリタ カルデラ",
+      "point": "Point(-106.934166666 37.756388888)",
+      "countries": ["US"]
+    },
+    {
+      "q": "Q687491",
+      "links": 24,
+      "en": "Mount Pavlof",
+      "ja": "パブロフ山",
+      "point": "Point(-161.895 55.419444444)",
+      "countries": ["US"],
+      "elevation": 2519
+    },
+    {
+      "q": "Q713836",
+      "links": 24,
+      "en": "Mount Iwate",
+      "ja": "岩手山",
+      "point": "Point(141.00111111 39.8525)",
+      "countries": ["JP"],
+      "elevation": 2038.2
+    },
+    {
+      "q": "Q758574",
+      "links": 24,
+      "en": "Aucanquilcha",
+      "ja": "アウカンキルチャ",
+      "point": "Point(-68.468333333 -21.220833333)",
+      "countries": ["CL"],
+      "elevation": 6176
+    },
+    {
+      "q": "Q760819",
+      "links": 24,
+      "en": "Mount Popomanaseu",
+      "ja": "ポポマナセウ山",
+      "point": "Point(160.060713 -9.70374)",
+      "countries": ["SB"],
+      "elevation": 2335
+    },
+    {
+      "q": "Q781529",
+      "links": 24,
+      "en": "Gunung Soputanpatepangan",
+      "ja": "ソプタン山",
+      "point": "Point(124.736 1.112)",
+      "countries": ["ID"],
+      "elevation": 1952
+    },
+    {
+      "q": "Q791817",
+      "links": 24,
+      "en": "Mount Awu",
+      "ja": "アウ山",
+      "point": "Point(125.45387 3.68128)",
+      "countries": ["ID"],
+      "elevation": 1320
+    },
+    {
+      "q": "Q1310658",
+      "links": 23,
+      "en": "Eiríksjökull",
+      "ja": "エイリークスヨークトル",
+      "point": "Point(-20.409444444 64.773333333)",
+      "countries": ["IS"],
+      "elevation": 1672
+    },
+    {
+      "q": "Q1340624",
+      "links": 23,
+      "en": "Rano Kau",
+      "ja": "ラノ・カウ",
+      "point": "Point(-109.435277777 -27.186388888)",
+      "countries": ["CL"],
+      "elevation": 320
+    },
+    {
+      "q": "Q1345487",
+      "links": 23,
+      "en": "Telica",
+      "ja": "テリカ山",
+      "point": "Point(-86.8441679 12.6044084)",
+      "countries": ["NI"],
+      "elevation": 1061
+    },
+    {
+      "q": "Q1513696",
+      "links": 23,
+      "en": "Kolumbo",
+      "point": "Point(25.491667 36.516667)",
+      "countries": ["GR"],
+      "elevation": -10
+    },
+    {
+      "q": "Q1520855",
+      "links": 23,
+      "en": "Mount Blackburn",
+      "ja": "ブラックバーン山",
+      "point": "Point(-143.439297222 61.731908333)",
+      "countries": ["US"],
+      "elevation": 4996
+    },
+    {
+      "q": "Q1672337",
+      "links": 23,
+      "en": "Menengai",
+      "ja": "メネンガイ",
+      "point": "Point(36.066666666 -0.2)",
+      "countries": ["KE"],
+      "elevation": 2278
+    },
+    {
+      "q": "Q1950549",
+      "links": 23,
+      "en": "Mount Iliamna",
+      "ja": "イリアムナ山",
+      "point": "Point(-153.091166666 60.031727777)",
+      "countries": ["US"],
+      "elevation": 3053
+    },
+    {
+      "q": "Q2154758",
+      "links": 23,
+      "en": "Mount Rishiri",
+      "ja": "利尻山",
+      "point": "Point(141.241922222 45.17865)",
+      "countries": ["JP"],
+      "elevation": 1721
+    },
+    {
+      "q": "Q2417680",
+      "links": 23,
+      "en": "Ebeko",
+      "ja": "袴腰山",
+      "point": "Point(156.015 50.688888888)",
+      "countries": ["RU"],
+      "elevation": 1156
+    },
+    {
+      "q": "Q415251",
+      "links": 23,
+      "en": "Mount Akagi",
+      "ja": "赤城山",
+      "point": "Point(139.193611111 36.560833333)",
+      "countries": ["JP"],
+      "elevation": 1828
+    },
+    {
+      "q": "Q422807",
+      "links": 23,
+      "en": "Tipas",
+      "ja": "カサデロ",
+      "point": "Point(-68.55 -27.2)",
+      "countries": ["AR"],
+      "elevation": 6658
+    },
+    {
+      "q": "Q578799",
+      "links": 23,
+      "en": "Malinche",
+      "point": "Point(-98.03194444 19.23083333)",
+      "countries": ["MX"],
+      "elevation": 4420
+    },
+    {
+      "q": "Q607078",
+      "links": 23,
+      "en": "Volcán Cerro Negro",
+      "ja": "ネグロ山",
+      "point": "Point(-86.7032877 12.5078224)",
+      "countries": ["NI"],
+      "elevation": 728
+    },
+    {
+      "q": "Q626809",
+      "links": 23,
+      "en": "Mount Arayat",
+      "ja": "アラヤット山",
+      "point": "Point(120.742 15.2)",
+      "countries": ["PH"],
+      "elevation": 1026
+    },
+    {
+      "q": "Q665399",
+      "links": 23,
+      "en": "Arjuno-Welirang",
+      "ja": "アルジュノ山",
+      "point": "Point(112.589722222 -7.765)",
+      "countries": ["ID"],
+      "elevation": 3339
+    },
+    {
+      "q": "Q701516",
+      "links": 23,
+      "en": "Kaiserstuhl",
+      "ja": "カイザーストゥール",
+      "point": "Point(7.666666666 48.083333333)",
+      "countries": ["DE"],
+      "elevation": 557
+    },
+    {
+      "q": "Q713857",
+      "links": 23,
+      "en": "Mount Iwaki",
+      "ja": "岩木山",
+      "point": "Point(140.306667 40.653333)",
+      "countries": ["JP"],
+      "elevation": 1625
+    },
+    {
+      "q": "Q804039",
+      "links": 23,
+      "en": "Mount Bisoke",
+      "ja": "ビソケ山",
+      "point": "Point(29.448333333 -1.511111111)",
+      "countries": ["CD"],
+      "elevation": 3711
+    },
+    {
+      "q": "Q978441",
+      "links": 23,
+      "en": "Jabal al-Tair Island",
+      "ja": "ジャバル・アルタイール島",
+      "point": "Point(41.83 15.54)",
+      "countries": ["YE"],
+      "elevation": 244
+    },
+    {
+      "q": "Q102079702",
+      "links": 22,
+      "en": "Říp Mountain",
+      "ja": "ジープ山",
+      "point": "Point(14.2896344 50.38653)",
+      "countries": ["CZ"],
+      "elevation": 461
+    },
+    {
+      "q": "Q1058424",
+      "links": 22,
+      "en": "Chachani",
+      "ja": "チャチャニ山",
+      "point": "Point(-71.531666666 -16.194166666)",
+      "countries": ["PE"],
+      "elevation": 6057
+    },
+    {
+      "q": "Q1195352",
+      "links": 22,
+      "en": "Pinzón Island",
+      "ja": "ピンソン島",
+      "point": "Point(-90.65 -0.6)",
+      "countries": ["EC"],
+      "elevation": 458
+    },
+    {
+      "q": "Q1276372",
+      "links": 22,
+      "en": "Cantal mountains",
+      "point": "Point(2.67611 45.10944)",
+      "countries": ["FR"],
+      "elevation": 1855
+    },
+    {
+      "q": "Q1377333",
+      "links": 22,
+      "en": "Mount Osore",
+      "ja": "恐山",
+      "point": "Point(141.12 41.279)",
+      "countries": ["JP"],
+      "elevation": 879
+    },
+    {
+      "q": "Q1424979",
+      "links": 22,
+      "en": "Alcedo Volcano",
+      "ja": "アルセド火山",
+      "point": "Point(-91.109104 -0.396583)",
+      "countries": ["EC"],
+      "elevation": 1130
+    },
+    {
+      "q": "Q1535333",
+      "links": 22,
+      "en": "Marmolejo",
+      "ja": "マルモレホ",
+      "point": "Point(-69.864514 -33.717129)",
+      "countries": ["AR", "CL"],
+      "elevation": 6108
+    },
+    {
+      "q": "Q1641313",
+      "links": 22,
+      "en": "Pichu Pichu",
+      "ja": "ピチュピチュ山",
+      "point": "Point(-71.240388888 -16.441138888)",
+      "countries": ["PE"],
+      "elevation": 5665
+    },
+    {
+      "q": "Q1880965",
+      "links": 22,
+      "en": "Volcán Tolimán",
+      "ja": "トリマン山",
+      "point": "Point(-91.189166666 14.6125)",
+      "countries": ["GT"],
+      "elevation": 3158
+    },
+    {
+      "q": "Q2155367",
+      "links": 22,
+      "en": "Mount Talang",
+      "ja": "タラン山",
+      "point": "Point(100.6925 -0.986)",
+      "countries": ["ID"],
+      "elevation": 2597
+    },
+    {
+      "q": "Q230265",
+      "links": 22,
+      "en": "Zuqar Island",
+      "ja": "ズカル島",
+      "point": "Point(42.741944444 14.012777777)",
+      "countries": ["YE"],
+      "elevation": 524
+    },
+    {
+      "q": "Q248276",
+      "links": 22,
+      "en": "Corcovado Volcano",
+      "point": "Point(-72.792777777 -43.193055555)",
+      "countries": ["CL"],
+      "elevation": 2300
+    },
+    {
+      "q": "Q2553917",
+      "links": 22,
+      "en": "Michinmahuida",
+      "point": "Point(-72.445833333 -42.799166666)",
+      "countries": ["CL"],
+      "elevation": 2404
+    },
+    {
+      "q": "Q279915",
+      "links": 22,
+      "en": "Mount Kusatsu-Shirane",
+      "ja": "草津白根山",
+      "point": "Point(138.528333333 36.645277777)",
+      "countries": ["JP"],
+      "elevation": 2160
+    },
+    {
+      "q": "Q312770",
+      "links": 22,
+      "en": "Domuyo",
+      "ja": "ドムジョ山",
+      "point": "Point(-70.433 -36.6397)",
+      "countries": ["AR"],
+      "elevation": 4709
+    },
+    {
+      "q": "Q313628",
+      "links": 22,
+      "en": "Cerro Escorial",
+      "point": "Point(-68.37 -25.08)",
+      "countries": ["AR", "CL"],
+      "elevation": 5447
+    },
+    {
+      "q": "Q3219949",
+      "links": 22,
+      "en": "Lawu Mountain",
+      "ja": "ラウ山",
+      "point": "Point(111.194444444 7.627222222)",
+      "countries": ["ID"],
+      "elevation": 3265
+    },
+    {
+      "q": "Q525281",
+      "links": 22,
+      "en": "Mount Saint Catherine",
+      "ja": "セント・キャサリン山",
+      "point": "Point(-61.675277777 12.162222222)",
+      "countries": ["GD"],
+      "elevation": 840
+    },
+    {
+      "q": "Q605355",
+      "links": 22,
+      "en": "Rábida Island",
+      "ja": "ラビダ島",
+      "point": "Point(-90.709 -0.413)",
+      "countries": ["EC"],
+      "elevation": 367
+    },
+    {
+      "q": "Q634065",
+      "links": 22,
+      "en": "Lastarria",
+      "ja": "ラスタリア火山",
+      "point": "Point(-68.507252 -25.168571)",
+      "countries": ["AR", "CL"],
+      "elevation": 5697
+    },
+    {
+      "q": "Q703922",
+      "links": 22,
+      "en": "Drachenfels",
+      "ja": "ドラッヘンフェルス",
+      "point": "Point(7.209722222 50.665277777)",
+      "countries": ["DE"],
+      "elevation": 320.7
+    },
+    {
+      "q": "Q713826",
+      "links": 22,
+      "en": "Mount Chōkai",
+      "ja": "鳥海山",
+      "point": "Point(140.048888888 39.099166666)",
+      "countries": ["JP"],
+      "elevation": 2236
+    },
+    {
+      "q": "Q714555",
+      "links": 22,
+      "en": "Mount Rausu",
+      "ja": "羅臼岳",
+      "point": "Point(145.1225 44.075833333)",
+      "countries": ["JP"],
+      "elevation": 1660
+    },
+    {
+      "q": "Q856875",
+      "links": 22,
+      "en": "Cabaray",
+      "point": "Point(-68.698333333 -19.145833333)",
+      "countries": ["BO"],
+      "elevation": 5869
+    },
+    {
+      "q": "Q869065",
+      "links": 22,
+      "en": "Corazón volcano",
+      "point": "Point(-78.666666666 -0.533333333)",
+      "countries": ["EC"],
+      "elevation": 4790
+    },
+    {
+      "q": "Q889637",
+      "links": 22,
+      "en": "Mutnovsky",
+      "ja": "ムトノフスキー火山",
+      "point": "Point(158.195 52.453)",
+      "countries": ["RU"],
+      "elevation": 2322
+    },
+    {
+      "q": "Q931485",
+      "links": 22,
+      "en": "Taapaca",
+      "ja": "タアパカ",
+      "point": "Point(-69.5075 -18.112777777)",
+      "countries": ["CL"],
+      "elevation": 5860
+    },
+    {
+      "q": "Q943045",
+      "links": 22,
+      "en": "Tupungatito",
+      "ja": "トゥプンガティト",
+      "point": "Point(-69.8205 -33.390280555)",
+      "countries": ["CL"],
+      "elevation": 5650
+    },
+    {
+      "q": "Q1198576",
+      "links": 18,
+      "en": "Aira Caldera",
+      "ja": "姶良カルデラ",
+      "point": "Point(130.7 31.65)",
+      "countries": ["JP"]
+    }
+  ],
+  "bridges": [
+    {
+      "q": "Q44440",
+      "links": 111,
+      "en": "Golden Gate Bridge",
+      "ja": "ゴールデンゲートブリッジ",
+      "point": "Point(-122.478611111 37.819722222)",
+      "countries": ["US"],
+      "span": 1280,
+      "length": 2737.4141886
+    },
+    {
+      "q": "Q83125",
+      "links": 86,
+      "en": "Tower Bridge",
+      "ja": "タワーブリッジ",
+      "point": "Point(-0.075277777 51.505555555)",
+      "countries": ["GB"],
+      "span": 82.296162,
+      "length": 244
+    },
+    {
+      "q": "Q125006",
+      "links": 84,
+      "en": "Brooklyn Bridge",
+      "ja": "ブルックリン橋",
+      "point": "Point(-73.996333333 40.705666666)",
+      "countries": ["US"],
+      "span": 487,
+      "length": 1825.4507934
+    },
+    {
+      "q": "Q130206",
+      "links": 78,
+      "en": "London Bridge",
+      "ja": "ロンドン橋",
+      "point": "Point(-0.087777777 51.508055555)",
+      "countries": ["GB"],
+      "span": 104,
+      "length": 283
+    },
+    {
+      "q": "Q99236",
+      "links": 74,
+      "en": "Millau Viaduct",
+      "ja": "ミヨー橋",
+      "point": "Point(3.0225 44.080277777)",
+      "countries": ["FR"],
+      "span": 342,
+      "length": 2460
+    },
+    {
+      "q": "Q297871",
+      "links": 72,
+      "en": "Øresund Bridge",
+      "ja": "オーレスン・リンク",
+      "point": "Point(12.821638888 55.576444444)",
+      "countries": ["DK", "SE"],
+      "span": 490,
+      "length": 7845
+    },
+    {
+      "q": "Q184213",
+      "links": 71,
+      "en": "Akashi Kaikyō Bridge",
+      "ja": "明石海峡大橋",
+      "point": "Point(135.020277777 34.616388888)",
+      "countries": ["JP"],
+      "span": 1991,
+      "length": 3911
+    },
+    {
+      "q": "Q2652980",
+      "links": 69,
+      "en": "Crimean Bridge",
+      "ja": "クリミア大橋",
+      "point": "Point(36.5061 45.3086)",
+      "countries": ["RU", "UA"],
+      "span": 227,
+      "length": 19000
+    },
+    {
+      "q": "Q54495",
+      "links": 69,
+      "en": "Sydney Harbour Bridge",
+      "ja": "ハーバーブリッジ",
+      "point": "Point(151.210684 -33.852232)",
+      "countries": ["AU"],
+      "span": 503,
+      "length": 1149
+    },
+    {
+      "q": "Q204871",
+      "links": 62,
+      "en": "Charles Bridge",
+      "ja": "カレル橋",
+      "point": "Point(14.411944444 50.086388888)",
+      "countries": ["CZ"],
+      "span": 23.38,
+      "length": 515.76
+    },
+    {
+      "q": "Q188528",
+      "links": 61,
+      "en": "Stari Most",
+      "ja": "スタリ・モスト",
+      "point": "Point(17.815027777 43.337277777)",
+      "countries": ["BA"],
+      "length": 29
+    },
+    {
+      "q": "Q189764",
+      "links": 59,
+      "en": "Pont du Gard",
+      "ja": "ポン・デュ・ガール",
+      "point": "Point(4.5355 43.9473)",
+      "countries": ["FR"],
+      "length": 275
+    },
+    {
+      "q": "Q244947",
+      "links": 58,
+      "en": "Aqueduct of Segovia",
+      "ja": "セゴビアの水道橋",
+      "point": "Point(-4.117805555 40.947888888)",
+      "countries": ["ES"],
+      "length": 17000
+    },
+    {
+      "q": "Q4484",
+      "links": 58,
+      "en": "Bosphorus Bridge",
+      "ja": "ボスポラス橋",
+      "point": "Point(29.034027777 41.045555555)",
+      "countries": ["TR"],
+      "span": 1074,
+      "length": 1560
+    },
+    {
+      "q": "Q125673",
+      "links": 55,
+      "en": "Verrazzano-Narrows Bridge",
+      "ja": "ヴェラザノ・ナローズ・ブリッジ",
+      "point": "Point(-74.045555555 40.606388888)",
+      "countries": ["US"],
+      "span": 1298,
+      "length": 4176
+    },
+    {
+      "q": "Q275",
+      "links": 55,
+      "en": "Forth Bridge",
+      "ja": "フォース橋",
+      "point": "Point(-3.3876 55.9984)",
+      "countries": ["GB"],
+      "length": 2528.7
+    },
+    {
+      "q": "Q210055",
+      "links": 52,
+      "en": "Mehmed Paša Sokolović Bridge",
+      "ja": "ソコルル・メフメト・パシャ橋",
+      "point": "Point(19.287872 43.782482)",
+      "countries": ["BA"],
+      "length": 179.5
+    },
+    {
+      "q": "Q233737",
+      "links": 52,
+      "en": "Vasco da Gama Bridge",
+      "ja": "ヴァスコ・ダ・ガマ橋",
+      "point": "Point(-9.043305555 38.762194444)",
+      "countries": ["PT"],
+      "span": 420,
+      "length": 12345
+    },
+    {
+      "q": "Q52505",
+      "links": 52,
+      "en": "Rialto Bridge",
+      "ja": "リアルト橋",
+      "point": "Point(12.335639 45.438008)",
+      "countries": ["IT"],
+      "span": 31.8,
+      "length": 48
+    },
+    {
+      "q": "Q125821",
+      "links": 51,
+      "en": "George Washington Bridge",
+      "ja": "ジョージ・ワシントン・ブリッジ",
+      "point": "Point(-73.9525 40.851666666)",
+      "countries": ["US"],
+      "span": 1067,
+      "length": 1450
+    },
+    {
+      "q": "Q208633",
+      "links": 51,
+      "en": "Ponte Vecchio",
+      "ja": "ヴェッキオ橋",
+      "point": "Point(11.253191666 43.767988888)",
+      "countries": ["IT"],
+      "span": 30,
+      "length": 95
+    },
+    {
+      "q": "Q52517",
+      "links": 51,
+      "en": "Bridge of Sighs",
+      "ja": "ため息橋",
+      "point": "Point(12.340861111 45.434055555)",
+      "countries": ["IT"],
+      "length": 11
+    },
+    {
+      "q": "Q213962",
+      "links": 50,
+      "en": "Great Belt Fixed Link",
+      "ja": "グレートベルト・リンク",
+      "point": "Point(10.966666666 55.333333333)",
+      "countries": ["DK"],
+      "length": 18000
+    },
+    {
+      "q": "Q595768",
+      "links": 50,
+      "en": "Danyang–Kunshan Grand Bridge",
+      "ja": "丹陽-昆山特大橋",
+      "point": "Point(120.245897222 31.637786111)",
+      "countries": ["CN"],
+      "span": 80,
+      "length": 164800
+    },
+    {
+      "q": "Q456960",
+      "links": 49,
+      "en": "Westminster Bridge",
+      "ja": "ウェストミンスター・ブリッジ",
+      "point": "Point(-0.121944444 51.500833333)",
+      "countries": ["GB"],
+      "length": 250
+    },
+    {
+      "q": "Q1191515",
+      "links": 48,
+      "en": "Hong Kong–Zhuhai–Macau Bridge",
+      "ja": "港珠澳大橋",
+      "point": "Point(113.775 22.2824)",
+      "countries": ["CN"],
+      "span": 460,
+      "length": 55000
+    },
+    {
+      "q": "Q44057",
+      "links": 48,
+      "en": "Millennium Bridge",
+      "ja": "ミレニアム・ブリッジ",
+      "point": "Point(-0.098438 51.510173)",
+      "countries": ["GB"],
+      "span": 144,
+      "length": 325
+    },
+    {
+      "q": "Q7784788",
+      "links": 48,
+      "en": "Yavuz Sultan Selim Bridge",
+      "ja": "第3ボスポラス橋",
+      "point": "Point(29.111666666 41.203055555)",
+      "countries": ["TR"],
+      "span": 1408,
+      "length": 2164
+    },
+    {
+      "q": "Q331996",
+      "links": 47,
+      "en": "Vizcaya Bridge",
+      "ja": "ビスカヤ橋",
+      "point": "Point(-3.016944444 43.323055555)",
+      "countries": ["ES"],
+      "span": 160
+    },
+    {
+      "q": "Q8077503",
+      "links": 47,
+      "en": "1915 Çanakkale Bridge",
+      "ja": "1915チャナッカレ橋",
+      "point": "Point(26.636694444 40.339888888)",
+      "countries": ["TR"],
+      "span": 2023,
+      "length": 4608
+    },
+    {
+      "q": "Q465534",
+      "links": 46,
+      "en": "Széchenyi Chain Bridge",
+      "ja": "セーチェーニ鎖橋",
+      "point": "Point(19.04353 47.49891)",
+      "countries": ["HU"],
+      "span": 202,
+      "length": 375
+    },
+    {
+      "q": "Q125050",
+      "links": 45,
+      "en": "Manhattan Bridge",
+      "ja": "マンハッタン橋",
+      "point": "Point(-73.990833333 40.707222222)",
+      "countries": ["US"],
+      "span": 451,
+      "length": 2090
+    },
+    {
+      "q": "Q335277",
+      "links": 45,
+      "en": "Pont Neuf",
+      "ja": "ポンヌフ",
+      "point": "Point(2.341666666 48.8575)",
+      "countries": ["FR"],
+      "length": 238
+    },
+    {
+      "q": "Q390418",
+      "links": 45,
+      "en": "Pont Alexandre III",
+      "ja": "アレクサンドル3世橋",
+      "point": "Point(2.31361 48.86361)",
+      "countries": ["FR"],
+      "length": 152
+    },
+    {
+      "q": "Q369967",
+      "links": 43,
+      "en": "Fatih Sultan Mehmet Bridge",
+      "ja": "ファーティフ・スルタン・メフメト橋",
+      "point": "Point(29.061388888 41.091111111)",
+      "countries": ["TR"],
+      "span": 1090,
+      "length": 1510
+    },
+    {
+      "q": "Q48353",
+      "links": 43,
+      "en": "Rio-Antirrio bridge",
+      "ja": "リオン・アンティリオン橋",
+      "point": "Point(21.772777777 38.321388888)",
+      "countries": ["GR"],
+      "span": 560,
+      "length": 2880
+    },
+    {
+      "q": "Q158822",
+      "links": 42,
+      "en": "Pontcysyllte Aqueduct",
+      "ja": "ポントカサルテの水道橋",
+      "point": "Point(-3.08782 52.9702)",
+      "countries": ["GB"],
+      "length": 307
+    },
+    {
+      "q": "Q827735",
+      "links": 42,
+      "en": "King Fahd Causeway",
+      "ja": "キング・ファハド・コーズウェイ",
+      "point": "Point(50.335833333 26.1825)",
+      "countries": ["BH", "SA"],
+      "span": 5194,
+      "length": 25000
+    },
+    {
+      "q": "Q209710",
+      "links": 41,
+      "en": "Russky Bridge",
+      "ja": "ルースキー島連絡橋",
+      "point": "Point(131.908055555 43.063611111)",
+      "countries": ["RU"],
+      "span": 1104,
+      "length": 3100
+    },
+    {
+      "q": "Q501003",
+      "links": 41,
+      "en": "Waterloo Bridge",
+      "ja": "ウォータールー橋",
+      "point": "Point(-0.116944444 51.508611111)",
+      "countries": ["GB"],
+      "span": 71,
+      "length": 381
+    },
+    {
+      "q": "Q81523",
+      "links": 39,
+      "en": "Galata Bridge",
+      "ja": "ガラタ橋",
+      "point": "Point(28.973055555 41.02)",
+      "countries": ["TR"],
+      "span": 80,
+      "length": 490
+    },
+    {
+      "q": "Q284444",
+      "links": 38,
+      "en": "pont Saint-Bénézet",
+      "ja": "サン・ベネゼ橋",
+      "point": "Point(4.805 43.953888888)",
+      "countries": ["FR"],
+      "length": 920
+    },
+    {
+      "q": "Q581526",
+      "links": 38,
+      "en": "Menai Suspension Bridge",
+      "ja": "メナイ吊橋",
+      "point": "Point(-4.163125 53.220138888)",
+      "countries": ["GB"],
+      "span": 176,
+      "length": 417
+    },
+    {
+      "q": "Q1127325",
+      "links": 37,
+      "en": "Ponte Milvio",
+      "ja": "ミルヴィオ橋",
+      "point": "Point(12.466944444 41.935555555)",
+      "countries": ["IT"],
+      "length": 136
+    },
+    {
+      "q": "Q1132510",
+      "links": 37,
+      "en": "Lake Pontchartrain Causeway",
+      "ja": "ポンチャートレイン湖コーズウェイ",
+      "point": "Point(-90.122777777 30.199722222)",
+      "countries": ["US"],
+      "length": 38442
+    },
+    {
+      "q": "Q771404",
+      "links": 37,
+      "en": "San Francisco–Oakland Bay Bridge",
+      "ja": "サンフランシスコ・オークランド・ベイブリッジ",
+      "point": "Point(-122.346666666 37.818055555)",
+      "countries": ["US"],
+      "span": 704,
+      "length": 7180
+    },
+    {
+      "q": "Q870476",
+      "links": 37,
+      "en": "Ponte Sant'Angelo",
+      "ja": "サンタンジェロ橋",
+      "point": "Point(12.46645 41.901803)",
+      "countries": ["IT"],
+      "span": 18
+    },
+    {
+      "q": "Q1329141",
+      "links": 36,
+      "en": "Pont des Arts",
+      "ja": "ポンデザール",
+      "point": "Point(2.337777777 48.858333333)",
+      "countries": ["FR"],
+      "length": 155
+    },
+    {
+      "q": "Q216061",
+      "links": 36,
+      "en": "Bridge of the Americas",
+      "ja": "アメリカ橋",
+      "point": "Point(-79.565 8.943055555)",
+      "countries": ["PA"],
+      "span": 344,
+      "length": 1654
+    },
+    {
+      "q": "Q504710",
+      "links": 36,
+      "en": "Pont de Normandie",
+      "ja": "ノルマンディー橋",
+      "point": "Point(0.273888888 49.432222222)",
+      "countries": ["FR"],
+      "span": 856,
+      "length": 2141
+    },
+    {
+      "q": "Q837291",
+      "links": 36,
+      "en": "Bridge of the Slovak National Uprising",
+      "point": "Point(17.10444 48.13833)",
+      "countries": ["SK"],
+      "length": 431.8
+    },
+    {
+      "q": "Q849786",
+      "links": 36,
+      "en": "Trajan's Bridge",
+      "ja": "トラヤヌス橋",
+      "point": "Point(22.66705 44.623769)",
+      "countries": ["RO", "RS"],
+      "length": 1135
+    },
+    {
+      "q": "Q1141014",
+      "links": 35,
+      "en": "Humber Bridge",
+      "ja": "ハンバー橋",
+      "point": "Point(-0.45 53.706944444)",
+      "countries": ["GB"],
+      "span": 1410,
+      "length": 2220
+    },
+    {
+      "q": "Q125068",
+      "links": 35,
+      "en": "Williamsburg Bridge",
+      "ja": "ウィリアムズバーグ橋",
+      "point": "Point(-73.97 40.713)",
+      "countries": ["US"],
+      "span": 490,
+      "length": 2227
+    },
+    {
+      "q": "Q203004",
+      "links": 35,
+      "en": "Danube Bridge",
+      "ja": "ドナウ橋",
+      "point": "Point(26.007222222 43.8875)",
+      "countries": ["BG", "RO"],
+      "span": 160,
+      "length": 2224
+    },
+    {
+      "q": "Q326249",
+      "links": 35,
+      "en": "Hangzhou Bay Bridge",
+      "ja": "杭州湾海上大橋",
+      "point": "Point(121.133333 30.45)",
+      "countries": ["CN"],
+      "span": 448,
+      "length": 35673
+    },
+    {
+      "q": "Q721152",
+      "links": 35,
+      "en": "25 de Abril Bridge",
+      "ja": "4月25日橋",
+      "point": "Point(-9.178146 38.694183)",
+      "countries": ["PT"],
+      "span": 1012.8,
+      "length": 2277.64
+    },
+    {
+      "q": "Q996197",
+      "links": 35,
+      "en": "Alcántara Bridge",
+      "ja": "アルカンタラ橋",
+      "point": "Point(-6.8925 39.7225)",
+      "countries": ["ES"],
+      "length": 194
+    },
+    {
+      "q": "Q296799",
+      "links": 34,
+      "en": "Öland Bridge",
+      "ja": "エーランド橋",
+      "point": "Point(16.416666666 56.675)",
+      "countries": ["SE"],
+      "span": 130,
+      "length": 6072
+    },
+    {
+      "q": "Q497367",
+      "links": 34,
+      "en": "Qingdao Jiaozhou Bay Bridge",
+      "ja": "青島膠州湾大橋",
+      "point": "Point(120.299864 36.170482)",
+      "countries": ["CN"],
+      "span": 260,
+      "length": 26707
+    },
+    {
+      "q": "Q667674",
+      "links": 34,
+      "en": "Si-o-se Pol",
+      "ja": "スィー・オ・セ橋",
+      "point": "Point(51.667594 32.644869)",
+      "countries": ["IR"],
+      "span": 5.6,
+      "length": 297.76
+    },
+    {
+      "q": "Q915195",
+      "links": 34,
+      "en": "Liberty Bridge",
+      "ja": "サバドシャーグ橋",
+      "point": "Point(19.055 47.485555555)",
+      "countries": ["HU"],
+      "length": 333
+    },
+    {
+      "q": "Q1077240",
+      "links": 33,
+      "en": "New Europe Bridge",
+      "ja": "新ヨーロッパ橋",
+      "point": "Point(22.9475 44.005)",
+      "countries": ["BG", "RO"],
+      "span": 180,
+      "length": 1971
+    },
+    {
+      "q": "Q1322447",
+      "links": 33,
+      "en": "Dom Luís I Bridge",
+      "ja": "ドン・ルイス1世橋",
+      "point": "Point(-8.609444 41.139722)",
+      "countries": ["PT"],
+      "span": 172,
+      "length": 385.25
+    },
+    {
+      "q": "Q1324578",
+      "links": 33,
+      "en": "Southwark Bridge",
+      "ja": "サザーク橋",
+      "point": "Point(-0.094444444 51.508888888)",
+      "countries": ["GB"],
+      "span": 73,
+      "length": 243
+    },
+    {
+      "q": "Q25225",
+      "links": 33,
+      "en": "Chapel Bridge",
+      "ja": "カペル橋",
+      "point": "Point(8.307533333 47.051633333)",
+      "countries": ["CH"],
+      "length": 204.7
+    },
+    {
+      "q": "Q640980",
+      "links": 33,
+      "en": "Magdeburg Canal Bridge",
+      "ja": "マクデブルク水路橋",
+      "point": "Point(11.69628 52.23045)",
+      "countries": ["DE"],
+      "span": 106,
+      "length": 918
+    },
+    {
+      "q": "Q99200",
+      "links": 33,
+      "en": "The Iron Bridge",
+      "ja": "コールブルックデール橋",
+      "point": "Point(-2.485444444 52.627361111)",
+      "countries": ["GB"],
+      "span": 30.63,
+      "length": 60
+    },
+    {
+      "q": "Q1130666",
+      "links": 32,
+      "en": "Lambeth Bridge",
+      "ja": "ランベス橋",
+      "point": "Point(-0.123877 51.494636)",
+      "countries": ["GB"],
+      "length": 252
+    },
+    {
+      "q": "Q125157",
+      "links": 32,
+      "en": "Queensboro Bridge",
+      "ja": "クイーンズボロ橋",
+      "point": "Point(-73.954722222 40.756944444)",
+      "countries": ["US"],
+      "length": 1135
+    },
+    {
+      "q": "Q16396",
+      "links": 32,
+      "en": "Tsing Ma Bridge",
+      "ja": "青馬大橋",
+      "point": "Point(114.074166666 22.351388888)",
+      "countries": ["CN"],
+      "span": 1377,
+      "length": 2160
+    },
+    {
+      "q": "Q865076",
+      "links": 32,
+      "en": "Confederation Bridge",
+      "ja": "コンフェデレーション橋",
+      "point": "Point(-63.765703055 46.199695)",
+      "countries": ["CA"],
+      "span": 250,
+      "length": 12900
+    },
+    {
+      "q": "Q1277685",
+      "links": 31,
+      "en": "Latin Bridge",
+      "ja": "ラテン橋",
+      "point": "Point(18.42901 43.8576525)",
+      "countries": ["BA"]
+    },
+    {
+      "q": "Q1367127",
+      "links": 31,
+      "en": "Rio–Niterói Bridge",
+      "ja": "リオ・ニテロイ橋",
+      "point": "Point(-43.156694444 -22.871111111)",
+      "countries": ["BR"],
+      "span": 300,
+      "length": 13300
+    },
+    {
+      "q": "Q1972207",
+      "links": 31,
+      "en": "Albert Bridge",
+      "ja": "アルバート橋",
+      "point": "Point(-0.166777914 51.4823703)",
+      "countries": ["GB"],
+      "span": 56,
+      "length": 217
+    },
+    {
+      "q": "Q338136",
+      "links": 31,
+      "en": "Donghai Bridge",
+      "ja": "東海大橋",
+      "point": "Point(121.968833 30.757167)",
+      "countries": ["CN"],
+      "length": 32500
+    },
+    {
+      "q": "Q880843",
+      "links": 31,
+      "en": "Blackfriars Bridge",
+      "ja": "ブラックフライアーズ橋",
+      "point": "Point(-0.104444444 51.509722222)",
+      "countries": ["GB"],
+      "length": 281
+    },
+    {
+      "q": "Q917862",
+      "links": 31,
+      "en": "First Thai–Lao Friendship Bridge",
+      "ja": "タイ＝ラオス友好橋",
+      "point": "Point(102.715555555 17.878333333)",
+      "countries": ["LA", "TH"],
+      "length": 1170
+    },
+    {
+      "q": "Q1142134",
+      "links": 30,
+      "en": "Vauxhall Bridge",
+      "ja": "ヴォクスホール・ブリッジ",
+      "point": "Point(-0.126944444 51.4875)",
+      "countries": ["GB"],
+      "length": 270
+    },
+    {
+      "q": "Q1621256",
+      "links": 30,
+      "en": "pont de l'Alma",
+      "ja": "アルマ橋",
+      "point": "Point(2.30167 48.86333)",
+      "countries": ["FR"],
+      "span": 110,
+      "length": 153
+    },
+    {
+      "q": "Q3603782",
+      "links": 30,
+      "en": "Gamla bron",
+      "ja": "ガムラ橋",
+      "point": "Point(20.249166666 63.825)",
+      "countries": ["SE"],
+      "length": 301
+    },
+    {
+      "q": "Q1046736",
+      "links": 29,
+      "en": "Rainbow Bridge",
+      "ja": "レインボーブリッジ",
+      "point": "Point(139.763611111 35.636388888)",
+      "countries": ["JP"],
+      "span": 570,
+      "length": 798
+    },
+    {
+      "q": "Q1089516",
+      "links": 29,
+      "en": "Mária Valéria Bridge",
+      "point": "Point(18.73028 47.79528)",
+      "countries": ["HU", "SK"],
+      "length": 517.6
+    },
+    {
+      "q": "Q1155248",
+      "links": 29,
+      "en": "Pelješac Bridge",
+      "ja": "ペリェシャツ橋",
+      "point": "Point(17.536944444 42.932777777)",
+      "countries": ["HR"],
+      "span": 568,
+      "length": 2404
+    },
+    {
+      "q": "Q117857889",
+      "links": 29,
+      "en": "Huajiang Canyon Bridge",
+      "ja": "花江峡谷大橋",
+      "point": "Point(105.588055555 25.704722222)",
+      "countries": ["CN"],
+      "span": 1420,
+      "length": 2890
+    },
+    {
+      "q": "Q226035",
+      "links": 29,
+      "en": "Tacoma Narrows Bridge (2007)",
+      "ja": "タコマナローズ橋",
+      "point": "Point(-122.550555555 47.268055555)",
+      "countries": ["US"],
+      "span": 853.44,
+      "length": 1646
+    },
+    {
+      "q": "Q640092",
+      "links": 29,
+      "en": "Pons Aemilius",
+      "ja": "アエミリウス橋",
+      "point": "Point(12.479444 41.889444)",
+      "countries": ["IT"]
+    },
+    {
+      "q": "Q694708",
+      "links": 29,
+      "en": "Glienicke Bridge",
+      "ja": "グリーニッケ橋",
+      "point": "Point(13.090278 52.413333)",
+      "countries": ["DE"],
+      "length": 128
+    },
+    {
+      "q": "Q699098",
+      "links": 29,
+      "en": "Elisabeth Bridge",
+      "ja": "エリザベート橋",
+      "point": "Point(19.049166666 47.490833333)",
+      "countries": ["HU"],
+      "length": 378.6
+    },
+    {
+      "q": "Q918066",
+      "links": 29,
+      "en": "Britannia Bridge",
+      "ja": "ブリタニア橋",
+      "point": "Point(-4.185833333 53.21625)",
+      "countries": ["GB"],
+      "length": 460
+    },
+    {
+      "q": "Q1060121",
+      "links": 28,
+      "en": "Lugou Bridge",
+      "ja": "盧溝橋",
+      "point": "Point(116.21288611 39.84903889)",
+      "countries": ["CN"],
+      "length": 266.5
+    },
+    {
+      "q": "Q1069141",
+      "links": 28,
+      "en": "Chelsea Bridge",
+      "ja": "チェルシー橋",
+      "point": "Point(-0.15 51.484722222)",
+      "countries": ["GB"],
+      "length": 213
+    },
+    {
+      "q": "Q113645",
+      "links": 28,
+      "en": "Landwasser Viaduct",
+      "ja": "ラントヴァッサー橋",
+      "point": "Point(9.675833333 46.680833333)",
+      "countries": ["CH"],
+      "length": 136
+    },
+    {
+      "q": "Q12568",
+      "links": 28,
+      "en": "Mackinac Bridge",
+      "ja": "マキナック橋",
+      "point": "Point(-84.728055555 45.815)",
+      "countries": ["US"],
+      "span": 1158,
+      "length": 8038
+    },
+    {
+      "q": "Q1427489",
+      "links": 28,
+      "en": "Quebec Bridge",
+      "ja": "ケベック橋",
+      "point": "Point(-71.28806 46.74556)",
+      "countries": ["CA"],
+      "span": 549,
+      "length": 987
+    },
+    {
+      "q": "Q1780883",
+      "links": 28,
+      "en": "Stone Bridge in Skopje",
+      "ja": "スコピエの石橋",
+      "point": "Point(21.433071 41.996992)",
+      "countries": ["MK"],
+      "length": 213.85
+    },
+    {
+      "q": "Q1850537",
+      "links": 28,
+      "en": "Severn Bridge",
+      "ja": "セヴァーン橋",
+      "point": "Point(-2.64026 51.6099)",
+      "countries": ["GB"],
+      "span": 988,
+      "length": 1600
+    },
+    {
+      "q": "Q2642363",
+      "links": 28,
+      "en": "Paton Bridge",
+      "ja": "パトン橋",
+      "point": "Point(30.583444 50.427778)",
+      "countries": ["UA"],
+      "length": 1543
+    },
+    {
+      "q": "Q52509",
+      "links": 28,
+      "en": "Ponte dell'Accademia",
+      "ja": "アッカデーミア橋",
+      "point": "Point(12.32899 45.43166)",
+      "countries": ["IT"],
+      "length": 48
+    },
+    {
+      "q": "Q739641",
+      "links": 28,
+      "en": "Howrah Bridge",
+      "ja": "ハウラー橋",
+      "point": "Point(88.34694 22.58527)",
+      "countries": ["IN"],
+      "length": 655.7
+    },
+    {
+      "q": "Q1348188",
+      "links": 27,
+      "en": "Erasmusbrug",
+      "ja": "エラスムス橋",
+      "point": "Point(4.48654 51.90864)",
+      "span": 284,
+      "length": 802
+    },
+    {
+      "q": "Q1436185",
+      "links": 27,
+      "en": "Hungerford Bridge and Golden Jubilee Bridges",
+      "ja": "ハンガーフォード・ブリッジ",
+      "point": "Point(-0.12 51.506111111)",
+      "countries": ["GB"]
+    },
+    {
+      "q": "Q148970",
+      "links": 27,
+      "en": "Palace Bridge",
+      "point": "Point(30.308082 59.941138)",
+      "countries": ["RU"],
+      "span": 59,
+      "length": 261.1
+    },
+    {
+      "q": "Q162170",
+      "links": 27,
+      "en": "Clifton Suspension Bridge",
+      "ja": "クリフトン吊橋",
+      "point": "Point(-2.62776 51.455)",
+      "countries": ["GB"],
+      "span": 214,
+      "length": 412
+    },
+    {
+      "q": "Q27925184",
+      "links": 27,
+      "en": "Zhangjiajie Glass Bridge",
+      "point": "Point(110.6982 29.3987)",
+      "countries": ["CN"],
+      "span": 430,
+      "length": 430
+    },
+    {
+      "q": "Q290355",
+      "links": 27,
+      "en": "pont de Bir-Hakeim",
+      "ja": "ビル・アケム橋",
+      "point": "Point(2.287777777 48.855555555)",
+      "countries": ["FR"],
+      "length": 237
+    },
+    {
+      "q": "Q684821",
+      "links": 27,
+      "en": "Reichsbrücke",
+      "point": "Point(16.41 48.2283)",
+      "countries": ["AT"],
+      "length": 528
+    },
+    {
+      "q": "Q695082",
+      "links": 27,
+      "en": "Oberbaum Bridge",
+      "ja": "オーバーバウム橋",
+      "point": "Point(13.44556 52.50194)",
+      "countries": ["DE"],
+      "span": 22,
+      "length": 150
+    },
+    {
+      "q": "Q696762",
+      "links": 27,
+      "en": "Hohenzollern Bridge",
+      "ja": "ホーエンツォレルン橋",
+      "point": "Point(6.965555555 50.941388888)",
+      "countries": ["DE"],
+      "span": 167.75,
+      "length": 409.19
+    },
+    {
+      "q": "Q777301",
+      "links": 27,
+      "en": "Megyeri Bridge",
+      "ja": "メジェリ橋",
+      "point": "Point(19.091944444 47.606944444)",
+      "countries": ["HU"],
+      "length": 1861.35
+    },
+    {
+      "q": "Q806452",
+      "links": 27,
+      "en": "Burapha Withi Expressway",
+      "ja": "バンナ高速道路",
+      "point": "Point(100.665 13.659444444)",
+      "countries": ["TH"],
+      "length": 54000
+    },
+    {
+      "q": "Q916120",
+      "links": 27,
+      "en": "Margaret Bridge",
+      "ja": "マルギット橋",
+      "point": "Point(19.043611111 47.514722222)",
+      "countries": ["HU"],
+      "length": 607.6
+    },
+    {
+      "q": "Q933000",
+      "links": 27,
+      "en": "Forth Road Bridge",
+      "ja": "フォース道路橋",
+      "point": "Point(-3.40406 56.0017)",
+      "countries": ["GB"],
+      "span": 1006,
+      "length": 2512
+    },
+    {
+      "q": "Q1134699",
+      "links": 26,
+      "en": "Ponte della Libertà",
+      "ja": "リベルタ橋",
+      "point": "Point(12.297306 45.454486)",
+      "countries": ["IT"],
+      "length": 3850
+    },
+    {
+      "q": "Q1275181",
+      "links": 26,
+      "en": "Suramadu Bridge",
+      "ja": "スラマドゥ大橋",
+      "point": "Point(112.780277777 -7.183333333)",
+      "countries": ["ID"],
+      "length": 5438
+    },
+    {
+      "q": "Q1424674",
+      "links": 26,
+      "en": "Little Belt Bridge",
+      "point": "Point(9.749166666 55.518611111)",
+      "countries": ["DK"],
+      "span": 600,
+      "length": 1700
+    },
+    {
+      "q": "Q1573860",
+      "links": 26,
+      "en": "Hammersmith Bridge",
+      "ja": "ハマースミス橋",
+      "point": "Point(-0.229735 51.4889)",
+      "countries": ["GB"],
+      "length": 210
+    },
+    {
+      "q": "Q1740490",
+      "links": 26,
+      "en": "Khaju Bridge",
+      "ja": "ハージュ橋",
+      "point": "Point(51.683333333 32.636666666)",
+      "countries": ["IR"],
+      "length": 137
+    },
+    {
+      "q": "Q18109819",
+      "links": 26,
+      "en": "Duge Bridge",
+      "point": "Point(104.673888888 26.385555555)",
+      "countries": ["CN"],
+      "span": 720,
+      "length": 1341
+    },
+    {
+      "q": "Q291093",
+      "links": 26,
+      "en": "Pont Mirabeau",
+      "ja": "ミラボー橋",
+      "point": "Point(2.27639 48.84639)",
+      "countries": ["FR"],
+      "length": 173
+    },
+    {
+      "q": "Q540781",
+      "links": 26,
+      "en": "Pont d'Iéna",
+      "ja": "イエナ橋",
+      "point": "Point(2.292222 48.859722)",
+      "countries": ["FR"],
+      "length": 155
+    },
+    {
+      "q": "Q97625652",
+      "links": 26,
+      "en": "Puente romano",
+      "ja": "ローマ橋 (コルドバ)",
+      "point": "Point(-4.777884095 37.876625479)",
+      "countries": ["ES"],
+      "length": 247
+    },
+    {
+      "q": "Q1140475",
+      "links": 25,
+      "en": "Friendship Bridge",
+      "point": "Point(-54.601111111 -25.509583333)",
+      "countries": ["BR", "PY"],
+      "span": 290,
+      "length": 552.4
+    },
+    {
+      "q": "Q11550847",
+      "links": 25,
+      "en": "Eshima Ohashi Bridge",
+      "ja": "江島大橋",
+      "point": "Point(133.2 35.519167)",
+      "countries": ["JP"]
+    },
+    {
+      "q": "Q1193916",
+      "links": 25,
+      "en": "Samuel Beckett Bridge",
+      "ja": "サミュエル・ベケット橋",
+      "point": "Point(-6.241111111 53.346944444)",
+      "countries": ["IE"],
+      "length": 123
+    },
+    {
+      "q": "Q12367079",
+      "links": 25,
+      "en": "Stone Bridge",
+      "point": "Point(26.725916666 58.380805555)",
+      "countries": ["EE"]
+    },
+    {
+      "q": "Q1333442",
+      "links": 25,
+      "en": "Garabit Viaduct",
+      "ja": "ガラビ橋",
+      "point": "Point(3.177216 44.975401)",
+      "countries": ["FR"],
+      "span": 165,
+      "length": 564.69
+    },
+    {
+      "q": "Q20808678",
+      "links": 25,
+      "en": "Kazungula Bridge",
+      "ja": "カズングラ橋",
+      "point": "Point(25.2625 -17.791111111)",
+      "countries": ["BW", "ZM"],
+      "span": 129,
+      "length": 923
+    },
+    {
+      "q": "Q2450190",
+      "links": 25,
+      "en": "Pulteney Bridge",
+      "ja": "パルトニー橋",
+      "point": "Point(-2.357777777 51.383055555)",
+      "countries": ["GB"],
+      "length": 45
+    },
+    {
+      "q": "Q25338950",
+      "links": 25,
+      "en": "Osmangazi Bridge",
+      "ja": "オスマン・ガーズィー橋",
+      "point": "Point(29.515555555 40.755)",
+      "countries": ["TR"],
+      "span": 1550,
+      "length": 2682
+    },
+    {
+      "q": "Q2681107",
+      "links": 25,
+      "en": "The Helix Bridge",
+      "ja": "ヘリックスブリッジ",
+      "point": "Point(103.861 1.28762)",
+      "countries": ["SG"],
+      "length": 280
+    },
+    {
+      "q": "Q27574",
+      "links": 25,
+      "en": "Bridge of Peace",
+      "point": "Point(44.808262 41.6929828)",
+      "countries": ["GE"],
+      "length": 156
+    },
+    {
+      "q": "Q284125",
+      "links": 25,
+      "en": "Roman Bridge",
+      "point": "Point(6.626561 49.751887)",
+      "countries": ["DE"],
+      "length": 198
+    },
+    {
+      "q": "Q317453",
+      "links": 25,
+      "en": "Sino-Korean Friendship Bridge",
+      "ja": "中朝友誼橋",
+      "point": "Point(124.393 40.11452)",
+      "countries": ["CN", "KP"],
+      "length": 940.8
+    },
+    {
+      "q": "Q4855911",
+      "links": 25,
+      "en": "Chenab Bridge",
+      "ja": "シェナブ橋",
+      "point": "Point(74.8825 33.150833333)",
+      "countries": ["IN"],
+      "length": 1315
+    },
+    {
+      "q": "Q520543",
+      "links": 25,
+      "en": "Europabrücke",
+      "ja": "ヨーロッパ橋",
+      "point": "Point(11.401944 47.202222)",
+      "countries": ["AT"],
+      "span": 198,
+      "length": 777
+    },
+    {
+      "q": "Q540546",
+      "links": 25,
+      "en": "Ponte Pietra",
+      "ja": "ピエトラ橋",
+      "point": "Point(11.0 45.447772222)",
+      "countries": ["IT"],
+      "length": 92.8
+    },
+    {
+      "q": "Q55954790",
+      "links": 25,
+      "en": "Golden Bridge",
+      "point": "Point(107.99625 15.99486)",
+      "countries": ["VN"],
+      "length": 150
+    },
+    {
+      "q": "Q644398",
+      "links": 25,
+      "en": "Pont de la Concorde",
+      "ja": "コンコルド橋",
+      "point": "Point(2.31944 48.86333)",
+      "countries": ["FR"],
+      "length": 153
+    },
+    {
+      "q": "Q660029",
+      "links": 25,
+      "en": "Dragon Bridge",
+      "ja": "竜の橋",
+      "point": "Point(14.510277777 46.051944444)",
+      "countries": ["SI"],
+      "length": 45
+    },
+    {
+      "q": "Q676315",
+      "links": 25,
+      "en": "Triple Bridge",
+      "ja": "三本橋",
+      "point": "Point(14.50620492 46.051082117)",
+      "countries": ["SI"]
+    },
+    {
+      "q": "Q806225",
+      "links": 25,
+      "en": "Band-e Kaisar",
+      "point": "Point(48.848687 32.053723)",
+      "countries": ["IR"],
+      "span": 9,
+      "length": 500
+    },
+    {
+      "q": "Q944688",
+      "links": 25,
+      "en": "Pons Fabricius",
+      "ja": "ファブリキウス橋",
+      "point": "Point(12.47819 41.89098)",
+      "countries": ["IT"],
+      "length": 61.8
+    },
+    {
+      "q": "Q1057872",
+      "links": 24,
+      "en": "Jerusalem Chords Bridge",
+      "point": "Point(35.200108333 31.788986111)",
+      "countries": ["IL"],
+      "length": 360
+    },
+    {
+      "q": "Q1075303",
+      "links": 24,
+      "en": "Octávio Frias de Oliveira Bridge",
+      "ja": "オクタヴィオ・フリアス・ジ・オリヴェイラ橋",
+      "point": "Point(-46.699239 -23.61275)",
+      "countries": ["BR"],
+      "length": 1600
+    },
+    {
+      "q": "Q1155649",
+      "links": 24,
+      "en": "Penang Bridge",
+      "ja": "ペナンブリッジ",
+      "point": "Point(100.352554 5.353863)",
+      "countries": ["MY"],
+      "length": 13500
+    },
+    {
+      "q": "Q12575",
+      "links": 24,
+      "en": "Ambassador Bridge",
+      "ja": "アンバサダー橋",
+      "point": "Point(-83.074116666 42.31195)",
+      "countries": ["CA", "US"],
+      "span": 564,
+      "length": 2300
+    },
+    {
+      "q": "Q1272855",
+      "links": 24,
+      "en": "Ada Bridge",
+      "ja": "アダ橋",
+      "point": "Point(20.426194 44.795056)",
+      "countries": ["RS"],
+      "length": 996
+    },
+    {
+      "q": "Q1323635",
+      "links": 24,
+      "en": "Petit-Pont-Cardinal-Lustiger",
+      "ja": "プティ・ポン",
+      "point": "Point(2.346944 48.853333)",
+      "countries": ["FR"],
+      "length": 32
+    },
+    {
+      "q": "Q1550899",
+      "links": 24,
+      "en": "Ponte de D. Maria Pia",
+      "ja": "マリア・ピア橋",
+      "point": "Point(-8.59702 41.139817)",
+      "countries": ["PT"],
+      "span": 160,
+      "length": 160
+    },
+    {
+      "q": "Q1854285",
+      "links": 24,
+      "en": "Pamban Bridge",
+      "ja": "パーンバン橋",
+      "point": "Point(79.199935 9.282465)",
+      "countries": ["IN"],
+      "length": 2065
+    },
+    {
+      "q": "Q1930127",
+      "links": 24,
+      "en": "Gateshead Millennium Bridge",
+      "ja": "ゲーツヘッド･ミレニアム･ブリッジ",
+      "point": "Point(-1.599722222 54.969444444)",
+      "countries": ["GB"],
+      "span": 105,
+      "length": 126
+    },
+    {
+      "q": "Q2475012",
+      "links": 24,
+      "en": "Kyiv Metro Bridge",
+      "point": "Point(30.565 50.442777777)",
+      "countries": ["UA"],
+      "length": 684.5
+    },
+    {
+      "q": "Q2993838",
+      "links": 24,
+      "en": "Khudafarin Bridges",
+      "ja": "コダアファリン橋",
+      "point": "Point(46.9385 39.157441666)",
+      "countries": ["AZ", "IR"]
+    },
+    {
+      "q": "Q373856",
+      "links": 24,
+      "en": "strait of Messina Bridge",
+      "ja": "メッシーナ海峡大橋",
+      "point": "Point(15.639166666 38.2475)",
+      "countries": ["IT"],
+      "length": 5070
+    },
+    {
+      "q": "Q4812886",
+      "links": 24,
+      "en": "Atatürk Bridge",
+      "ja": "アタチュルク橋",
+      "point": "Point(28.96531 41.02424)",
+      "countries": ["TR"],
+      "length": 477
+    },
+    {
+      "q": "Q509824",
+      "links": 24,
+      "en": "Afghanistan–Uzbekistan Friendship Bridge",
+      "ja": "アフガニスタン＝ウズベキスタン友好橋",
+      "point": "Point(67.4282 37.2278)",
+      "countries": ["AF", "UZ"],
+      "length": 800
+    },
+    {
+      "q": "Q52501",
+      "links": 24,
+      "en": "ponte della Costituzione",
+      "ja": "コスティトゥツィオーネ橋",
+      "point": "Point(12.319444444 45.438888888)",
+      "countries": ["IT"],
+      "length": 94
+    },
+    {
+      "q": "Q611964",
+      "links": 24,
+      "en": "Suez Canal Bridge",
+      "ja": "スエズ運河橋",
+      "point": "Point(32.317722222 30.828144444)",
+      "countries": ["EG"],
+      "span": 404,
+      "length": 3900
+    },
+    {
+      "q": "Q707706",
+      "links": 24,
+      "en": "Göltzsch Viaduct",
+      "ja": "ゲルチュタール橋",
+      "point": "Point(12.245833333 50.6225)",
+      "countries": ["DE"],
+      "length": 578
+    },
+    {
+      "q": "Q734903",
+      "links": 24,
+      "en": "Pons Cestius",
+      "ja": "ケスティウス橋",
+      "point": "Point(12.47725 41.88999)",
+      "countries": ["IT"],
+      "length": 80.4
+    },
+    {
+      "q": "Q781659",
+      "links": 24,
+      "en": "Petőfi Bridge",
+      "ja": "ペテーフィ橋",
+      "point": "Point(19.063333333 47.478888888)",
+      "countries": ["HU"],
+      "length": 378
+    },
+    {
+      "q": "Q805835",
+      "links": 24,
+      "en": "Baluarte Bridge",
+      "ja": "バルアルテ橋",
+      "point": "Point(-105.759599685 23.534342559)",
+      "countries": ["MX"],
+      "span": 520,
+      "length": 1124
+    },
+    {
+      "q": "Q842102",
+      "links": 24,
+      "en": "Krk Bridge",
+      "ja": "クルク橋",
+      "point": "Point(14.570277777 45.247222222)",
+      "countries": ["HR"],
+      "span": 416,
+      "length": 1430
+    },
+    {
+      "q": "Q1110979",
+      "links": 23,
+      "en": "Sidu River Bridge",
+      "ja": "四渡河大橋",
+      "point": "Point(110.394722222 30.621666666)",
+      "countries": ["CN"],
+      "span": 900,
+      "length": 1222
+    },
+    {
+      "q": "Q1327827",
+      "links": 23,
+      "en": "pont au Change",
+      "ja": "シャンジュ橋",
+      "point": "Point(2.346766666 48.856658333)",
+      "countries": ["FR"],
+      "length": 103
+    },
+    {
+      "q": "Q1329076",
+      "links": 23,
+      "en": "pont Saint-Michel",
+      "ja": "サン・ミシェル橋",
+      "point": "Point(2.344722 48.854167)",
+      "countries": ["FR"],
+      "length": 62
+    },
+    {
+      "q": "Q1353494",
+      "links": 23,
+      "en": "El Alamillo bridge",
+      "ja": "アラミリョ橋",
+      "point": "Point(-5.990162351 37.41342196)",
+      "countries": ["ES"],
+      "span": 200,
+      "length": 200
+    },
+    {
+      "q": "Q1539750",
+      "links": 23,
+      "en": "Tatara Bridge",
+      "ja": "多々羅大橋",
+      "point": "Point(133.065 34.259722222)",
+      "countries": ["JP"],
+      "span": 890,
+      "length": 1480
+    },
+    {
+      "q": "Q205682",
+      "links": 23,
+      "en": "Three Countries Bridge",
+      "ja": "三カ国橋",
+      "point": "Point(7.590277777 47.591666666)",
+      "countries": ["DE", "FR"],
+      "span": 238,
+      "length": 248
+    },
+    {
+      "q": "Q2336867",
+      "links": 23,
+      "en": "Puente de la Mujer",
+      "point": "Point(-58.364911 -34.607939)",
+      "countries": ["AR"],
+      "span": 100,
+      "length": 160
+    },
+    {
+      "q": "Q252452",
+      "links": 23,
+      "en": "Árpád Bridge",
+      "ja": "アールパード橋",
+      "point": "Point(19.054166666 47.5375)",
+      "countries": ["HU"],
+      "length": 928
+    },
+    {
+      "q": "Q3603778",
+      "links": 23,
+      "en": "Kyrkbron",
+      "ja": "シュルク橋",
+      "point": "Point(20.266666666 63.820833333)",
+      "countries": ["SE"],
+      "span": 47,
+      "length": 391
+    },
+    {
+      "q": "Q586329",
+      "links": 23,
+      "en": "Ponte Sisto",
+      "ja": "シスト橋",
+      "point": "Point(12.470794 41.892336)",
+      "countries": ["IT"],
+      "length": 105
+    },
+    {
+      "q": "Q747908",
+      "links": 23,
+      "en": "Centennial Bridge, Panama",
+      "point": "Point(-79.635687 9.030052)",
+      "countries": ["PA"],
+      "span": 420,
+      "length": 1052
+    },
+    {
+      "q": "Q787108",
+      "links": 23,
+      "en": "Rákóczi Bridge",
+      "ja": "ラーコーツィ橋",
+      "point": "Point(19.0675 47.468611111)",
+      "countries": ["HU"],
+      "length": 494.8
+    },
+    {
+      "q": "Q856285",
+      "links": 23,
+      "en": "Mes Bridge",
+      "point": "Point(19.574976 42.11448)",
+      "countries": ["AL"],
+      "length": 108
+    },
+    {
+      "q": "Q892615",
+      "links": 23,
+      "en": "Johor–Singapore Causeway",
+      "ja": "ジョホール・シンガポール・コーズウェイ",
+      "point": "Point(103.76915278 1.45277222)",
+      "countries": ["MY", "SG"],
+      "length": 1038
+    },
+    {
+      "q": "Q1344400",
+      "links": 22,
+      "en": "Magere Brug",
+      "ja": "マヘレの跳ね橋",
+      "point": "Point(4.902357 52.363586)",
+      "length": 80
+    },
+    {
+      "q": "Q1430275",
+      "links": 22,
+      "en": "Runyang Yangtze River Bridge",
+      "ja": "潤揚長江大橋",
+      "point": "Point(119.3578 32.2201)",
+      "countries": ["CN"],
+      "length": 35660
+    },
+    {
+      "q": "Q2004707",
+      "links": 22,
+      "en": "Puente Nuevo",
+      "ja": "ヌエボ橋",
+      "point": "Point(-5.165853 36.740633)",
+      "countries": ["ES"],
+      "length": 66
+    },
+    {
+      "q": "Q2307722",
+      "links": 22,
+      "en": "Pont d'Austerlitz",
+      "ja": "オーステルリッツ橋",
+      "point": "Point(2.366111 48.845)",
+      "countries": ["FR"],
+      "span": 32,
+      "length": 173.8
+    },
+    {
+      "q": "Q2361244",
+      "links": 22,
+      "en": "Krymsky Bridge",
+      "ja": "クルイムスキイ橋",
+      "point": "Point(37.598888888 55.733888888)",
+      "countries": ["RU"],
+      "span": 168,
+      "length": 668
+    },
+    {
+      "q": "Q2511710",
+      "links": 22,
+      "en": "Red Bridge",
+      "ja": "赤い橋",
+      "point": "Point(45.073111111 41.329222222)",
+      "countries": ["AZ", "GE"],
+      "length": 175
+    },
+    {
+      "q": "Q254087",
+      "links": 22,
+      "en": "Kazarma Mycenaean Bridge",
+      "ja": "アルカディコ橋",
+      "point": "Point(22.937556 37.59363)",
+      "countries": ["GR"],
+      "length": 22
+    },
+    {
+      "q": "Q278229",
+      "links": 22,
+      "en": "Svinesund Bridge",
+      "point": "Point(11.2518 59.0943)",
+      "countries": ["NO", "SE"],
+      "span": 247,
+      "length": 704
+    },
+    {
+      "q": "Q4067525",
+      "links": 22,
+      "en": "Antonivka Road Bridge",
+      "ja": "アントニフカ自動車橋",
+      "point": "Point(32.720277777 46.67)",
+      "countries": ["UA"],
+      "length": 1366
+    },
+    {
+      "q": "Q550953",
+      "links": 22,
+      "en": "Anichkov Bridge",
+      "ja": "アニチコフ橋",
+      "point": "Point(30.343333333 59.933333333)",
+      "countries": ["RU"],
+      "length": 54.6
+    },
+    {
+      "q": "Q6480690",
+      "links": 22,
+      "en": "Tay Rail Bridge",
+      "ja": "テイ橋",
+      "point": "Point(-2.988579909 56.43889034)",
+      "countries": ["GB"],
+      "length": 3264
+    },
+    {
+      "q": "Q655018",
+      "links": 22,
+      "en": "Juscelino Kubitschek bridge",
+      "ja": "ジュセリーノ・クビチェック橋",
+      "point": "Point(-47.82944444 -15.82361111)",
+      "countries": ["BR"],
+      "span": 240,
+      "length": 1200
+    },
+    {
+      "q": "Q712133",
+      "links": 22,
+      "en": "Allenby Bridge",
+      "ja": "アレンビー橋",
+      "point": "Point(35.540833333 31.874166666)",
+      "countries": ["JO", "PS"]
+    },
+    {
+      "q": "Q810945",
+      "links": 22,
+      "en": "Battersea Bridge",
+      "ja": "バタシー橋",
+      "point": "Point(-0.1725 51.481111111)",
+      "countries": ["GB"],
+      "span": 50,
+      "length": 221
+    },
+    {
+      "q": "Q850305",
+      "links": 22,
+      "en": "Brusio spiral viaduct",
+      "ja": "ブルージオ橋",
+      "point": "Point(10.12777778 46.25388889)",
+      "countries": ["CH"],
+      "length": 110
+    },
+    {
+      "q": "Q945944",
+      "links": 22,
+      "en": "Tromsø bridge",
+      "ja": "トロムソ橋",
+      "point": "Point(18.978130555 69.6513)",
+      "countries": ["NO"],
+      "span": 80,
+      "length": 1016
+    },
+    {
+      "q": "Q1035131",
+      "links": 21,
+      "en": "Hell Gate Bridge",
+      "ja": "ヘルゲート橋",
+      "point": "Point(-73.921944444 40.7825)",
+      "countries": ["US"],
+      "span": 310,
+      "length": 310
+    },
+    {
+      "q": "Q1061959",
+      "links": 21,
+      "en": "pont Notre-Dame",
+      "ja": "ノートルダム橋",
+      "point": "Point(2.348616666 48.856161111)",
+      "countries": ["FR"],
+      "span": 59.51,
+      "length": 106
+    },
+    {
+      "q": "Q1073098",
+      "links": 21,
+      "en": "Pont des Invalides",
+      "ja": "アンヴァリッド橋",
+      "point": "Point(2.310361 48.863791)",
+      "countries": ["FR"],
+      "length": 152
+    },
+    {
+      "q": "Q1140060",
+      "links": 21,
+      "en": "pont Saint-Louis",
+      "ja": "サン＝ルイ橋",
+      "point": "Point(2.352788 48.852783)",
+      "countries": ["FR"],
+      "length": 67
+    },
+    {
+      "q": "Q1151193",
+      "links": 21,
+      "en": "Cần Thơ Bridge",
+      "ja": "カントー橋",
+      "point": "Point(105.8125 10.035)",
+      "countries": ["VN"],
+      "span": 550,
+      "length": 2650
+    },
+    {
+      "q": "Q1155735",
+      "links": 21,
+      "en": "Glenfinnan Viaduct",
+      "ja": "グレンフィナン高架橋",
+      "point": "Point(-5.431656424 56.876303329)",
+      "countries": ["GB"],
+      "length": 380
+    },
+    {
+      "q": "Q1196460",
+      "links": 21,
+      "en": "Kintai Bridge",
+      "ja": "錦帯橋",
+      "point": "Point(132.178367 34.167603)",
+      "countries": ["JP"],
+      "length": 175
+    },
+    {
+      "q": "Q1267436",
+      "links": 21,
+      "en": "Millennium Bridge",
+      "ja": "ミレニアム",
+      "point": "Point(19.259013888 42.444913888)",
+      "countries": ["ME"],
+      "length": 140
+    },
+    {
+      "q": "Q1469250",
+      "links": 21,
+      "en": "Pont au Double",
+      "ja": "ドゥブル橋",
+      "point": "Point(2.348333 48.8525)",
+      "countries": ["FR"],
+      "length": 45
+    },
+    {
+      "q": "Q1494544",
+      "links": 21,
+      "en": "Bolshoy Obukhovsky Bridge",
+      "ja": "ボリショイ・オブホフスキー橋",
+      "point": "Point(30.493611111 59.854166666)",
+      "countries": ["RU"],
+      "span": 382,
+      "length": 2824
+    },
+    {
+      "q": "Q1758497",
+      "links": 21,
+      "en": "Pont Royal",
+      "ja": "ロワイヤル橋",
+      "point": "Point(2.32972 48.86)",
+      "countries": ["FR"],
+      "span": 23.52,
+      "length": 110
+    },
+    {
+      "q": "Q2035546",
+      "links": 21,
+      "en": "Chengyang Yongji Bridge",
+      "ja": "程陽永済橋",
+      "point": "Point(109.638061111 25.90045)",
+      "countries": ["CN"],
+      "length": 77.76
+    },
+    {
+      "q": "Q2471370",
+      "links": 21,
+      "en": "Haghtanak bridge",
+      "point": "Point(44.4994 40.1749)",
+      "countries": ["AM"],
+      "length": 200
+    },
+    {
+      "q": "Q250115",
+      "links": 21,
+      "en": "Monnow Bridge",
+      "ja": "モノウ橋",
+      "point": "Point(-2.71996 51.809)",
+      "countries": ["GB"],
+      "length": 34.8
+    },
+    {
+      "q": "Q314515",
+      "links": 21,
+      "en": "Hardanger Bridge",
+      "ja": "ハダンゲル橋（ノルウェー）",
+      "point": "Point(6.829722222 60.479166666)",
+      "countries": ["NO"],
+      "span": 1310,
+      "length": 1380
+    },
+    {
+      "q": "Q568902",
+      "links": 21,
+      "en": "Sutong Yangtze River Bridge",
+      "ja": "蘇通長江公路大橋",
+      "point": "Point(120.995 31.777222222)",
+      "countries": ["CN"],
+      "span": 1088,
+      "length": 32400
+    },
+    {
+      "q": "Q594779",
+      "links": 21,
+      "en": "Pegasus Bridge",
+      "ja": "ペガサス橋",
+      "point": "Point(-0.2741927 49.2423913)",
+      "countries": ["FR"],
+      "length": 45.7
+    },
+    {
+      "q": "Q643881",
+      "links": 21,
+      "en": "Waldschlösschen Bridge",
+      "ja": "ヴァルトシュレスヒェン橋",
+      "point": "Point(13.777 51.064)",
+      "countries": ["DE"],
+      "span": 148,
+      "length": 636.1
+    },
+    {
+      "q": "Q834287",
+      "links": 21,
+      "en": "Zhivopisny Bridge",
+      "point": "Point(37.443055555 55.776388888)",
+      "countries": ["RU"],
+      "length": 1460
+    },
+    {
+      "q": "Q1034624",
+      "links": 20,
+      "en": "Ha'penny Bridge",
+      "ja": "ハーフペニー橋",
+      "point": "Point(-6.263 53.3461)",
+      "countries": ["IE"],
+      "length": 43
+    },
+    {
+      "q": "Q1092231",
+      "links": 20,
+      "en": "Rama VIII Bridge",
+      "point": "Point(100.496806 13.769167)",
+      "countries": ["TH"],
+      "length": 475
+    },
+    {
+      "q": "Q109952773",
+      "links": 20,
+      "en": "Sky Bridge 721",
+      "ja": "スカイブリッジ721",
+      "point": "Point(16.836944444 50.148888888)",
+      "countries": ["CZ"],
+      "length": 721
+    },
+    {
+      "q": "Q1194232",
+      "links": 20,
+      "en": "Lupu Bridge",
+      "point": "Point(121.476388888 31.191388888)",
+      "countries": ["CN"],
+      "span": 550,
+      "length": 3900
+    },
+    {
+      "q": "Q1196470",
+      "links": 20,
+      "en": "Kanmon Bridge",
+      "ja": "関門橋",
+      "point": "Point(130.958361 33.961903)",
+      "countries": ["JP"],
+      "span": 712,
+      "length": 1068
+    },
+    {
+      "q": "Q1196667",
+      "links": 20,
+      "en": "Pont Louis-Philippe",
+      "ja": "ルイ・フィリップ橋",
+      "point": "Point(2.354444 48.853889)",
+      "countries": ["FR"],
+      "length": 100
+    },
+    {
+      "q": "Q1196688",
+      "links": 20,
+      "en": "Pont de Sully",
+      "ja": "シュリー橋",
+      "point": "Point(2.35917 48.85)",
+      "countries": ["FR"],
+      "length": 256
+    },
+    {
+      "q": "Q1289417",
+      "links": 20,
+      "en": "Iron Gate I Hydroelectric Power Station",
+      "point": "Point(22.52916667 44.67083333)",
+      "countries": ["RO", "RS"],
+      "span": 34
+    },
+    {
+      "q": "Q13529390",
+      "links": 20,
+      "en": "Eiffel Bridge, Ungheni",
+      "ja": "エッフェル橋",
+      "point": "Point(27.787083333 47.199888888)",
+      "countries": ["MD", "RO"]
+    },
+    {
+      "q": "Q2037013",
+      "links": 20,
+      "en": "San Juanico Bridge",
+      "ja": "サン・ファニーコ橋",
+      "point": "Point(124.97194444 11.30277778)",
+      "countries": ["PH"],
+      "length": 2160
+    },
+    {
+      "q": "Q22342143",
+      "links": 20,
+      "en": "Laguna Garzón Bridge",
+      "ja": "ラグナ・ガルソン橋",
+      "point": "Point(-54.5721 -34.8024)",
+      "countries": ["UY"],
+      "length": 202
+    },
+    {
+      "q": "Q2302271",
+      "links": 20,
+      "en": "Sunshine Skyway Bridge",
+      "ja": "サンシャイン・スカイウェイ橋",
+      "point": "Point(-82.658611111 27.625)",
+      "countries": ["US"],
+      "span": 366,
+      "length": 6700
+    },
+    {
+      "q": "Q2458142",
+      "links": 20,
+      "en": "Dyavolski most",
+      "ja": "デャヴォルスキ・モスト",
+      "point": "Point(25.11421 41.620616)",
+      "countries": ["BG"],
+      "span": 18.7,
+      "length": 53.7
+    },
+    {
+      "q": "Q255506",
+      "links": 20,
+      "en": "Banpo Bridge",
+      "ja": "盤浦大橋",
+      "point": "Point(126.995945 37.5156831)",
+      "countries": ["KR"]
+    },
+    {
+      "q": "Q30901234",
+      "links": 20,
+      "en": "Korea–Russia Friendship Bridge",
+      "ja": "朝鮮・ロシア友情橋",
+      "point": "Point(130.641111111 42.415277777)",
+      "countries": ["KP", "RU"],
+      "length": 623
+    },
+    {
+      "q": "Q3107472",
+      "links": 20,
+      "en": "Red Bridge",
+      "ja": "赤い橋",
+      "point": "Point(44.49989 40.171605)",
+      "countries": ["AM"],
+      "length": 80
+    },
+    {
+      "q": "Q317323",
+      "links": 20,
+      "en": "Victoria Falls Bridge",
+      "ja": "ヴィクトリアフォールズ橋",
+      "point": "Point(25.857222222 -17.928333333)",
+      "countries": ["ZM", "ZW"],
+      "length": 198
+    },
+    {
+      "q": "Q551446",
+      "links": 20,
+      "en": "Zhaozhou Bridge",
+      "ja": "安済橋",
+      "point": "Point(114.76325 37.72016667)",
+      "countries": ["CN"],
+      "length": 50
+    },
+    {
+      "q": "Q588535",
+      "links": 20,
+      "en": "Merida Roman Bridge",
+      "ja": "メリダ・ローマ橋",
+      "point": "Point(-6.35083 38.91306)",
+      "countries": ["ES"],
+      "length": 790
+    },
+    {
+      "q": "Q589000",
+      "links": 20,
+      "en": "Pont du Carrousel",
+      "ja": "カルーゼル橋",
+      "point": "Point(2.332922 48.859392)",
+      "countries": ["FR"],
+      "length": 168
+    },
+    {
+      "q": "Q693731",
+      "links": 20,
+      "en": "Grosvenor Bridge",
+      "ja": "グローヴナー橋",
+      "point": "Point(-0.1475 51.484722222)",
+      "countries": ["GB"],
+      "span": 53.3,
+      "length": 283.5
+    },
+    {
+      "q": "Q758638",
+      "links": 20,
+      "en": "Auckland Harbour Bridge",
+      "ja": "オークランド ハーバーブリッジ",
+      "point": "Point(174.746388888 -36.829444444)",
+      "countries": ["NZ"],
+      "span": 243.8,
+      "length": 1020
+    },
+    {
+      "q": "Q862032",
+      "links": 20,
+      "en": "Skopje Aqueduct",
+      "point": "Point(21.418611111 42.023611111)",
+      "countries": ["MK"],
+      "length": 385
+    },
+    {
+      "q": "Q880838",
+      "links": 20,
+      "en": "Blackfriars Railway Bridge",
+      "ja": "セント・ポールズ鉄道橋",
+      "point": "Point(-0.103333333 51.509722222)",
+      "countries": ["GB"],
+      "length": 284
+    },
+    {
+      "q": "Q996111",
+      "links": 20,
+      "en": "6th October Bridge",
+      "ja": "10月6日橋",
+      "point": "Point(31.228572 30.049147)",
+      "countries": ["EG"],
+      "span": 141,
+      "length": 20500
+    },
+    {
+      "q": "Q1062588",
+      "links": 19,
+      "en": "Chaotianmen Bridge",
+      "ja": "朝天門長江大橋",
+      "point": "Point(106.5775 29.588333333)",
+      "countries": ["CN"],
+      "span": 552,
+      "length": 4881
+    },
+    {
+      "q": "Q125450",
+      "links": 19,
+      "en": "Robert F. Kennedy Bridge",
+      "ja": "トライボロー橋",
+      "point": "Point(-73.926666666 40.78)",
+      "countries": ["US"]
+    },
+    {
+      "q": "Q1261987",
+      "links": 19,
+      "en": "Jamaraat Bridge",
+      "ja": "ジャマラート橋",
+      "point": "Point(39.8728 21.4214)",
+      "countries": ["SA"]
+    },
+    {
+      "q": "Q144629",
+      "links": 19,
+      "en": "Sangarius Bridge",
+      "ja": "サンガリウス橋",
+      "point": "Point(30.37276 40.73736)",
+      "countries": ["TR"],
+      "length": 429
+    },
+    {
+      "q": "Q1536150",
+      "links": 19,
+      "en": "Little Belt Bridge",
+      "point": "Point(9.709680555 55.517744444)",
+      "countries": ["DK"],
+      "span": 220,
+      "length": 1178
+    },
+    {
+      "q": "Q2073308",
+      "links": 19,
+      "en": "Pont de l'Archevêché",
+      "ja": "アルシュヴェシェ橋",
+      "point": "Point(2.351666666 48.851666666)",
+      "countries": ["FR"],
+      "length": 68
+    },
+    {
+      "q": "Q2209135",
+      "links": 19,
+      "en": "Sami Bridge",
+      "ja": "サーミ橋",
+      "point": "Point(27.0318494 69.9108081)",
+      "countries": ["FI", "NO"],
+      "span": 155,
+      "length": 316.5
+    },
+    {
+      "q": "Q2271703",
+      "links": 19,
+      "en": "viaduc d'Austerlitz",
+      "ja": "オーステルリッツ高架橋",
+      "point": "Point(2.367778 48.843611)",
+      "countries": ["FR"],
+      "length": 140
+    },
+    {
+      "q": "Q233452",
+      "links": 19,
+      "en": "Second Thai–Lao Friendship Bridge",
+      "ja": "第2タイ＝ラオス友好橋",
+      "point": "Point(104.73583333 16.60111111)",
+      "countries": ["LA", "TH"],
+      "length": 1600
+    },
+    {
+      "q": "Q23476",
+      "links": 19,
+      "en": "Aioi Bridge",
+      "ja": "相生橋",
+      "point": "Point(132.452588 34.396517)",
+      "countries": ["JP"],
+      "length": 123.4
+    },
+    {
+      "q": "Q264197",
+      "links": 19,
+      "en": "Storseisundet Bridge",
+      "ja": "ストルセイスネ橋",
+      "point": "Point(7.35431 63.01674)",
+      "countries": ["NO"],
+      "span": 130,
+      "length": 263
+    },
+    {
+      "q": "Q2724307",
+      "links": 19,
+      "en": "Mahatma Gandhi Setu",
+      "point": "Point(85.20713889 25.62194444)",
+      "countries": ["IN"]
+    },
+    {
+      "q": "Q3087620",
+      "links": 19,
+      "en": "Sanjō Ōhashi Bridge",
+      "ja": "三条大橋",
+      "point": "Point(135.77173611 35.00907222)",
+      "countries": ["JP"],
+      "length": 74
+    },
+    {
+      "q": "Q317207",
+      "links": 19,
+      "en": "General Rafael Urdaneta Bridge",
+      "ja": "ラファエル・ウルダネタ橋",
+      "point": "Point(-71.576036111 10.574272222)",
+      "countries": ["VE"],
+      "span": 235,
+      "length": 8700
+    },
+    {
+      "q": "Q317508",
+      "links": 19,
+      "en": "Vanšu Bridge",
+      "ja": "ヴァンシュ橋",
+      "point": "Point(24.095277777 56.951111111)",
+      "countries": ["LV"],
+      "length": 625
+    },
+    {
+      "q": "Q365643",
+      "links": 19,
+      "en": "Adolphe Bridge",
+      "ja": "アドルフ橋",
+      "point": "Point(6.127072222 49.608313888)",
+      "countries": ["LU"],
+      "span": 84.65,
+      "length": 154
+    },
+    {
+      "q": "Q483949",
+      "links": 19,
+      "en": "Incheon Bridge",
+      "ja": "仁川大橋",
+      "point": "Point(126.56666667 37.41388889)",
+      "countries": ["KR"],
+      "span": 800,
+      "length": 12500
+    },
+    {
+      "q": "Q52508",
+      "links": 19,
+      "en": "Ponte degli Scalzi",
+      "ja": "スカルツィ橋",
+      "point": "Point(12.32278 45.44104)",
+      "countries": ["IT"],
+      "length": 40
+    },
+    {
+      "q": "Q5305270",
+      "links": 19,
+      "en": "Dragon River Bridge",
+      "ja": "ドラゴン橋",
+      "point": "Point(108.22666667 16.06111111)",
+      "countries": ["VN"],
+      "length": 666
+    },
+    {
+      "q": "Q610013",
+      "links": 19,
+      "en": "El Ferdan Railway Bridge",
+      "ja": "エル・フェルダン鉄道橋",
+      "point": "Point(32.334 30.657)",
+      "countries": ["EG"],
+      "span": 340,
+      "length": 640
+    },
+    {
+      "q": "Q618937",
+      "links": 19,
+      "en": "Apollo Bridge",
+      "point": "Point(17.128055555 48.1375)",
+      "countries": ["SK"],
+      "span": 231,
+      "length": 854
+    },
+    {
+      "q": "Q677754",
+      "links": 19,
+      "en": "Ludendorff Bridge",
+      "ja": "ルーデンドルフ橋",
+      "point": "Point(7.244166666 50.579166666)",
+      "countries": ["DE"],
+      "length": 325
+    },
+    {
+      "q": "Q7123825",
+      "links": 19,
+      "en": "Padma Bridge",
+      "ja": "パドマ橋",
+      "point": "Point(90.261 23.4443)",
+      "countries": ["BD"],
+      "length": 6150
+    },
+    {
+      "q": "Q976648",
+      "links": 19,
+      "en": "Great Seto Bridge",
+      "ja": "瀬戸大橋",
+      "point": "Point(133.81 34.39833333)",
+      "countries": ["JP"],
+      "length": 13100
+    },
+    {
+      "q": "Q977841",
+      "links": 19,
+      "en": "Governor Nobre de Carvalho Bridge",
+      "ja": "嘉楽庇総督大橋",
+      "point": "Point(113.54611111 22.17638889)",
+      "countries": ["CN"],
+      "length": 2569.8
+    },
+    {
+      "q": "Q1067603",
+      "links": 18,
+      "en": "Lanfranconi Bridge",
+      "point": "Point(17.075555555 48.142777777)",
+      "countries": ["SK"],
+      "length": 766
+    },
+    {
+      "q": "Q10729282",
+      "links": 18,
+      "en": "Jamuna Bridge",
+      "ja": "ボンゴボンドゥー橋",
+      "point": "Point(89.7853 24.3991)",
+      "countries": ["BD"],
+      "span": 100,
+      "length": 4987
+    },
+    {
+      "q": "Q1138655",
+      "links": 18,
+      "en": "Yokohama Bay Bridge",
+      "ja": "横浜ベイブリッジ",
+      "point": "Point(139.673907 35.454378)",
+      "countries": ["JP"],
+      "span": 460,
+      "length": 860
+    },
+    {
+      "q": "Q1196669",
+      "links": 18,
+      "en": "Pont Amont",
+      "ja": "アモン橋",
+      "point": "Point(2.389167 48.826389)",
+      "countries": ["FR"],
+      "length": 270
+    },
+    {
+      "q": "Q124352",
+      "links": 18,
+      "en": "Lions Gate Bridge",
+      "ja": "ライオンズゲートブリッジ",
+      "point": "Point(-123.138333333 49.315277777)",
+      "countries": ["CA"],
+      "span": 472,
+      "length": 1823
+    },
+    {
+      "q": "Q1262976",
+      "links": 18,
+      "en": "Admiral's bridge",
+      "ja": "提督橋",
+      "point": "Point(13.375 38.105)",
+      "countries": ["IT"]
+    },
+    {
+      "q": "Q1289617",
+      "links": 18,
+      "en": "Gazela Bridge",
+      "ja": "ガゼラ橋",
+      "point": "Point(20.44083333 44.80277778)",
+      "countries": ["RS"],
+      "length": 332
+    },
+    {
+      "q": "Q1343672",
+      "links": 18,
+      "en": "Xihoumen Bridge",
+      "ja": "西堠門大橋",
+      "point": "Point(121.915277777 30.061666666)",
+      "countries": ["CN"],
+      "span": 1650,
+      "length": 2700
+    },
+    {
+      "q": "Q1365598",
+      "links": 18,
+      "en": "Yangpu Bridge",
+      "point": "Point(121.541388888 31.2575)",
+      "countries": ["CN"],
+      "span": 602,
+      "length": 8354
+    },
+    {
+      "q": "Q1418458",
+      "links": 18,
+      "en": "Pont d'Arcole",
+      "ja": "アルコル橋",
+      "point": "Point(2.350833 48.855833)",
+      "countries": ["FR"],
+      "length": 80
+    },
+    {
+      "q": "Q1442774",
+      "links": 18,
+      "en": "Franjo Tuđman Bridge",
+      "point": "Point(18.07916667 42.66805556)",
+      "countries": ["HR"],
+      "length": 518
+    },
+    {
+      "q": "Q1502874",
+      "links": 18,
+      "en": "Wandsworth Bridge",
+      "ja": "ワンズワース橋",
+      "point": "Point(-0.188061111 51.465)",
+      "countries": ["GB"],
+      "length": 200
+    },
+    {
+      "q": "Q1513866",
+      "links": 18,
+      "en": "Pont de Bercy",
+      "ja": "ベルシー橋",
+      "point": "Point(2.375 48.838056)",
+      "countries": ["FR"],
+      "length": 175
+    },
+    {
+      "q": "Q1630016",
+      "links": 18,
+      "en": "Tanners' Bridge",
+      "point": "Point(19.82605219 41.32641992)",
+      "countries": ["AL"],
+      "length": 8
+    },
+    {
+      "q": "Q1743883",
+      "links": 18,
+      "en": "Volga Hydroelectric Station",
+      "ja": "ヴォルガ水力発電所",
+      "point": "Point(44.671944444 48.826111111)",
+      "countries": ["RU"]
+    },
+    {
+      "q": "Q1813523",
+      "links": 18,
+      "en": "Rama IX Bridge",
+      "ja": "ラーマ9世橋",
+      "point": "Point(100.517908 13.682367)",
+      "countries": ["TH"],
+      "span": 450,
+      "length": 781.2
+    },
+    {
+      "q": "Q184390",
+      "links": 18,
+      "en": "Zeeland Bridge",
+      "ja": "ゼーラント橋",
+      "point": "Point(3.889722222 51.611111111)",
+      "span": 95,
+      "length": 5022
+    },
+    {
+      "q": "Q1886615",
+      "links": 18,
+      "en": "Mala Rijeka Viaduct",
+      "ja": "マラ・リイェカ橋梁",
+      "point": "Point(19.38749 42.55312)",
+      "countries": ["ME"],
+      "length": 498.8
+    },
+    {
+      "q": "Q2001686",
+      "links": 18,
+      "en": "The Rolling Bridge",
+      "point": "Point(-0.174736111 51.518388888)",
+      "countries": ["GB"],
+      "length": 12
+    },
+    {
+      "q": "Q2060757",
+      "links": 18,
+      "en": "Trinity Bridge",
+      "point": "Point(30.327405555 59.948752777)",
+      "countries": ["RU"],
+      "length": 582
+    },
+    {
+      "q": "Q2157246",
+      "links": 18,
+      "en": "U Bein Bridge",
+      "ja": "ウベーイン橋",
+      "point": "Point(96.0572 21.8915)",
+      "countries": ["MM"],
+      "length": 1200
+    },
+    {
+      "q": "Q2625335",
+      "links": 18,
+      "en": "Jiangyin Yangtze River Bridge",
+      "ja": "江陰長江橋（中国）",
+      "point": "Point(120.269444444 31.945277777)",
+      "countries": ["CN"],
+      "span": 1385,
+      "length": 3071
+    },
+    {
+      "q": "Q2657645",
+      "links": 18,
+      "en": "Mindaugas Bridge",
+      "ja": "ミンダウカス橋",
+      "point": "Point(25.288333333 54.688888888)",
+      "countries": ["LT"],
+      "length": 101
+    },
+    {
+      "q": "Q28669169",
+      "links": 18,
+      "en": "Amur Bridge",
+      "point": "Point(35.027139 48.486913)",
+      "countries": ["UA"],
+      "length": 1261
+    },
+    {
+      "q": "Q3114751",
+      "links": 18,
+      "en": "Great Bridge of Hrazdan",
+      "point": "Point(44.48222222 40.19138889)",
+      "countries": ["AM"],
+      "span": 115,
+      "length": 335
+    },
+    {
+      "q": "Q314572",
+      "links": 18,
+      "en": "Bandra–Worli Sea Link",
+      "point": "Point(72.81725 19.03648)",
+      "countries": ["IN"],
+      "span": 249.936492,
+      "length": 5632.704
+    },
+    {
+      "q": "Q355556",
+      "links": 18,
+      "en": "Wiesen Viaduct",
+      "ja": "ヴィーゼン橋",
+      "point": "Point(9.712777777 46.694444444)",
+      "countries": ["CH"],
+      "span": 55,
+      "length": 204
+    },
+    {
+      "q": "Q371906",
+      "links": 18,
+      "en": "Kew Bridge",
+      "ja": "キュー橋",
+      "point": "Point(-0.2875 51.486944444)",
+      "countries": ["GB"],
+      "length": 360
+    },
+    {
+      "q": "Q483844",
+      "links": 18,
+      "en": "Bridge of No Return",
+      "ja": "帰らざる橋",
+      "point": "Point(126.67059722 37.956125)",
+      "countries": ["KP", "KR"]
+    },
+    {
+      "q": "Q498235",
+      "links": 18,
+      "en": "Yi Sun-sin Bridge",
+      "ja": "李舜臣大橋",
+      "point": "Point(127.705277777 34.905833333)",
+      "countries": ["KR"],
+      "span": 1545,
+      "length": 2260
+    },
+    {
+      "q": "Q513655",
+      "links": 18,
+      "en": "Pont de la Tournelle",
+      "ja": "トゥールネル橋",
+      "point": "Point(2.355522 48.850664)",
+      "countries": ["FR"],
+      "length": 122
+    },
+    {
+      "q": "Q605912",
+      "links": 18,
+      "en": "passerelle Léopold-Sédar-Senghor",
+      "ja": "レオポール・セダール・サンゴール橋",
+      "point": "Point(2.324722 48.861944)",
+      "countries": ["FR"],
+      "length": 106
+    },
+    {
+      "q": "Q649396",
+      "links": 18,
+      "en": "Blagoveshchensky Bridge",
+      "point": "Point(30.289705555 59.934661111)",
+      "countries": ["RU"],
+      "length": 331
+    },
+    {
+      "q": "Q695095",
+      "links": 18,
+      "en": "Stone Bridge",
+      "ja": "石橋 (レーゲンスブルク)",
+      "point": "Point(12.097277777 49.021777777)",
+      "countries": ["DE"]
+    },
+    {
+      "q": "Q775528",
+      "links": 18,
+      "en": "Saratov Bridge",
+      "ja": "サラートフ橋",
+      "point": "Point(46.070555555 51.517222222)",
+      "countries": ["RU"],
+      "length": 2803.7
+    },
+    {
+      "q": "Q800135",
+      "links": 18,
+      "en": "Bagration Bridge",
+      "point": "Point(37.545065 55.747225)",
+      "countries": ["RU"],
+      "length": 214
+    },
+    {
+      "q": "Q898731",
+      "links": 18,
+      "en": "Branko's Bridge",
+      "ja": "ブランコ橋",
+      "point": "Point(20.448333333 44.814722222)",
+      "countries": ["RS"],
+      "length": 450
+    },
+    {
+      "q": "Q963509",
+      "links": 18,
+      "en": "Pont Marie",
+      "ja": "マリー橋",
+      "point": "Point(2.3575 48.852778)",
+      "countries": ["FR"],
+      "length": 92
+    },
+    {
+      "q": "Q1138538",
+      "links": 17,
+      "en": "Lions' Bridge",
+      "ja": "ライオン橋",
+      "point": "Point(23.32388889 42.705)",
+      "countries": ["BG"],
+      "length": 26
+    },
+    {
+      "q": "Q1145433",
+      "links": 17,
+      "en": "Vidyasagar Setu",
+      "point": "Point(88.327777777 22.556944444)",
+      "countries": ["IN"],
+      "length": 823
+    },
+    {
+      "q": "Q1196676",
+      "links": 17,
+      "en": "pont Charles-de-Gaulle",
+      "ja": "シャルル・ド・ゴール橋",
+      "point": "Point(2.36889 48.8425)",
+      "countries": ["FR"],
+      "length": 207.75
+    },
+    {
+      "q": "Q12363",
+      "links": 17,
+      "en": "Solkan Bridge",
+      "ja": "ソルカン橋",
+      "point": "Point(13.651754837 45.978525071)",
+      "countries": ["SI"],
+      "length": 222
+    },
+    {
+      "q": "Q1286851",
+      "links": 17,
+      "en": "Pančevo Bridge",
+      "ja": "パンチェヴォ橋",
+      "point": "Point(20.492 44.828)",
+      "countries": ["RS"],
+      "length": 1075
+    },
+    {
+      "q": "Q1287969",
+      "links": 17,
+      "en": "Prince of Wales Bridge",
+      "ja": "セカンド・セヴァーン・クロッシング",
+      "point": "Point(-2.7016 51.5745)",
+      "countries": ["GB"],
+      "span": 456,
+      "length": 5128
+    },
+    {
+      "q": "Q1982908",
+      "links": 17,
+      "en": "New River Gorge Bridge",
+      "ja": "ニュー川渓谷橋",
+      "point": "Point(-81.0825 38.068888888)",
+      "countries": ["US"],
+      "span": 518,
+      "length": 924
+    },
+    {
+      "q": "Q2029084",
+      "links": 17,
+      "en": "Green Bridge",
+      "ja": "緑の橋",
+      "point": "Point(25.28 54.691388888)",
+      "countries": ["LT"],
+      "length": 102.9
+    },
+    {
+      "q": "Q2073282",
+      "links": 17,
+      "en": "Pont Aval",
+      "ja": "アヴァル橋",
+      "point": "Point(2.263889 48.835)",
+      "countries": ["FR"],
+      "span": 92,
+      "length": 321.5
+    },
+    {
+      "q": "Q2273701",
+      "links": 17,
+      "en": "pont de Grenelle",
+      "ja": "グルネル橋",
+      "point": "Point(2.28007 48.85029)",
+      "countries": ["FR"],
+      "length": 220
+    },
+    {
+      "q": "Q2346069",
+      "links": 17,
+      "en": "South Stack",
+      "point": "Point(-4.69875 53.306805555)",
+      "countries": ["GB"],
+      "length": 260
+    },
+    {
+      "q": "Q2374688",
+      "links": 17,
+      "en": "Askøy Bridge",
+      "ja": "アスキョイ橋",
+      "point": "Point(5.214166666 60.396111111)",
+      "countries": ["NO"],
+      "span": 850,
+      "length": 1056.7
+    },
+    {
+      "q": "Q253210",
+      "links": 17,
+      "en": "Egyptian Bridge",
+      "ja": "エジプト橋",
+      "point": "Point(30.297222 59.917222)",
+      "countries": ["RU"],
+      "length": 46
+    },
+    {
+      "q": "Q2618925",
+      "links": 17,
+      "en": "Blue Bridge",
+      "ja": "青の橋",
+      "point": "Point(30.308888888 59.931666666)",
+      "countries": ["RU"],
+      "length": 29.4
+    },
+    {
+      "q": "Q3082765",
+      "links": 17,
+      "en": "Nanjing Yangtze River Bridge",
+      "ja": "南京長江大橋",
+      "point": "Point(118.738889 32.115278)",
+      "countries": ["CN"],
+      "span": 160,
+      "length": 6772
+    },
+    {
+      "q": "Q34048755",
+      "links": 17,
+      "en": "Charles Kuonen Suspension Bridge",
+      "ja": "チャールズ・クォネン吊橋",
+      "point": "Point(7.802138888 46.101222222)",
+      "countries": ["CH"],
+      "length": 494
+    },
+    {
+      "q": "Q342168",
+      "links": 17,
+      "en": "Đurđevića Tara Bridge",
+      "point": "Point(19.295238888 43.150419444)",
+      "countries": ["ME"],
+      "length": 365
+    },
+    {
+      "q": "Q3774528",
+      "links": 17,
+      "en": "Acueducto de los Milagros",
+      "point": "Point(-6.34805556 38.92444444)",
+      "countries": ["ES"],
+      "length": 827
+    },
+    {
+      "q": "Q473467",
+      "links": 17,
+      "en": "Carrick-a-Rede Rope Bridge",
+      "ja": "キャリック・ア・リード",
+      "point": "Point(-6.33251013 55.239558653)",
+      "countries": ["GB"],
+      "length": 176.2655
+    },
+    {
+      "q": "Q475971",
+      "links": 17,
+      "en": "Putney Bridge",
+      "ja": "パトニー橋",
+      "point": "Point(-0.21339 51.466563)",
+      "countries": ["GB"],
+      "length": 213
+    },
+    {
+      "q": "Q496944",
+      "links": 17,
+      "en": "Vincent Thomas Bridge",
+      "ja": "ヴィンセント・トーマス橋",
+      "point": "Point(-118.271666666 33.749444444)",
+      "countries": ["US"],
+      "span": 547,
+      "length": 1847
+    },
+    {
+      "q": "Q6076527",
+      "links": 17,
+      "en": "Golden Horn Metro Bridge",
+      "ja": "金閣湾メトロ橋",
+      "point": "Point(28.966527777 41.0225)",
+      "countries": ["TR"],
+      "length": 919
+    },
+    {
+      "q": "Q862283",
+      "links": 17,
+      "en": "Capilano Suspension Bridge",
+      "ja": "キャピラノ吊り橋",
+      "point": "Point(-123.112 49.3428)",
+      "countries": ["CA"],
+      "length": 140
+    },
+    {
+      "q": "Q865013",
+      "links": 17,
+      "en": "Birchenough Bridge",
+      "point": "Point(32.344166666 -19.961944444)",
+      "countries": ["ZW"],
+      "span": 329,
+      "length": 378.2
+    },
+    {
+      "q": "Q896890",
+      "links": 17,
+      "en": "Krämerbrücke",
+      "ja": "クレーマ橋",
+      "point": "Point(11.0308 50.9787)",
+      "countries": ["DE"],
+      "length": 125
+    },
+    {
+      "q": "Q945154",
+      "links": 17,
+      "en": "James Joyce Bridge",
+      "point": "Point(-6.282608333 53.346630555)",
+      "countries": ["IE"],
+      "length": 40
+    },
+    {
+      "q": "Q100166601",
+      "links": 16,
+      "en": "516 Arouca",
+      "ja": "アロウカ516",
+      "point": "Point(-8.174869444 40.964169444)",
+      "countries": ["PT"],
+      "length": 516
+    },
+    {
+      "q": "Q1070563",
+      "links": 16,
+      "en": "Chesapeake Bay Bridge-Tunnel",
+      "ja": "チェサピーク湾ブリッジ・トンネル",
+      "point": "Point(-76.086111111 37.030555555)",
+      "countries": ["US"],
+      "length": 28318
+    },
+    {
+      "q": "Q1188691",
+      "links": 16,
+      "en": "Peace Bridge",
+      "ja": "ピース・ブリッジ",
+      "point": "Point(-78.9056 42.9069)",
+      "countries": ["CA", "US"],
+      "span": 130,
+      "length": 1767.8
+    },
+    {
+      "q": "Q1193149",
+      "links": 16,
+      "en": "Bank Bridge",
+      "ja": "銀行橋",
+      "point": "Point(30.324855555 59.932161111)",
+      "countries": ["RU"],
+      "length": 25.2
+    },
+    {
+      "q": "Q12039154",
+      "links": 16,
+      "en": "Mánes Bridge",
+      "ja": "マーネス橋",
+      "point": "Point(14.41272778 50.08952222)",
+      "countries": ["CZ"],
+      "length": 186
+    },
+    {
+      "q": "Q12470062",
+      "links": 16,
+      "en": "Art Bridge",
+      "point": "Point(21.4359 41.9958)",
+      "countries": ["MK"],
+      "length": 83
+    },
+    {
+      "q": "Q1268698",
+      "links": 16,
+      "en": "Ponte delle Guglie",
+      "ja": "グーリエ橋",
+      "point": "Point(12.32555556 45.44361111)",
+      "countries": ["IT"],
+      "length": 16.56
+    },
+    {
+      "q": "Q1318003",
+      "links": 16,
+      "en": "Amizade Bridge",
+      "ja": "澳門友誼大橋",
+      "point": "Point(113.56319444 22.18931667)",
+      "countries": ["CN"],
+      "span": 112,
+      "length": 3900
+    },
+    {
+      "q": "Q1319988",
+      "links": 16,
+      "en": "Chesapeake Bay Bridge",
+      "ja": "チェサピーク・ベイ・ブリッジ",
+      "point": "Point(-76.372222222 38.991666666)",
+      "countries": ["US"],
+      "span": 490,
+      "length": 7000.6464
+    },
+    {
+      "q": "Q1542550",
+      "links": 16,
+      "en": "Grand Canyon Skywalk",
+      "ja": "グランドキャニオン・スカイウォーク",
+      "point": "Point(-113.811 36.0122)",
+      "countries": ["US"]
+    },
+    {
+      "q": "Q1587288",
+      "links": 16,
+      "en": "Stonecutters Bridge",
+      "ja": "ストーンカッターズ橋",
+      "point": "Point(114.118333333 22.326111111)",
+      "countries": ["CN"],
+      "span": 1018,
+      "length": 1596
+    },
+    {
+      "q": "Q1865088",
+      "links": 16,
+      "en": "Liteyny Bridge",
+      "point": "Point(30.349474 59.951862)",
+      "countries": ["RU"],
+      "length": 396
+    },
+    {
+      "q": "Q1953756",
+      "links": 16,
+      "en": "Goteik viaduct",
+      "ja": "ゴッティ鉄橋",
+      "point": "Point(96.85972222 22.34305556)",
+      "countries": ["MM"],
+      "length": 689
+    },
+    {
+      "q": "Q205516",
+      "links": 16,
+      "en": "Rio Negro Bridge",
+      "point": "Point(-60.07944444 -3.12194444)",
+      "countries": ["BR"],
+      "length": 3595
+    },
+    {
+      "q": "Q2063557",
+      "links": 16,
+      "en": "Ponte d'Augusto",
+      "point": "Point(12.563827 44.063667)",
+      "countries": ["IT"],
+      "span": 10.7,
+      "length": 74
+    },
+    {
+      "q": "Q2164354",
+      "links": 16,
+      "en": "Seven Mile Bridge",
+      "ja": "セブンマイル・ブリッジ",
+      "point": "Point(-81.22389 24.68194)",
+      "countries": ["US"],
+      "length": 10887.5
+    },
+    {
+      "q": "Q2307584",
+      "links": 16,
+      "en": "Pont Rouelle",
+      "ja": "ルーエレ橋",
+      "point": "Point(2.28306 48.85227)",
+      "countries": ["FR"],
+      "length": 370
+    },
+    {
+      "q": "Q2307670",
+      "links": 16,
+      "en": "pont de Tolbiac",
+      "ja": "トルビアック橋",
+      "point": "Point(2.381944 48.833333)",
+      "countries": ["FR"],
+      "length": 168
+    },
+    {
+      "q": "Q2340139",
+      "links": 16,
+      "en": "Poniatowski Bridge",
+      "point": "Point(21.04141 52.23601)",
+      "countries": ["PL"],
+      "span": 80,
+      "length": 506
+    },
+    {
+      "q": "Q2465864",
+      "links": 16,
+      "en": "Tyne Bridge",
+      "ja": "タイン・ブリッジ",
+      "point": "Point(-1.606254 54.968189)",
+      "countries": ["GB"],
+      "length": 389
+    },
+    {
+      "q": "Q2670019",
+      "links": 16,
+      "en": "Long Bien Bridge",
+      "ja": "ロンビエン橋",
+      "point": "Point(105.858888888 21.043333333)",
+      "countries": ["VN"],
+      "length": 1680
+    },
+    {
+      "q": "Q278314",
+      "links": 16,
+      "en": "Cannon Street Railway Bridge",
+      "ja": "キャノン・ストリート鉄道橋",
+      "point": "Point(-0.091944444 51.508333333)",
+      "countries": ["GB"]
+    },
+    {
+      "q": "Q28220942",
+      "links": 16,
+      "en": "Euphrates Tunnel",
+      "ja": "バビロンの川底トンネル",
+      "point": "Point(44.415 32.5363)",
+      "countries": ["IQ"],
+      "length": 929
+    },
+    {
+      "q": "Q358267",
+      "links": 16,
+      "en": "Eagles' Bridge",
+      "ja": "鷲橋",
+      "point": "Point(23.3375 42.690555555)",
+      "countries": ["BG"]
+    },
+    {
+      "q": "Q450445",
+      "links": 16,
+      "en": "Augustus Bridge",
+      "ja": "アウグストゥス橋",
+      "point": "Point(13.739444444 51.055277777)",
+      "countries": ["DE"],
+      "length": 390
+    },
+    {
+      "q": "Q503740",
+      "links": 16,
+      "en": "Fehmarn Sound Bridge",
+      "ja": "フェーマルン・スンド橋",
+      "point": "Point(11.11166667 54.4)",
+      "countries": ["DE"],
+      "length": 963.4
+    },
+    {
+      "q": "Q5691633",
+      "links": 16,
+      "en": "Tabiat Bridge",
+      "ja": "タビアット橋",
+      "point": "Point(51.4205 35.754416666)",
+      "countries": ["IR"],
+      "span": 93,
+      "length": 270
+    },
+    {
+      "q": "Q581198",
+      "links": 16,
+      "en": "Fourth Thai–Lao Friendship Bridge",
+      "ja": "第4タイ・ラオス友好橋",
+      "point": "Point(100.41666667 20.28333333)",
+      "countries": ["LA", "TH"],
+      "length": 480
+    },
+    {
+      "q": "Q593265",
+      "links": 16,
+      "en": "Höga Kusten Bridge",
+      "ja": "ヘガクステン橋",
+      "point": "Point(17.938611111 62.797777777)",
+      "countries": ["SE"],
+      "span": 1210,
+      "length": 1867
+    },
+    {
+      "q": "Q615365",
+      "links": 16,
+      "en": "Katarina Elevator",
+      "point": "Point(18.07277778 59.32)",
+      "countries": ["SE"]
+    },
+    {
+      "q": "Q637897",
+      "links": 16,
+      "en": "Liberty Bridge",
+      "ja": "自由橋 (ノヴィ・サド)",
+      "point": "Point(19.849473 45.23393)",
+      "countries": ["RS"],
+      "length": 1382
+    },
+    {
+      "q": "Q769963",
+      "links": 16,
+      "en": "Terzi Bridge",
+      "point": "Point(20.5092 42.3594)",
+      "countries": ["XK"],
+      "length": 190
+    },
+    {
+      "q": "Q770949",
+      "links": 16,
+      "en": "Bridge Vittorio Emanuele II",
+      "point": "Point(12.464444 41.901111)",
+      "countries": ["IT"],
+      "length": 110
+    },
+    {
+      "q": "Q8039097",
+      "links": 16,
+      "en": "Wuhan Yangtze River Bridge",
+      "ja": "武漢長江大橋",
+      "point": "Point(114.282786521 30.552201079)",
+      "countries": ["CN"],
+      "span": 128,
+      "length": 1670
+    },
+    {
+      "q": "Q812580",
+      "links": 16,
+      "en": "Bayonne Bridge",
+      "ja": "ベイヨン橋",
+      "point": "Point(-74.142222222 40.641944444)",
+      "countries": ["US"],
+      "span": 510.54,
+      "length": 1761.74
+    },
+    {
+      "q": "Q817485",
+      "links": 16,
+      "en": "Benjamin Franklin Bridge",
+      "ja": "ベンジャミン・フランクリン橋",
+      "point": "Point(-75.134 39.953)",
+      "countries": ["US"],
+      "span": 533,
+      "length": 2273
+    },
+    {
+      "q": "Q855090",
+      "links": 16,
+      "en": "Bhumibol Bridge",
+      "point": "Point(100.539353 13.660711)",
+      "countries": ["TH"]
+    },
+    {
+      "q": "Q1058264",
+      "links": 15,
+      "en": "Severan Bridge",
+      "point": "Point(38.60849 37.93292)",
+      "countries": ["TR"],
+      "length": 120
+    },
+    {
+      "q": "Q1060111",
+      "links": 15,
+      "en": "Saint-Nazaire Bridge",
+      "point": "Point(-2.165681 47.278764)",
+      "countries": ["FR"],
+      "span": 404,
+      "length": 3356
+    },
+    {
+      "q": "Q1066786",
+      "links": 15,
+      "en": "Tianjin Grand Bridge",
+      "ja": "天津特大橋",
+      "point": "Point(117.054947222 39.056083333)",
+      "countries": ["CN"],
+      "length": 113700
+    },
+    {
+      "q": "Q1079373",
+      "links": 15,
+      "en": "Richmond Bridge",
+      "ja": "リッチモンド橋",
+      "point": "Point(147.439444 -42.733611)",
+      "countries": ["AU"],
+      "span": 8.5,
+      "length": 41
+    },
+    {
+      "q": "Q1083571",
+      "links": 15,
+      "en": "Malaysia–Singapore Second Link",
+      "ja": "マレーシア・シンガポール・セカンドリンク",
+      "point": "Point(103.633132 1.35085)",
+      "countries": ["MY", "SG"],
+      "span": 150,
+      "length": 1920
+    },
+    {
+      "q": "Q1085897",
+      "links": 15,
+      "en": "Črni Kal Viaduct",
+      "point": "Point(13.871202777 45.557494444)",
+      "countries": ["SI"],
+      "length": 1065
+    },
+    {
+      "q": "Q1091054",
+      "links": 15,
+      "en": "Japanese Bridge",
+      "ja": "来遠橋",
+      "point": "Point(108.325968055 15.87719)",
+      "countries": ["VN"],
+      "length": 18
+    },
+    {
+      "q": "Q10991765",
+      "links": 15,
+      "en": "Nelson Mandela Bridge",
+      "ja": "ネルソン・マンデラ橋",
+      "point": "Point(28.0342 -26.1967)",
+      "countries": ["ZA"]
+    },
+    {
+      "q": "Q1104903",
+      "links": 15,
+      "en": "Sandö Bridge",
+      "ja": "サンドーブロン橋",
+      "point": "Point(17.8771 62.8833)",
+      "countries": ["SE"],
+      "span": 264,
+      "length": 811
+    },
+    {
+      "q": "Q1164611",
+      "links": 15,
+      "en": "Langkawi Sky Bridge",
+      "point": "Point(99.662405555 6.386441666)",
+      "countries": ["MY"],
+      "length": 125
+    },
+    {
+      "q": "Q125543",
+      "links": 15,
+      "en": "Bronx–Whitestone Bridge",
+      "ja": "ブロンクス・ホワイトストーン橋",
+      "point": "Point(-73.829166666 40.801111111)",
+      "countries": ["US"],
+      "span": 701,
+      "length": 1149
+    },
+    {
+      "q": "Q1259211",
+      "links": 15,
+      "en": "Third Thai–Lao Friendship Bridge",
+      "ja": "第3タイ・ラオス友好橋",
+      "point": "Point(104.728333333 17.4925)",
+      "countries": ["LA", "TH"],
+      "length": 1423
+    },
+    {
+      "q": "Q1394625",
+      "links": 15,
+      "en": "Kanuni Sultan Suleiman bridge",
+      "point": "Point(28.57055556 41.02180556)",
+      "countries": ["TR"],
+      "length": 635.57
+    },
+    {
+      "q": "Q1574275",
+      "links": 15,
+      "en": "Strömsund Bridge",
+      "point": "Point(15.547222222 63.85)",
+      "countries": ["SE"],
+      "span": 182,
+      "length": 332
+    },
+    {
+      "q": "Q1579892",
+      "links": 15,
+      "en": "Carioca Aqueduct",
+      "ja": "カリオカ水道橋",
+      "point": "Point(-43.17985 -22.91259444)",
+      "countries": ["BR"]
+    },
+    {
+      "q": "Q1766409",
+      "links": 15,
+      "en": "O'Connell Bridge",
+      "ja": "オコンネル橋",
+      "point": "Point(-6.259101 53.34727)",
+      "countries": ["IE"],
+      "span": 3,
+      "length": 45
+    },
+    {
+      "q": "Q1785659",
+      "links": 15,
+      "en": "Uddevalla Bridge",
+      "point": "Point(11.843055555 58.325)",
+      "countries": ["SE"],
+      "span": 414,
+      "length": 1712
+    },
+    {
+      "q": "Q1973889",
+      "links": 15,
+      "en": "Qasr al-Nil Bridge",
+      "ja": "カスル・アン＝ニール橋",
+      "point": "Point(31.229667 30.043742)",
+      "countries": ["EG"],
+      "length": 1932
+    },
+    {
+      "q": "Q2091681",
+      "links": 15,
+      "en": "Conwy Suspension Bridge",
+      "ja": "コンウィ吊橋",
+      "point": "Point(-3.82382 53.2805)",
+      "countries": ["GB"],
+      "length": 99.7
+    },
+    {
+      "q": "Q2117406",
+      "links": 15,
+      "en": "Rande Bridge",
+      "point": "Point(-8.66051 42.28808)",
+      "countries": ["ES"],
+      "length": 1558
+    },
+    {
+      "q": "Q2263851",
+      "links": 15,
+      "en": "Sultan Abdul Halim Muadzam Shah Bridge",
+      "ja": "ペナン第二大橋",
+      "point": "Point(100.351353 5.249791)",
+      "countries": ["MY"],
+      "span": 250,
+      "length": 24000
+    },
+    {
+      "q": "Q2274186",
+      "links": 15,
+      "en": "Passerelle Debilly",
+      "ja": "ドゥビリ橋",
+      "point": "Point(2.296388888 48.863055555)",
+      "countries": ["FR"],
+      "length": 125
+    },
+    {
+      "q": "Q227583",
+      "links": 15,
+      "en": "Zubizuri",
+      "ja": "スビスリ橋",
+      "point": "Point(-2.928055555 43.266388888)",
+      "countries": ["ES"],
+      "length": 10
+    },
+    {
+      "q": "Q2307685",
+      "links": 15,
+      "en": "pont National",
+      "ja": "ナシオナル橋",
+      "point": "Point(2.38694 48.82806)",
+      "countries": ["FR"],
+      "length": 188.5
+    },
+    {
+      "q": "Q2467654",
+      "links": 15,
+      "en": "Pivnichnyi Bridge",
+      "ja": "ピブニチニィー橋",
+      "point": "Point(30.537222222 50.491111111)",
+      "countries": ["UA"]
+    },
+    { "q": "Q250523", "links": 15, "en": "Pont del Diable", "point": "Point(1.937777777 41.475)", "countries": ["ES"] },
+    {
+      "q": "Q2717392",
+      "links": 15,
+      "en": "Ponte delle Tette",
+      "ja": "テッテ橋",
+      "point": "Point(12.3309463 45.4388452)",
+      "countries": ["IT"]
+    },
+    {
+      "q": "Q3043107",
+      "links": 15,
+      "en": "Humen Pearl River Bridge",
+      "ja": "虎門大橋",
+      "point": "Point(113.608611111 22.793055555)",
+      "countries": ["CN"],
+      "length": 3618
+    },
+    {
+      "q": "Q3044043",
+      "links": 15,
+      "en": "Kvalsund Bridge",
+      "ja": "クバルスンド橋",
+      "point": "Point(23.9508 70.5134)",
+      "countries": ["NO"],
+      "span": 525,
+      "length": 741.3
+    },
+    {
+      "q": "Q3133093",
+      "links": 15,
+      "en": "Písek Stone Bridge",
+      "ja": "石橋",
+      "point": "Point(14.14579 49.30988)",
+      "countries": ["CZ"],
+      "length": 109.75
+    },
+    {
+      "q": "Q3319855",
+      "links": 15,
+      "en": "Helgeland bridge",
+      "point": "Point(12.720248 66.0378256)",
+      "countries": ["NO"],
+      "span": 425,
+      "length": 1065
+    },
+    {
+      "q": "Q3396957",
+      "links": 15,
+      "en": "Davtashen Bridge",
+      "point": "Point(44.49277778 40.21)",
+      "countries": ["AM"],
+      "length": 496
+    },
+    {
+      "q": "Q3397053",
+      "links": 15,
+      "en": "Malabadi Bridge",
+      "ja": "マラバディ橋",
+      "point": "Point(41.20373 38.15348)",
+      "countries": ["TR"],
+      "length": 150
+    },
+    {
+      "q": "Q3657086",
+      "links": 15,
+      "en": "Anghel Saligny Bridge",
+      "ja": "アンゲル・サリグニ橋",
+      "point": "Point(28.01701667 44.34043333)",
+      "countries": ["RO"],
+      "span": 190,
+      "length": 2632
+    },
+    {
+      "q": "Q4067523",
+      "links": 15,
+      "en": "Antonivka Railway Bridge",
+      "point": "Point(32.796367 46.675826)",
+      "countries": ["UA"]
+    },
+    {
+      "q": "Q4092754",
+      "links": 15,
+      "en": "Bolshoy Moskvoretsky Bridge",
+      "point": "Point(37.624444444 55.749166666)",
+      "countries": ["RU"],
+      "length": 554
+    },
+    {
+      "q": "Q435423",
+      "links": 15,
+      "en": "Starý most",
+      "point": "Point(17.117278 48.138361)",
+      "countries": ["SK"],
+      "length": 458.45
+    },
+    {
+      "q": "Q487356",
+      "links": 15,
+      "en": "Richmond Bridge",
+      "ja": "リッチモンド橋 (ロンドン)",
+      "point": "Point(-0.307319444 51.45725)",
+      "countries": ["GB"]
+    },
+    {
+      "q": "Q5045301",
+      "links": 15,
+      "en": "New Yalu River Bridge",
+      "ja": "新鴨緑江大橋",
+      "point": "Point(124.369444444 40.035555555)",
+      "countries": ["CN", "KP"],
+      "span": 636
+    },
+    {
+      "q": "Q530858",
+      "links": 15,
+      "en": "Queen Louise Bridge",
+      "ja": "ルイーゼ王妃橋",
+      "point": "Point(21.905555555 55.083611111)",
+      "countries": ["LT", "RU"],
+      "length": 416
+    },
+    {
+      "q": "Q567518",
+      "links": 15,
+      "en": "Loschwitz Bridge",
+      "ja": "ブラウエス・ヴンダー橋",
+      "point": "Point(13.810833333 51.053611111)",
+      "countries": ["DE"],
+      "length": 280
+    },
+    {
+      "q": "Q567962",
+      "links": 15,
+      "en": "Third Mainland Bridge",
+      "point": "Point(3.40138889 6.5)",
+      "countries": ["NG"],
+      "length": 10500
+    },
+    {
+      "q": "Q8564816",
+      "links": 15,
+      "en": "Queensferry Crossing",
+      "ja": "クイーンズフェリー・クロッシング橋",
+      "point": "Point(-3.4125 56.004722222)",
+      "countries": ["GB"],
+      "span": 650,
+      "length": 2638
+    },
+    { "q": "Q872931", "links": 15, "en": "Murinsel", "point": "Point(15.434444444 47.073055555)", "countries": ["AT"] },
+    { "q": "Q883126", "links": 15, "en": "Blauwbrug", "point": "Point(4.900844 52.366344)" },
+    {
+      "q": "Q891580",
+      "links": 15,
+      "en": "Bolsheokhtinsky Bridge",
+      "point": "Point(30.401319444 59.942708333)",
+      "countries": ["RU"],
+      "length": 334.8
+    },
+    {
+      "q": "Q949446",
+      "links": 15,
+      "en": "Krungthep Bridge",
+      "ja": "クルンテープ橋",
+      "point": "Point(100.491664 13.701072)",
+      "countries": ["TH"],
+      "span": 64,
+      "length": 626
+    },
+    {
+      "q": "Q1069945",
+      "links": 14,
+      "en": "Sandnessund bridge",
+      "point": "Point(18.90254444 69.69103056)",
+      "countries": ["NO"],
+      "span": 150,
+      "length": 1220
+    },
+    {
+      "q": "Q1132178",
+      "links": 14,
+      "en": "Libertador General San Martín Bridge",
+      "ja": "リベルタドール・ヘネラル・サン・マルティン橋",
+      "point": "Point(-58.24869444 -33.10055556)",
+      "countries": ["AR", "UY"],
+      "span": 222,
+      "length": 3408
+    },
+    {
+      "q": "Q1136390",
+      "links": 14,
+      "en": "Iron Gate II Hydroelectric Power Station",
+      "point": "Point(22.565 44.30444444)",
+      "countries": ["RO", "RS"],
+      "span": 40,
+      "length": 1053
+    },
+    {
+      "q": "Q11963844",
+      "links": 14,
+      "en": "Circle Bridge",
+      "point": "Point(12.5838 55.67243)",
+      "countries": ["DK"],
+      "length": 32
+    },
+    {
+      "q": "Q12044655",
+      "links": 14,
+      "en": "Arslanagić Bridge",
+      "point": "Point(18.353983 42.714721)",
+      "countries": ["BA"],
+      "length": 80
+    },
+    {
+      "q": "Q1239603",
+      "links": 14,
+      "en": "Dona Ana Bridge",
+      "point": "Point(35.05194444 -17.44194444)",
+      "countries": ["MZ"],
+      "length": 3670
+    },
+    {
+      "q": "Q1268692",
+      "links": 14,
+      "en": "Ponte della Paglia",
+      "point": "Point(12.34103889 45.43358611)",
+      "countries": ["IT"],
+      "length": 10.24
+    },
+    {
+      "q": "Q1289610",
+      "links": 14,
+      "en": "New Railroad Bridge",
+      "ja": "新鉄道橋 (ベオグラード)",
+      "point": "Point(20.436111111 44.799444444)",
+      "countries": ["RS"],
+      "length": 1928
+    },
+    {
+      "q": "Q1292175",
+      "links": 14,
+      "en": "Ōnaruto Bridge",
+      "ja": "大鳴門橋",
+      "point": "Point(134.65027667 34.23833333)",
+      "countries": ["JP"],
+      "span": 876,
+      "length": 1629
+    },
+    {
+      "q": "Q1351222",
+      "links": 14,
+      "en": "Ponte Nomentano",
+      "ja": "ノメンターノ橋",
+      "point": "Point(12.5325 41.93361111)",
+      "countries": ["IT"],
+      "length": 60
+    },
+    {
+      "q": "Q1397260",
+      "links": 14,
+      "en": "Farø Bridges",
+      "ja": "ファローブローン橋",
+      "point": "Point(11.98711944 54.95093333)",
+      "countries": ["DK"],
+      "span": 290,
+      "length": 3322
+    },
+    {
+      "q": "Q1509055",
+      "links": 14,
+      "en": "SkyBridge",
+      "point": "Point(-122.896944444 49.205555555)",
+      "countries": ["CA"],
+      "length": 616
+    },
+    {
+      "q": "Q1773424",
+      "links": 14,
+      "en": "Pont de pierre",
+      "ja": "ピエール橋",
+      "point": "Point(-0.56277778 44.83847222)",
+      "countries": ["FR"],
+      "length": 487
+    },
+    {
+      "q": "Q1785740",
+      "links": 14,
+      "en": "Arrábida Bridge",
+      "ja": "アハビダ橋",
+      "point": "Point(-8.640338888 41.147466666)",
+      "countries": ["PT"],
+      "length": 493.2
+    },
+    {
+      "q": "Q1809027",
+      "links": 14,
+      "en": "Castelvecchio Bridge",
+      "point": "Point(10.987222 45.440278)",
+      "countries": ["IT"],
+      "span": 48.69,
+      "length": 120
+    },
+    {
+      "q": "Q1816823",
+      "links": 14,
+      "en": "Pont Valentré",
+      "ja": "ヴァラントレ橋",
+      "point": "Point(1.431788888 44.445083333)",
+      "countries": ["FR"],
+      "length": 172
+    },
+    {
+      "q": "Q182945",
+      "links": 14,
+      "en": "Queen Emma Bridge",
+      "ja": "クィーン・エマ橋",
+      "point": "Point(-68.935305555 12.106111111)",
+      "countries": ["CW"]
+    },
+    {
+      "q": "Q1846516",
+      "links": 14,
+      "en": "Royal Gorge Bridge",
+      "ja": "ロイヤル・ジョージ橋",
+      "point": "Point(-105.325 38.46167)",
+      "countries": ["US"],
+      "length": 365.8
+    },
+    {
+      "q": "Q1853634",
+      "links": 14,
+      "en": "General Artigas Bridge",
+      "point": "Point(-58.10153961 -32.26461819)",
+      "countries": ["AR", "UY"],
+      "span": 140,
+      "length": 2364
+    },
+    {
+      "q": "Q1868889",
+      "links": 14,
+      "en": "London Bridge",
+      "point": "Point(-114.347556944 34.471603888)",
+      "countries": ["US"],
+      "length": 280
+    },
+    {
+      "q": "Q19275941",
+      "links": 14,
+      "en": "Maputo–Catembe Bridge",
+      "ja": "マプト-カテンベ橋",
+      "point": "Point(32.557080555 -25.973005555)",
+      "countries": ["MZ"],
+      "span": 680,
+      "length": 3041
+    },
+    {
+      "q": "Q2062395",
+      "links": 14,
+      "en": "San Diego–Coronado Bridge",
+      "point": "Point(-117.1583 32.6865)",
+      "countries": ["US"],
+      "length": 3407
+    },
+    {
+      "q": "Q209832",
+      "links": 14,
+      "en": "Zolotoy Bridge",
+      "ja": "金角湾横断橋",
+      "point": "Point(131.896111111 43.108611111)",
+      "countries": ["RU"],
+      "span": 737,
+      "length": 2100
+    },
+    {
+      "q": "Q2118712",
+      "links": 14,
+      "en": "Festina lente",
+      "point": "Point(18.417613888 43.856291666)",
+      "countries": ["BA"]
+    },
+    {
+      "q": "Q2385650",
+      "links": 14,
+      "en": "Rosario-Victoria Bridge",
+      "point": "Point(-60.678984 -32.869083)",
+      "countries": ["AR"],
+      "length": 610
+    },
+    {
+      "q": "Q24906291",
+      "links": 14,
+      "en": "Dr. Bhupen Hazarika Bridge",
+      "ja": "ドホーラサディヤ橋",
+      "point": "Point(95.676111111 27.798611111)",
+      "countries": ["IN"],
+      "span": 50,
+      "length": 9157.16736
+    },
+    {
+      "q": "Q2571655",
+      "links": 14,
+      "en": "Delal Bridge",
+      "point": "Point(42.695 37.136111)",
+      "countries": ["IQ"],
+      "length": 114
+    },
+    {
+      "q": "Q2679759",
+      "links": 14,
+      "en": "Tancredo Neves Bridge",
+      "point": "Point(-54.56157 -25.588933)",
+      "countries": ["AR", "BR"],
+      "span": 220,
+      "length": 480
+    },
+    {
+      "q": "Q2785646",
+      "links": 14,
+      "en": "Ponte Umberto I",
+      "point": "Point(12.471389 41.9025)",
+      "countries": ["IT"],
+      "length": 105
+    },
+    {
+      "q": "Q2792530",
+      "links": 14,
+      "en": "Ponte Cavour",
+      "point": "Point(12.474388888 41.904972222)",
+      "countries": ["IT"],
+      "length": 110
+    },
+    {
+      "q": "Q2916595",
+      "links": 14,
+      "en": "Daughters of Jacob Bridge",
+      "ja": "ベノートヤーコフ橋",
+      "point": "Point(35.62828611 33.01028333)",
+      "countries": ["IL"]
+    },
+    {
+      "q": "Q295838",
+      "links": 14,
+      "en": "ANZAC Bridge",
+      "point": "Point(151.185777777 -33.869333333)",
+      "countries": ["AU"],
+      "length": 805
+    },
+    {
+      "q": "Q2980588",
+      "links": 14,
+      "en": "Mathematical Bridge",
+      "point": "Point(0.115043 52.202202)",
+      "countries": ["GB"],
+      "length": 12
+    },
+    {
+      "q": "Q2994703",
+      "links": 14,
+      "en": "Red Bridge",
+      "ja": "赤い橋",
+      "point": "Point(30.31526 59.933011)",
+      "countries": ["RU"],
+      "length": 33.6
+    },
+    {
+      "q": "Q3046103",
+      "links": 14,
+      "en": "Replot Bridge",
+      "ja": "レプロット吊り橋",
+      "point": "Point(21.4715 63.206666666)",
+      "countries": ["FI"],
+      "span": 250,
+      "length": 1045
+    },
+    {
+      "q": "Q308447",
+      "links": 14,
+      "en": "Abdoun Bridge",
+      "point": "Point(35.893911 31.951333)",
+      "countries": ["JO"],
+      "length": 417
+    },
+    {
+      "q": "Q31374",
+      "links": 14,
+      "en": "Koror–Babeldaob Bridge",
+      "ja": "日本・パラオ友好の橋",
+      "point": "Point(134.50424 7.36204)",
+      "countries": ["PW"],
+      "length": 413
+    },
+    {
+      "q": "Q3137862",
+      "links": 14,
+      "en": "Pont de la Margineda",
+      "point": "Point(1.49194444 42.48416667)",
+      "countries": ["AD"],
+      "span": 9.5,
+      "length": 33
+    },
+    {
+      "q": "Q3397334",
+      "links": 14,
+      "en": "Pupin Bridge",
+      "point": "Point(20.3817 44.8675)",
+      "countries": ["CN", "RS"],
+      "length": 1507
+    },
+    {
+      "q": "Q359860",
+      "links": 14,
+      "en": "Grand Duchess Charlotte Bridge",
+      "point": "Point(6.130833333 49.617777777)",
+      "countries": ["LU"],
+      "length": 355
+    },
+    {
+      "q": "Q3656540",
+      "links": 14,
+      "en": "Ibër Bridge",
+      "point": "Point(20.866094805 42.891627888)",
+      "countries": ["XK"],
+      "length": 91.2
+    },
+    {
+      "q": "Q4290838",
+      "links": 14,
+      "en": "Merefa-Kherson bridge",
+      "point": "Point(35.083327777 48.467738888)",
+      "countries": ["UA"],
+      "length": 1610
+    },
+    {
+      "q": "Q580046",
+      "links": 14,
+      "en": "Salginatobel Bridge",
+      "ja": "ザルギナトーベル橋",
+      "point": "Point(9.718312 46.98174)",
+      "countries": ["CH"],
+      "length": 132.3
+    },
+    {
+      "q": "Q581532",
+      "links": 14,
+      "en": "Puente de Alcántara, Toledo",
+      "ja": "アルカンタラ橋",
+      "point": "Point(-4.0175 39.8603)",
+      "countries": ["ES"],
+      "length": 83
+    },
+    {
+      "q": "Q654084",
+      "links": 14,
+      "en": "San Roque González de Santa Cruz Bridge",
+      "point": "Point(-55.871888888 -27.373111111)",
+      "countries": ["AR", "PY"],
+      "length": 2550
+    },
+    {
+      "q": "Q657639",
+      "links": 14,
+      "en": "Langwieser Viaduct",
+      "point": "Point(9.705 46.8175)",
+      "countries": ["CH"],
+      "length": 284
+    },
+    { "q": "Q683180", "links": 14, "en": "Muntplein", "point": "Point(4.893333 52.366944)" },
+    {
+      "q": "Q733320",
+      "links": 14,
+      "en": "Tjörn Bridge",
+      "point": "Point(11.780555555 58.059444444)",
+      "countries": ["SE"],
+      "span": 386,
+      "length": 664
+    },
+    {
+      "q": "Q7784787",
+      "links": 14,
+      "en": "Atlantic Bridge",
+      "ja": "大西洋橋",
+      "point": "Point(-79.918888888 9.308055555)",
+      "countries": ["CN", "PA"],
+      "length": 2820
+    },
+    {
+      "q": "Q7844773",
+      "links": 14,
+      "en": "Trnovo Bridge",
+      "ja": "トルノヴォ橋",
+      "point": "Point(14.502159195 46.043328323)",
+      "countries": ["SI"]
+    },
+    {
+      "q": "Q807059",
+      "links": 14,
+      "en": "Precious Belt Bridge",
+      "ja": "宝帯橋",
+      "point": "Point(120.64952778 31.25888889)",
+      "countries": ["CN"],
+      "length": 317
+    },
+    {
+      "q": "Q809555",
+      "links": 14,
+      "en": "Barton Swing Aqueduct",
+      "ja": "バートン回転運河橋",
+      "point": "Point(-2.3521 53.4748)",
+      "countries": ["GB"],
+      "length": 101
+    },
+    {
+      "q": "Q845275",
+      "links": 14,
+      "en": "Streymin bridge",
+      "point": "Point(-7.0055 62.20833)",
+      "countries": ["FO"],
+      "length": 220
+    },
+    {
+      "q": "Q84709324",
+      "links": 14,
+      "en": "Genoa-Saint George viaduct",
+      "ja": "ジェノヴァ・サン・ジョルジョ高架橋",
+      "point": "Point(8.888888888 44.425833333)",
+      "countries": ["IT"],
+      "length": 1067
+    },
+    {
+      "q": "Q852967",
+      "links": 14,
+      "en": "Skarnsund Bridge",
+      "point": "Point(11.076388888 63.843611111)",
+      "countries": ["NO"],
+      "span": 530,
+      "length": 1010
+    },
+    {
+      "q": "Q996090",
+      "links": 14,
+      "en": "Bridge near Limyra",
+      "point": "Point(30.20754 36.34885)",
+      "countries": ["TR"],
+      "length": 360
+    },
+    {
+      "q": "Q996167",
+      "links": 14,
+      "en": "Khabarovsk Bridge",
+      "ja": "ハバロフスク橋",
+      "point": "Point(135.000972222 48.536277777)",
+      "countries": ["RU"],
+      "length": 2590
+    }
+  ]
+}

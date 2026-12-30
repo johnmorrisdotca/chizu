@@ -19,6 +19,9 @@ description: Every entry point, every colour property and every limit.
 | `@johnmorrisdotca/chizu/cities` | `loadKuniCities`, `CHIZU_CITY_TIERS`: kuni's cities for `drawChizu`'s `cities` (needs the optional peer `@johnmorrisdotca/kuni` 1.6.0 or later; its size is measured with kuni bundled in) |
 | `@johnmorrisdotca/chizu/airports` | `AIRPORTS`, `AIRPORT_TIER_ENDS`, `AIRPORTS_CREDIT`: for `drawChizu`'s `ports` |
 | `@johnmorrisdotca/chizu/harbours` | `HARBOURS`, `HARBOURS_CREDIT`: for `ports` |
+| `@johnmorrisdotca/chizu/volcanoes` | `VOLCANOES`, `VOLCANOES_CREDIT`: for `ports` |
+| `@johnmorrisdotca/chizu/bridges` | `BRIDGES`, `BRIDGES_CREDIT`: for `ports` |
+| `@johnmorrisdotca/chizu/plates` | `PLATE_EDGES`, `PLATE_NAMES`, `PLATES_CREDIT`: where the Earth's plates meet, for `overlays` |
 | `@johnmorrisdotca/chizu/runways` | `RUNWAYS`, `RUNWAYS_CREDIT`: for `drawChizu`'s `runways` |
 | `@johnmorrisdotca/chizu/load` | `loadCountry`, `loadDivisions`, `loadFeatures`, `loadWorldDetail`, `COUNTRY_CODES`, `DIVISIONS_CODES`, `FEATURE_MAPS` |
 | `@johnmorrisdotca/chizu/world` | the world, as the default export and as `WORLD` |
@@ -66,6 +69,8 @@ Nothing here is branded. The drawing and the mounted map are coloured by custom 
 | `--cz-feature-selected` | a chosen feature | `#4f9bd6` | `#3f8cc6` |
 | `--cz-airport` | an airport's mark | `#2f78b5` | `#7cc4ff` |
 | `--cz-harbour` | a harbour's ring | `#1f8a6a` | `#5fd3a6` |
+| `--cz-volcano` | a volcano's mark | `#c4472b` | `#ff8a66` |
+| `--cz-bridge` | a bridge's mark | `#7a4fa3` | `#c9a2f2` |
 | `--cz-runway` | a runway | `#4b4f58` | `#b9bdc7` |
 | `--cz-font` | the font of names and numbers | the system's, with Hiragino and Noto Sans JP for Japanese | the same |
 

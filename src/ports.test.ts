@@ -108,6 +108,13 @@ describe("the places as SVG", () => {
       '<g class="cz-port cz-harbour" data-port="yokohama" data-kind="harbour"><title>Yokohama</title><circle ',
     );
   });
+  it("makes a mark on a small map big enough to see, and leaves a large one's as it was", () => {
+    const box = wholeMapBox(world);
+    const radius = (shownWidth?: number) =>
+      Number(/ r="([\d.]+)"/.exec(portsSvg(world, [yokohama], box, [0], { language: "en", shownWidth }))![1]);
+    expect(radius(1500)).toBe(radius());
+    expect((radius(310) * 310) / box.width).toBeCloseTo(4.5, 1);
+  });
   it("is empty when no place fits, and escapes what it prints", () => {
     const box = wholeMapBox(world);
     expect(portsSvg(world, [], box, [0], { language: "en" })).toBe("");

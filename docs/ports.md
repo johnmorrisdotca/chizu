@@ -1,5 +1,7 @@
 # Airports and harbours
 
+Volcanoes and bridges go in the same `ports` and have [a page of their own](volcanoes-bridges-plates.md), with the plate edges.
+
 `drawChizu` and `mountChizu` take `ports`, a list of airports and harbours to mark on the map, and `runways`, the runways of those airports. The lists are three entries of their own, so a page that marks none loads none of the data.
 
 ```ts

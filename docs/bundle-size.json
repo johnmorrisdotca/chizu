@@ -2,16 +2,16 @@
   "measured": "esbuild 0.28.2, bundled with splitting, minified, ES2020, gzip level 9",
   "entries": {
     ".": {
-      "minified": 58187,
-      "gzip": 22931
+      "minified": 58246,
+      "gzip": 22968
     },
     "./draw": {
-      "minified": 64583,
-      "gzip": 22126
+      "minified": 65300,
+      "gzip": 22308
     },
     "./mount": {
-      "minified": 63965,
-      "gzip": 23412,
+      "minified": 64694,
+      "gzip": 23595,
       "chunks": {
         "count": 582,
         "minified": 21891613,
@@ -20,8 +20,8 @@
       }
     },
     "./tags": {
-      "minified": 15021,
-      "gzip": 5111
+      "minified": 15375,
+      "gzip": 5202
     },
     "./names": {
       "minified": 56988,
@@ -44,6 +44,18 @@
     "./harbours": {
       "minified": 156701,
       "gzip": 32415
+    },
+    "./volcanoes": {
+      "minified": 56381,
+      "gzip": 12129
+    },
+    "./bridges": {
+      "minified": 22813,
+      "gzip": 5628
+    },
+    "./plates": {
+      "minified": 109108,
+      "gzip": 35351
     },
     "./runways": {
       "minified": 45930,
@@ -94,14 +106,14 @@
       "gzip": 687,
       "chunks": {
         "count": 35,
-        "minified": 4452209,
-        "gzip": 1079157,
+        "minified": 4452068,
+        "gzip": 1079110,
         "largestGzip": 174800
       }
     },
     "./element": {
-      "minified": 262754,
-      "gzip": 91578,
+      "minified": 263483,
+      "gzip": 91781,
       "chunks": {
         "count": 584,
         "minified": 21936458,
@@ -110,8 +122,8 @@
       }
     },
     "./element/define": {
-      "minified": 262769,
-      "gzip": 91586,
+      "minified": 263498,
+      "gzip": 91786,
       "chunks": {
         "count": 584,
         "minified": 21936458,

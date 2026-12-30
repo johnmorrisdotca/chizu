@@ -16,7 +16,7 @@ The world and its 253 countries and territories, each on its own, drawn from Nat
   <a href="./LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-2f5d4a"></a>
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-0-2f5d4a">
   <img alt="TypeScript" src="https://img.shields.io/badge/types-TypeScript-3178c6">
-  <a href="https://johnmorrisdotca.github.io/chizu/docs/api/main/index.html"><img alt="22.9 kB minified and gzipped" src="https://img.shields.io/badge/min%2Bgzip-22.9%20kB-2f5d4a"></a>
+  <a href="https://johnmorrisdotca.github.io/chizu/docs/api/main/index.html"><img alt="23.0 kB minified and gzipped" src="https://img.shields.io/badge/min%2Bgzip-23.0%20kB-2f5d4a"></a>
   <a href="https://www.npmjs.com/package/@johnmorrisdotca/chizu#provenance"><img alt="Published with npm provenance" src="https://img.shields.io/badge/npm-provenance-2f5d4a"></a>
 </p>
 
@@ -91,7 +91,7 @@ mountChizu(document.getElementById("map")!, { map: WORLD, onSelect: (code) => co
 
 ## Features / 特長
 
-The world and 253 countries each on its own, the regions of 33 countries with ISO 3166-2 codes, seas, lakes, rivers, mountains and capitals, airports and harbours, names in English and Japanese, framing and ten steps of zoom, callouts, quiz distractors, a city scale, SVG text and a map to drag and zoom in any page. No required runtime dependencies. Each feature, with its code, is in [Features in code](docs/guides/features-in-code.md). Pictures: [What's in it](#whats-in-it--画面の中身).
+The world and 253 countries each on its own, the regions of 33 countries with ISO 3166-2 codes, seas, lakes, rivers, mountains and capitals, airports, harbours, volcanoes and bridges, the edges of the Earth's plates, names in English and Japanese, framing and ten steps of zoom, callouts, quiz distractors, a city scale, SVG text and a map to drag and zoom in any page. No required runtime dependencies. Each feature, with its code, is in [Features in code](docs/guides/features-in-code.md). Pictures: [What's in it](#whats-in-it--画面の中身).
 
 世界全体と 253 の国それぞれ、ISO 3166-2 コードの付いた 33 か国の地域、海、湖、川、山、首都、空港と港、英語と日本語の名前、表示範囲と10段階の拡大、番号の丸、クイズの誤答、街の縮尺、SVG の文字列、どのページでもドラッグと拡大縮小ができる地図があります。実行に必要な依存はありません。特長ごとの説明とコードは[コードで見る特長](docs/guides/ja/features-in-code.md)にあります。画像は[画面の中身](#whats-in-it--画面の中身)をご覧ください。
 
