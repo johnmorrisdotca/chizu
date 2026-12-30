@@ -6,6 +6,11 @@ All notable changes to this project are written here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- The demo's description starts with the world, not Japan.
+  デモの説明を、日本ではなく世界から始めるようにしました。
+
 ## [2.5.0] - 2026-12-30
 
 ### Added
