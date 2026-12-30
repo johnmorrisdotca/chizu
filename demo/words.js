@@ -6,7 +6,7 @@ export const WORDS = {
     pageDocs: "Docs",
     pageApi: "API",
     pitch:
-      "Japan's 47 prefectures, the world, its continents and 33 countries' regions, with their seas, lakes, rivers and mountains: a map to drag and zoom, quizzes to play and share, numbered callout sheets to print, and a map coloured from your own figures. The outlines are Natural Earth's, and every name is in English and Japanese.",
+      "Draw SVG maps of the world, its 253 countries and the regions of 33 of them, frame them, place numbered callouts and build geography quizzes, with names in English and Japanese today (Spanish, German and Chinese are planned).",
     name: "Chizu (地図) is Japanese for “map”, the everyday word, as in 世界地図, a map of the world.",
     nameLink: "About the name",
     map: "Map",
@@ -184,7 +184,7 @@ export const WORDS = {
     pageDocs: "ドキュメント",
     pageApi: "API",
     pitch:
-      "日本の47都道府県、世界、大陸、33か国の地方と、その海、湖、川、山。ドラッグして拡大縮小できる地図、遊んで共有できるクイズ、印刷できる番号つきの地図、自分の数値で色を塗った地図。輪郭はNatural Earthのもので、どのなまえも英語と日本語です。",
+      "世界、253の国、33か国の州や県などの地域を、SVGの地図に描けます。表示する範囲を決めたり、番号付きの注記をつけたり、地理クイズを作ったりもできます。名前は今のところ英語と日本語で、スペイン語、ドイツ語、中国語にも対応する予定です。",
     name: "Chizu（ちず）は、日本語の「地図」のローマ字です。ふだんよく使うことばで、「世界地図」のように使います。",
     nameLink: "名前について",
     map: "地図",
