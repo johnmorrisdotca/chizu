@@ -1,6 +1,6 @@
 // The map the demo opens on: the United States, Japan and Italy side by side, each scaled and moved to its own place on
 // one canvas. It is an ordinary map to the rest of the page, so its places are pressed, listed, numbered and asked
-// about as any country's are. A place's code is its ISO 3166-2 code, since two countries may use the same short one.
+// about as any country's are. A place's code has its country's in front, since two countries may use the same short one.
 
 import { GROUP_COLOURS } from "./demo-core.js";
 import { regionGroups } from "./dist/index.js";

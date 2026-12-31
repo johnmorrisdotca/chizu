@@ -20,13 +20,14 @@ test("the demo opens on three countries, each in a colour of its own, with a cle
 test("a place in each country is pressed where it is drawn, Alaska and Okinawa in their boxes", async ({
   page,
 }, testInfo) => {
-  await open(page);
   for (const [code, name] of [
     ["US-TX", "Texas"],
     ["US-AK", "Alaska"],
     ["JP-1", "Hokkaidō"],
     ["JP-47", "Okinawa"],
   ]) {
+    // A press zooms in on the place, so each starts from the whole map.
+    await open(page);
     await press(page, code, testInfo);
     await expect(page.locator(at("info-name"))).toContainText(name);
   }
