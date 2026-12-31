@@ -17,20 +17,21 @@ test("the demo opens on three countries, each in a colour of its own, with a cle
   expect(errors).toEqual([]);
 });
 
-test("a place in each country is pressed where it is drawn, Alaska and Okinawa in their boxes", async ({
-  page,
-}, testInfo) => {
-  for (const [code, name] of [
-    ["US-TX", "Texas"],
-    ["US-AK", "Alaska"],
-    ["JP-1", "Hokkaidō"],
-    ["JP-47", "Okinawa"],
-  ]) {
-    // A press zooms in on the place, so each starts from the whole map.
+for (const [code, name] of [
+  ["US-TX", "Texas"],
+  ["US-AK", "Alaska"],
+  ["JP-1", "Hokkaidō"],
+  ["JP-47", "Okinawa"],
+]) {
+  test(`${name} is pressed where it is drawn`, async ({ page }, testInfo) => {
     await open(page);
     await press(page, code, testInfo);
     await expect(page.locator(at("info-name"))).toContainText(name);
-  }
+  });
+}
+
+test("a province in the list is chosen by a press on its row", async ({ page }) => {
+  await open(page);
   await page.locator("#names tbody tr[data-code='IT-AL']").click();
   await expect(page.locator(at("info-name"))).toContainText("Alessandria");
 });
