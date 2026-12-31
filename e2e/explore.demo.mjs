@@ -66,7 +66,7 @@ test("the table of names lists every place in both languages, narrows as you typ
   await expect(rows.first()).toHaveAttribute("aria-selected", "true");
 });
 
-test("the map chooser offers Japan first, the world, continents, subdivisions and country outlines", async ({
+test("the map chooser offers the three countries, Japan, the world, continents, subdivisions and country outlines", async ({
   page,
 }) => {
   await open(page, "?map=world");

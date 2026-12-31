@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 import { at, open } from "./demo.mjs";
 
 test("the code loads the map in view and mounts it, and follows the part and the callouts", async ({ page }) => {
-  await open(page);
+  await open(page, "?map=divisions:jp");
   const code = page.locator(at("code"));
   await expect(code).toContainText('await loadDivisions("jp")');
   await expect(code).toContainText('mountChizu(document.querySelector("#map")');
@@ -48,7 +48,7 @@ test("the code runs: drawn with the package it names, it makes the map", async (
 });
 
 test("the copy button copies the code, and says so", async ({ page }) => {
-  await open(page);
+  await open(page, "?map=divisions:jp");
   await page.locator("#tab-use").click();
   await page.locator(at("copy-code")).click();
   await expect(page.locator(at("copy-code"))).toHaveText("Copied");

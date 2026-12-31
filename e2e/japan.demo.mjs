@@ -1,11 +1,11 @@
-// Japan first: the 47 prefectures are the map the demo opens on, with Okinawa and the outlying islands in boxes, every
+// Japan's 47 prefectures, with Okinawa and the outlying islands in boxes, every
 // prefecture named, read and coded, and the eight regions a Japanese school teaches as parts to look at.
 import { expect, test } from "@playwright/test";
 
 import { at, noSidewaysScroll, open, press, region, svg } from "./demo.mjs";
 
-test("the demo opens on Japan's 47 prefectures, with Okinawa and the far islands in dashed boxes", async ({ page }) => {
-  const errors = await open(page);
+test("Japan is its 47 prefectures, with Okinawa and the far islands in dashed boxes", async ({ page }) => {
+  const errors = await open(page, "?map=divisions:jp");
   await expect(svg(page)).toHaveAttribute("data-map", "divisions-jp");
   await expect(page.locator(`${at("board")} .cz-region`)).toHaveCount(47);
   await expect(page.locator(`${at("board")} .cz-inset`)).toHaveCount(7);
@@ -29,14 +29,14 @@ test("a prefecture is named in both languages, read in kana, and given its ISO c
 });
 
 test("Okinawa is pressed where it is drawn, in its box", async ({ page }, testInfo) => {
-  await open(page);
+  await open(page, "?map=divisions:jp");
   await press(page, "47", testInfo);
   await expect(page.locator(at("info-name"))).toHaveText("Okinawa · 沖縄県");
   await expect(page.locator(`${at("board")} .czm-says`)).toHaveText("Okinawa chosen");
 });
 
 test("the table finds a prefecture by its name, its reading in either kana, or its ISO code", async ({ page }) => {
-  await open(page);
+  await open(page, "?map=divisions:jp");
   const rows = page.locator("#names tbody tr");
   for (const [typed, code] of [
     ["osaka", "27"],
@@ -53,7 +53,7 @@ test("the table finds a prefecture by its name, its reading in either kana, or i
 test("a part of Japan is one of its eight regions: the map frames it and fades the rest, and the list keeps to it", async ({
   page,
 }) => {
-  await open(page);
+  await open(page, "?map=divisions:jp");
   const options = await page.locator(`${at("part")} option`).allTextContents();
   expect(options).toEqual([
     "All of it",
@@ -83,7 +83,7 @@ test("a part of Japan is one of its eight regions: the map frames it and fades t
 test("the place card keeps one height, chosen or not, and its parts and neighbours are a row of chips", async ({
   page,
 }) => {
-  await open(page);
+  await open(page, "?map=divisions:jp");
   const card = page.locator(at("info"));
   const before = (await card.boundingBox()).height;
   await expect(page.locator(at("info-name"))).toHaveText("Japan: 47 places");
@@ -104,7 +104,7 @@ test("Kinki is found by its other name, Kansai or 関西, in the list and in an 
   await open(page, "?part=Kansai");
   await expect(page.locator(at("part"))).toHaveValue("Kinki");
   await expect(page.locator(`${at("part")} option[value="Kinki"]`)).toHaveText("Kinki (Kansai) (7)");
-  await open(page);
+  await open(page, "?map=divisions:jp");
   await page.locator(at("filter")).fill("関西");
   await expect(page.locator("#names tbody tr")).toHaveCount(7);
   await page.locator(at("filter")).fill("kansai");

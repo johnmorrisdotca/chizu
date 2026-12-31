@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 import { serve } from "./demo.mjs";
 
 const demos = [
-  { name: "map", path: "/", ready: '[data-testid="board"][data-ready="true"] svg.chizu' },
+  { name: "map", path: "/?map=divisions:jp&", ready: '[data-testid="board"][data-ready="true"] svg.chizu' },
   { name: "builder", path: "/builder.html", ready: '#bld-stage chizu-map[data-ready="true"] svg.chizu' },
 ];
 
@@ -29,7 +29,8 @@ for (const { name, path, ready } of demos) {
       "Baselines use Chromium in the Linux CI image.",
     );
     await serve(page);
-    await page.goto(`${path}?lang=en&theme=light&help=off&seed=42`);
+    const address = path.includes("?") ? path : `${path}?`;
+    await page.goto(`${address}lang=en&theme=light&help=off&seed=42`);
     const view = page.locator(ready);
     await expect(view).toBeVisible();
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
@@ -42,6 +43,7 @@ for (const { name, path, ready } of demos) {
 
 for (const { name, path, pathJa, ready } of [
   ...demos,
+  { name: "collage", path: "/", ready: '[data-testid="board"][data-ready="true"] svg.chizu' },
   { name: "quiz", path: "/?mode=quiz", ready: '[data-testid="question"]:not(:empty)' },
   { name: "documentation", path: "/docs/index.html", pathJa: "/docs/ja/index.html", ready: "main h1" },
 ]) {

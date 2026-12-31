@@ -81,7 +81,9 @@ export const say = (key, ...args) => {
 export const nameIn = (region) => nameOf(region, language.lang);
 
 export const state = {
-  mapKey: params.get("map") ?? "divisions:jp",
+  // A link with a part, a place or a mode and no map was made when the page opened on Japan.
+  mapKey:
+    params.get("map") ?? (["part", "select", "mode"].some((name) => params.has(name)) ? "divisions:jp" : "collage"),
   partKey: params.get("part"),
   mode: MODES.includes(params.get("mode")) ? params.get("mode") : "explore",
   features: FEATURE_MODES.includes(params.get("features")) ? params.get("features") : "off",
@@ -163,6 +165,8 @@ export function remember(changes) {
     if (value === null || value === undefined || value === "") query.delete(key);
     else query.set(key, String(value));
   }
+  // A part and a mode belong to a map, so an address that names either names its map too.
+  if ((query.has("part") || query.has("mode")) && !query.has("map")) query.set("map", state.mapKey);
   history.replaceState(history.state, "", `${location.pathname}?${query.toString()}${location.hash}`);
 }
 

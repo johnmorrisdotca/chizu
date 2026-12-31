@@ -43,7 +43,7 @@ export async function showPlaces() {
 export function showPlacesNote() {
   const note = $("places-credit");
   note.hidden = state.places === "off";
-  note.textContent = state.mapKey.startsWith("divisions:") ? say("placesNone") : (credit?.[language.lang] ?? "");
+  note.textContent = state.map.kind === "divisions" ? say("placesNone") : (credit?.[language.lang] ?? "");
 }
 
 export function choosePlaces(value, drawn) {

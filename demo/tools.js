@@ -198,12 +198,39 @@ export function fileName(...parts) {
     .replace(/^-|-$/g, "");
 }
 
+/** The page's three countries, for a page of the reader's own: a map each, side by side in `#map`. */
+function collageCode(language, kind) {
+  const load = [
+    `import { loadDivisions } from "@johnmorrisdotca/chizu/load";`,
+    "",
+    `const maps = await Promise.all(["us", "jp", "it"].map((code) => loadDivisions(code)));`,
+    `const page = document.querySelector("#map");`,
+  ];
+  const lines =
+    kind === "mount"
+      ? [
+          `import { mountChizu } from "@johnmorrisdotca/chizu/mount";`,
+          ...load,
+          "for (const map of maps) {",
+          `  const country = page.appendChild(document.createElement("div"));`,
+          `  mountChizu(country, { map, language: ${JSON.stringify(language)} });`,
+          "}",
+        ]
+      : [
+          `import { drawChizu } from "@johnmorrisdotca/chizu/draw";`,
+          ...load,
+          `page.innerHTML = maps.map((map) => drawChizu(map, { language: ${JSON.stringify(language)}, style: true })).join("");`,
+        ];
+  return `${lines.join("\n")}\n`;
+}
+
 /**
  * The code that draws the map as it is now, for a page of the reader's own: the imports, loading the map, and either
  * `mountChizu` (a map to drag and zoom) or `drawChizu` (SVG text), with the tones, callouts and language in use.
  * `view` is `{ mapKey, language, tones, callouts, part }`; `part` is `{ codes }` or null.
  */
 export function codeFor(view, kind) {
+  if (view.mapKey === "collage") return collageCode(view.language, kind);
   const [source, code] = view.mapKey === "world" ? ["world", null] : view.mapKey.split(":");
   const lines = [];
   const imports = [];
