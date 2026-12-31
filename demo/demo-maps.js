@@ -1,5 +1,6 @@
 // The demo page's map and part choosers, loading a map and painting it. Split from demo.js; the panels share one state object (demo-core.js).
 
+import { COLLAGE, countryTones, loadCollage } from "./demo-collage.js";
 import {
   $,
   calls,
@@ -37,6 +38,7 @@ export function populateMaps() {
   );
   const option = (value, text) => el("option", { value, text });
   select.replaceChildren(
+    option(COLLAGE, say("collage")),
     el("optgroup", { label: say("groupJapan") }, option("divisions:jp", say("japanPrefectures"))),
     el("optgroup", { label: say("groupWorld") }, option("world", say("world"))),
     el(
@@ -110,6 +112,7 @@ export function populateParts() {
 
 export async function loadMap(key) {
   if (key === "world" || key.startsWith("continent:")) return world;
+  if (key === COLLAGE) return loadCollage();
   const [kind, code] = key.split(":");
   const map = kind === "divisions" ? await loadDivisions(code) : kind === "country" ? await loadCountry(code) : null;
   return map ?? world;
@@ -176,8 +179,12 @@ export async function ensureLayer() {
 /** Colour the map for the mode it is in. The quiz colours its own. */
 export function paint() {
   if (state.mode === "explore")
-    setTones(partTones(), { callouts: undefined, selectable: true, selected: state.selected });
-  else if (state.mode === "callouts") setTones(partTones(), { selected: null, selectable: false });
+    setTones(
+      { ...countryTones(state.map), ...partTones() },
+      { callouts: undefined, selectable: true, selected: state.selected },
+    );
+  else if (state.mode === "callouts")
+    setTones({ ...countryTones(state.map), ...partTones() }, { selected: null, selectable: false });
   else if (state.mode === "colour")
     setTones({ ...partTones(), ...calls.colourTones() }, { callouts: undefined, selected: null, selectable: false });
 }

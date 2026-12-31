@@ -1,4 +1,4 @@
-// The demo page's own script: a map to pan and zoom (the package's own `mountChizu`), Japan's prefectures first; any
+// The demo page's own script: a map to pan and zoom (the package's own `mountChizu`), three countries side by side first; any
 // part of a map (a continent, a subregion, Japan's Kanto) to look at, number or quiz on; quizzes of four kinds made
 // from a seed, so a link asks the same questions; numbered callout sheets to download; a map coloured from pasted
 // figures; and the code that draws the map as it is. Every name in English and Japanese. The working parts that need

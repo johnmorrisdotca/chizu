@@ -8,6 +8,8 @@ All notable changes to this project are written here. The format follows
 
 ### Changed
 
+- The demo opens on the United States, Japan and Italy side by side, each in its own colour, instead of Japan alone. Their 208 places work as one map: press, zoom, list, number, colour or quiz them. Japan's 47 prefectures are the next choice in the list, and older links still open Japan.
+  デモの最初の地図を、日本だけの地図から、アメリカ・日本・イタリアを並べた地図に変えました。国ごとに色が違います。3 か国の 208 か所を一つの地図として、押して調べたり、拡大したり、一覧で見たり、番号や色を付けたり、クイズにしたりできます。日本の 47 都道府県は一覧の次の項目にあり、これまでのリンクは今までどおり日本の地図を開きます。
 - The demo's description starts with the world, not Japan.
   デモの説明を、日本ではなく世界から始めるようにしました。
 

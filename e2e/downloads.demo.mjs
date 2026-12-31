@@ -15,7 +15,7 @@ const take = async (page, testid) => {
 test("the map downloads as an SVG that stands alone and a PNG, and the places as CSV, JSON and text", async ({
   page,
 }) => {
-  await open(page);
+  await open(page, "?map=divisions:jp");
   const svg = await take(page, "download-map-svg");
   expect(svg.name).toBe("chizu-divisions-jp-map.svg");
   const text = svg.body.toString("utf8");
@@ -45,7 +45,7 @@ test("the map downloads as an SVG that stands alone and a PNG, and the places as
 });
 
 test("the places also download as a Markdown table and as SQL that loads into a database", async ({ page }) => {
-  await open(page);
+  await open(page, "?map=divisions:jp");
   const md = await take(page, "download-list-md");
   expect(md.name).toBe("chizu-divisions-jp-places.md");
   const lines = md.body.toString("utf8").trim().split("\n");
